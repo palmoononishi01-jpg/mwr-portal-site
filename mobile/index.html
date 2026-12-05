@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><script src="../demo.js"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>携帯用の画面（プレビュー）</title>
+<link rel="icon" href="../static/favicon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0b1730;color:#eaf0f8;font:14px/1.6 "Noto Sans CJK JP",sans-serif;display:flex;flex-direction:column;align-items:center;padding:18px 12px 40px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+.bar a{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.1);color:#eaf0f8;text-decoration:none;border:1px solid rgba(255,255,255,.2)}
+.bar a.on{background:#d4a017;color:#0a1f44;border-color:#d4a017;font-weight:700}
+.phone{width:414px;max-width:100%;height:min(844px,calc(100vh - 150px));min-height:560px;border:12px solid #1d2a44;border-radius:42px;background:#fff;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+iframe{width:100%;height:100%;border:0}
+p{color:#9fb2cf;margin:14px 0 0;text-align:center;max-width:460px}
+</style>
+<h2 style="margin:0 0 10px">会員用サイト・携帯の画面（390〜414px幅）</h2>
+<div class="bar" id="bar"></div>
+<div class="phone"><iframe id="f" title="携帯画面"></iframe></div>
+<p>実際の携帯でも同じ画面が使えます。PC上では枠の中で携帯幅として表示しています。<br><a href="../member/" style="color:#ffe28a">会員用サイトを開く</a></p>
+<script>
+const pages=[['home','ホーム','../member/#home'],['org','組織','../member/#org'],['learn','学習・資料','../member/#learn'],['calendar','予定','../member/#calendar'],['more','その他','../member/#more']];
+const cur=(location.hash.slice(1))||'home';const bar=document.getElementById('bar'),f=document.getElementById('f');
+function go(k){const p=pages.find(x=>x[0]===k)||pages[0];f.src=p[2];f.contentWindow&&f.contentWindow.location.reload&&0;bar.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.k===p[0]));history.replaceState(null,'','#'+p[0])}
+pages.forEach(([k,l])=>{const a=document.createElement('a');a.href='#'+k;a.dataset.k=k;a.textContent=l;a.onclick=e=>{e.preventDefault();go(k)};bar.append(a)});go(cur);
+</script></html>
