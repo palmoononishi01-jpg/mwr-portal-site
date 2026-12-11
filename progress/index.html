@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MWR 会員ポータル 進捗</title>
+<style>
+  :root{--bg:#05070d;--panel:#0d121c;--line:rgba(255,255,255,.08);--text:#e8ecf2;--dim:#93a0b4;--accent:#4cc9f0;--select:#ffd166;--warn:#ff8a4c;--ok:#5fd38d}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 "Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif}
+  main{max-width:1080px;margin:0 auto;padding:32px 20px 80px}
+  h1{font-size:28px;margin:0;letter-spacing:.04em}
+  h2{font-size:13px;letter-spacing:.14em;color:var(--dim);margin:40px 0 12px;font-weight:600}
+  .sub{color:var(--dim);font-size:13px}
+  .bar{height:6px;background:var(--panel);border-radius:3px;overflow:hidden;margin:18px 0 6px}
+  .bar i{display:block;height:100%;background:var(--accent);transition:width .4s}
+  .now{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--select);border-radius:8px;padding:14px 18px;margin-top:18px}
+  .now b{color:var(--select)}
+  ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .vrow{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start;margin-bottom:8px}
+  .vrow>b{font-size:15px;color:var(--dim);padding-top:5px}
+  .vchips{display:flex;flex-wrap:wrap;gap:6px}
+  .vchip{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 9px;font-size:12px;color:var(--dim);white-space:nowrap;cursor:default}
+  .vchip::before{content:'✓ ';opacity:.6}
+  #doneVers{margin-bottom:14px}
+  li.ph{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:start}
+  .n{font-size:22px;font-variant-numeric:tabular-nums;color:var(--dim);line-height:1.2}
+  .t{font-weight:600}
+  .d{color:var(--dim);font-size:13px}
+  .badge{font-size:12px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);white-space:nowrap;color:var(--dim)}
+  .done .badge{color:var(--ok);border-color:var(--ok)} .done .n{color:var(--ok)}
+  .doing{border-color:var(--select)!important} .doing .badge{color:var(--bg);background:var(--select);border-color:var(--select)} .doing .n{color:var(--select)}
+  .model{font-size:12px;color:var(--accent)}
+  .pbar{height:4px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden;margin:8px 0 2px}
+  .pbar i{display:block;height:100%;background:var(--dim);transition:width .4s}
+  .done .pbar i{background:var(--ok)} .doing .pbar i{background:var(--select)}
+  .pct{font-size:20px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.2}
+  .done .pct{color:var(--ok)} .doing .pct{color:var(--select)} .todo .pct{color:var(--dim)}
+  .right{display:grid;gap:6px;justify-items:end}
+  ul.steps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:3px;font-size:13px}
+  ul.steps li{display:grid;grid-template-columns:18px 1fr auto;gap:6px;color:var(--dim)}
+  ul.steps li.s-done{color:var(--text)} ul.steps li.s-done .mk{color:var(--ok)}
+  ul.steps li.s-doing{color:var(--select)}
+  ul.steps .who{font-size:11px;color:var(--accent)}
+  a{color:var(--accent)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;text-decoration:none}
+  .links a.off{color:var(--dim);pointer-events:none}
+  .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+  .shots figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .shots img{display:block;width:100%;height:auto}
+  .shots figcaption{font-size:12px;color:var(--dim);padding:6px 10px}
+  ul.log{margin:0;padding-left:18px;color:var(--dim);font-size:13px} ul.log b{color:var(--text);font-weight:500}
+  .err{color:var(--warn)}
+.eta{margin-top:6px;font-size:12px;line-height:1.4;opacity:.85;white-space:pre-line;text-align:right}
+</style>
+<main>
+  <h1>MWR 会員ポータル</h1>
+  <div class="sub">開発進捗 ・ <span id="upd">読み込み中…</span> ・ 10秒ごとに自動更新</div>
+  <div class="bar"><i id="bar" style="width:0"></i></div>
+  <div class="sub" id="pct"></div>
+  <div class="now" id="now" hidden></div>
+
+  <h2>確認用リンク</h2>
+  <div class="links" id="links"></div>
+
+  <h2>フェーズ</h2>
+  <div id="doneVers"></div>
+  <ol id="phases"></ol>
+
+  <div id="archWrap" hidden><h2>過去の版</h2><div id="arch"></div></div>
+
+  <h2>画面キャプチャ</h2>
+  <div class="shots" id="shots"></div>
+
+  <h2>作業ログ</h2>
+  <ul class="log" id="log"></ul>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const LABEL = { done: '完了', doing: '作業中', todo: '未着手' };
+// 各分割の進み具合（%）。完了=100、未着手=0。作業中は工程の重みから計算（工程が無ければ progress）
+function phasePct(p) {
+  if (p.status === 'done') return 100;
+  if (p.steps && p.steps.length) {
+    const total = p.steps.reduce((a, s) => a + (s.weight ?? 1), 0);
+    const got = p.steps.reduce((a, s) => a + (s.weight ?? 1) * (s.status === 'done' ? 1 : s.status === 'doing' ? (s.progress ?? 0.5) : 0), 0);
+    return Math.round((got / total) * 100);
+  }
+  return p.status === 'doing' ? Math.round((p.progress ?? 0.5) * 100) : 0;
+}
+// 工程ごとの時間。完了=所要、作業中=経過と残りの目安（終了見込みの時刻）、未着手=見込み。時間はどれも目安
+const fmtMin = (m) => (m >= 60 ? `${Math.floor(m / 60)}時間${m % 60 ? (m % 60) + '分' : ''}` : `${m}分`);
+function remainMin(p) {
+  if (p.status === 'todo') return p.etaMin ?? 0;
+  if (p.status !== 'doing' || !p.etaMin) return 0;
+  const el = p.startedAt ? Math.max(0, Math.round((Date.now() - Date.parse(p.startedAt)) / 60000)) : 0;
+  return Math.max(0, p.etaMin - el);
+}
+function timeText(p) {
+  if (p.status === 'done') return p.tookMin ? `所要 約${fmtMin(p.tookMin)}` : (p.eta || '');
+  if (p.status === 'todo') return p.etaMin ? `見込み 約${fmtMin(p.etaMin)}` : (p.eta || '');
+  if (!p.etaMin || !p.startedAt) return p.eta || '';
+  const el = Math.max(0, Math.round((Date.now() - Date.parse(p.startedAt)) / 60000));
+  const r = p.etaMin - el;
+  if (r <= 0) return `経過 ${fmtMin(el)}\n見込みを超過（まもなく）`;
+  const end = new Date(Date.now() + r * 60000);
+  return `経過 ${fmtMin(el)}\n残り 約${fmtMin(r)}（${String(end.getHours()).padStart(2, '0')}:${String(end.getMinutes()).padStart(2, '0')} ごろ）`;
+}
+async function load() {
+  try {
+    const s = await (await fetch('status.json?' + Date.now())).json();
+    $('upd').className = '';
+    $('upd').textContent = '最終更新 ' + s.updatedAt;
+    const done = s.phases.filter((p) => p.status === 'done').length;
+    const doing = s.phases.find((p) => p.status === 'doing');
+    const wsum = (f) => s.phases.filter(f).reduce((a, p) => a + (p.weight || 1), 0); const pct = Math.round(wsum((p) => p.status === 'done') * 100 / wsum(() => true)); // 合格済みの工程の重みだけ数える
+    $('bar').style.width = pct + '%';
+    const rest = s.phases.reduce((a, p) => a + remainMin(p), 0);
+    $('pct').textContent = `全${s.phases.length}工程のうち ${done} 完了（全体 約${pct}%）` + (doing ? ` ・ 作業中: ${doing.title} ${phasePct(doing)}%` : '') + (rest ? ` ・ 残り 約${fmtMin(rest)}` : '') + ' ・ 時間と％は目安です';
+    $('now').hidden = !s.now;
+    $('now').replaceChildren(el('b', '', '今やっていること: '), document.createTextNode(s.now || ''));
+    $('links').replaceChildren(...s.links.map((l) => { const a = el('a', l.url ? '' : 'off', l.label + (l.url ? '' : '（準備中）')); if (l.url) { a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; } return a; }));
+    // 版ごとにまとめる。全工程が完了した版は 1 行に横並び（上から V1, V2 …）、進行中の版だけ従来の縦の表示
+    const VMAP = { R: 'V2', V: 'V3', W: 'V4', X: 'V5', Y: 'V6', Z: 'V7', A: 'V8', B: 'V9' };
+    const verOf = (p) => { const m = /^(V\d+)-/.exec(String(p.n)); return m ? m[1] : typeof p.n === 'number' ? 'V1' : VMAP[String(p.n)[0]] || '他'; };
+    const vers = new Map();
+    for (const p of s.phases) { const v = verOf(p); if (!vers.has(v)) vers.set(v, []); vers.get(v).push(p); }
+    const doneV = [...vers].filter(([, ps]) => ps.every((p) => p.status === 'done'));
+    const openPhases = [...vers].filter(([, ps]) => !ps.every((p) => p.status === 'done')).flatMap(([, ps]) => ps);
+    $('archWrap').hidden = !(s.archives || []).length;
+    $('arch').replaceChildren(...(s.archives || []).map((a) => { const d = document.createElement('details'), sm = document.createElement('summary'), ul = document.createElement('ul'); sm.textContent = a.label + ' ― ' + a.text; ul.className = 'log'; (a.items || []).forEach((x) => { const li = document.createElement('li'); li.textContent = x; ul.append(li); }); d.append(sm, ul); return d; }));
+    $('doneVers').replaceChildren(...doneV.map(([v, ps]) => {
+      const row = el('div', 'vrow'); const chips = el('div', 'vchips');
+      for (const p of ps) { const c = el('span', 'vchip', p.title.replace(/^(改修|V\d+)\s*[:：]?\s*/, '')); c.title = (p.detail || '') + (p.model ? '\n' + p.model : ''); chips.append(c); }
+      row.append(el('b', '', v), chips); return row;
+    }));
+    $('phases').replaceChildren(...openPhases.map((p) => {
+      const li = el('li', 'ph ' + p.status);
+      const mid = el('div');
+      const pc = phasePct(p);
+      const bar = el('div', 'pbar'); const fill = el('i'); fill.style.width = pc + '%'; bar.append(fill);
+      mid.append(el('div', 't', p.title), bar, el('div', 'd', p.detail || ''), el('div', 'model', p.model || ''));
+      if (p.steps && p.status !== 'done') {
+        const ul = el('ul', 'steps');
+        for (const st of p.steps) {
+          const row = el('li', 's-' + st.status);
+          row.append(el('span', 'mk', st.status === 'done' ? '✓' : st.status === 'doing' ? '▶' : '・'), el('span', '', st.label), el('span', 'who', st.who || ''));
+          ul.append(row);
+        }
+        mid.append(ul);
+      }
+      const right = el('div', 'right');
+      right.append(el('div', 'pct', pc + '%'), el('span', 'badge', LABEL[p.status]));
+      const tt = timeText(p); if (tt) right.append(el('div', 'eta', tt));
+      li.append(el('div', 'n', String(p.n)), mid, right);
+      return li;
+    }));
+    $('shots').replaceChildren(...s.screenshots.map((x) => {
+      const f = el('figure'); const a = el('a'); a.href = x.src; a.target = '_blank';
+      const img = el('img'); img.src = x.src + '?' + encodeURIComponent(s.updatedAt); img.alt = x.caption; img.loading = 'lazy';
+      a.append(img); f.append(a, el('figcaption', '', x.caption)); return f;
+    }));
+    $('log').replaceChildren(...s.log.map((x) => { const li = el('li'); li.append(el('b', '', x.time + ' '), document.createTextNode(x.text)); return li; }));
+  } catch (e) {
+    $('upd').textContent = '状態ファイルを読めませんでした'; $('upd').className = 'err';
+  }
+}
+load(); setInterval(load, 10000);
+</script>
+</html>

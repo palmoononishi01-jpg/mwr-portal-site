@@ -1,0 +1,8486 @@
+{
+"つ": [
+"items",
+"个"
+],
+"で": [
+"at",
+"在"
+],
+"と": [
+"and",
+"和"
+],
+"の": [
+"of",
+"的"
+],
+"は": [
+"is",
+"是"
+],
+"を": [
+"for",
+"将"
+],
+"・": [
+" /",
+"・"
+],
+"人": [
+"people",
+"人"
+],
+"件": [
+"items",
+"条"
+],
+"例": [
+"Example",
+"示例"
+],
+"円": [
+"JPY",
+"日元"
+],
+"右": [
+"Right",
+"右"
+],
+"回": [
+"times",
+"次"
+],
+"図": [
+"Chart",
+"图"
+],
+"左": [
+"Left",
+"左"
+],
+"年": [
+"Year",
+"年"
+],
+"指": [
+"Fingers",
+"手指"
+],
+"日": [
+"Day",
+"日"
+],
+"月": [
+"month",
+"月"
+],
+"未": [
+"Pending",
+"未完成"
+],
+"済": [
+"Done",
+"已完成"
+],
+"版": [
+"Version",
+"版本"
+],
+"率": [
+"Rate",
+"率"
+],
+"空": [
+"Empty",
+"空"
+],
+"第": [
+"No.",
+"第"
+],
+"等": [
+"etc.",
+"等"
+],
+"色": [
+"Color",
+"颜色"
+],
+"週": [
+"Week",
+"周"
+],
+"順": [
+"Order",
+"顺序"
+],
+"あり": [
+"Yes",
+"有"
+],
+"から": [
+"from",
+"从"
+],
+"この": [
+"this",
+"此"
+],
+"すぐ": [
+"Now",
+"立即"
+],
+"です": [
+"is",
+"是"
+],
+"なし": [
+"None",
+"无"
+],
+"ほか": [
+"and more",
+"等"
+],
+"まで": [
+"until",
+"至"
+],
+"メモ": [
+"Notes",
+"备注"
+],
+"一覧": [
+"List",
+"列表"
+],
+"不明": [
+"Unknown",
+"未知"
+],
+"予定": [
+"Schedule",
+"日程"
+],
+"予約": [
+"Booking",
+"预约"
+],
+"人…": [
+"people…",
+"人…"
+],
+"人数": [
+"Headcount",
+"人数"
+],
+"人）": [
+")",
+"人）"
+],
+"今は": [
+"Currently",
+"目前"
+],
+"今週": [
+"This week",
+"本周"
+],
+"以上": [
+"and above",
+"以上"
+],
+"任意": [
+"Optional",
+"选填"
+],
+"会員": [
+"Member",
+"会员"
+],
+"保存": [
+"Save",
+"保存"
+],
+"保留": [
+"On hold",
+"暂缓"
+],
+"停止": [
+"Suspended",
+"已停用"
+],
+"優先": [
+"Priority",
+"优先"
+],
+"全体": [
+"All",
+"全部"
+],
+"公開": [
+"Publish",
+"公开"
+],
+"共有": [
+"Share",
+"共享"
+],
+"出典": [
+"Source",
+"出处"
+],
+"分類": [
+"Category",
+"分类"
+],
+"初回": [
+"First time",
+"首次"
+],
+"削除": [
+"Delete",
+"删除"
+],
+"前へ": [
+"Previous",
+"上一步"
+],
+"前月": [
+"Previous month",
+"上月"
+],
+"動画": [
+"Video",
+"视频"
+],
+"却下": [
+"Reject",
+"驳回"
+],
+"取得": [
+"Fetch",
+"获取"
+],
+"名前": [
+"Name",
+"姓名"
+],
+"回答": [
+"Answer",
+"回答"
+],
+"基準": [
+"Criteria",
+"标准"
+],
+"変更": [
+"Change",
+"更改"
+],
+"失効": [
+"Expired",
+"已失效"
+],
+"失敗": [
+"Failed",
+"失败"
+],
+"委任": [
+"Delegation",
+"授权"
+],
+"学習": [
+"Learning",
+"学习"
+],
+"完了": [
+"Complete",
+"完成"
+],
+"定員": [
+"Capacity",
+"名额"
+],
+"対象": [
+"Target",
+"对象"
+],
+"対面": [
+"In person",
+"线下"
+],
+"必須": [
+"Required",
+"必填"
+],
+"承認": [
+"Approve",
+"批准"
+],
+"担当": [
+"Assigned to",
+"负责人"
+],
+"拒否": [
+"Denied",
+"拒绝"
+],
+"拡大": [
+"Zoom in",
+"放大"
+],
+"操作": [
+"Actions",
+"操作"
+],
+"文字": [
+"characters",
+"字符"
+],
+"新規": [
+"New",
+"新增"
+],
+"旅行": [
+"Travel",
+"旅行"
+],
+"既存": [
+"Existing",
+"现有"
+],
+"日間": [
+"days",
+"天"
+],
+"旧版": [
+"Previous version",
+"旧版"
+],
+"時間": [
+"hours",
+"小时"
+],
+"更新": [
+"Update",
+"更新"
+],
+"最新": [
+"Latest",
+"最新"
+],
+"最高": [
+"Highest",
+"最高"
+],
+"有効": [
+"Active",
+"有效"
+],
+"期間": [
+"Period",
+"期间"
+],
+"期限": [
+"Deadline",
+"截止日期"
+],
+"未読": [
+"Unread",
+"未读"
+],
+"本文": [
+"Body",
+"正文"
+],
+"概要": [
+"Overview",
+"概览"
+],
+"機能": [
+"Features",
+"功能"
+],
+"次の": [
+"Next",
+"下一个"
+],
+"次へ": [
+"Next",
+"下一步"
+],
+"次回": [
+"Next time",
+"下次"
+],
+"次月": [
+"Next month",
+"下月"
+],
+"注意": [
+"Note",
+"注意"
+],
+"無効": [
+"Inactive",
+"无效"
+],
+"版）": [
+"version)",
+"版）"
+],
+"状態": [
+"Status",
+"状态"
+],
+"現在": [
+"Current",
+"当前"
+],
+"理由": [
+"Reason",
+"原因"
+],
+"生涯": [
+"Lifetime",
+"终身"
+],
+"申請": [
+"Request",
+"申请"
+],
+"登録": [
+"Register",
+"注册"
+],
+"直近": [
+"Recent",
+"最近"
+],
+"種類": [
+"Type",
+"类型"
+],
+"空き": [
+"Available",
+"空位"
+],
+"等倍": [
+"Actual size",
+"原始大小"
+],
+"管理": [
+"Manage",
+"管理"
+],
+"範囲": [
+"Scope",
+"范围"
+],
+"系列": [
+"Branch",
+"支线"
+],
+"純増": [
+"Net growth",
+"净增"
+],
+"紹介": [
+"Referral",
+"推荐"
+],
+"終了": [
+"End",
+"结束"
+],
+"組織": [
+"Organization",
+"组织"
+],
+"続き": [
+"More",
+"更多"
+],
+"編集": [
+"Edit",
+"编辑"
+],
+"縮小": [
+"Zoom out",
+"缩小"
+],
+"行に": [
+"per line",
+"每行"
+],
+"表示": [
+"Show",
+"显示"
+],
+"言語": [
+"Language",
+"语言"
+],
+"記録": [
+"Record",
+"记录"
+],
+"設定": [
+"Settings",
+"设置"
+],
+"講師": [
+"Instructor",
+"讲师"
+],
+"資料": [
+"Materials",
+"资料"
+],
+"質問": [
+"Question",
+"问题"
+],
+"返信": [
+"Reply",
+"回复"
+],
+"追加": [
+"Add",
+"添加"
+],
+"退会": [
+"Cancelled",
+"已退会"
+],
+"送る": [
+"Send",
+"发送"
+],
+"送信": [
+"Send",
+"发送"
+],
+"連携": [
+"Link",
+"关联"
+],
+"配下": [
+"Downline",
+"下线"
+],
+"開く": [
+"Open",
+"打开"
+],
+"開始": [
+"Start",
+"开始"
+],
+"閲覧": [
+"Views",
+"浏览"
+],
+"（第": [
+"(No.",
+"（第"
+],
+"お名前": [
+"Your name",
+"您的姓名"
+],
+"ご質問": [
+"Your question",
+"您的问题"
+],
+"すべて": [
+"All",
+"全部"
+],
+"その他": [
+"Other",
+"其他"
+],
+"で実行": [
+"run with",
+"执行方式"
+],
+"で検索": [
+"search by",
+"搜索依据"
+],
+"にする": [
+"set to",
+"设为"
+],
+"の数値": [
+"value",
+"数值"
+],
+"へ追加": [
+"add to",
+"添加至"
+],
+"やまだ": [
+"Yamada",
+"山田"
+],
+"を作る": [
+"create",
+"创建"
+],
+"を出力": [
+"export",
+"导出"
+],
+"を追加": [
+"add",
+"添加"
+],
+"を開く": [
+"open",
+"打开"
+],
+"エラー": [
+"Error",
+"错误"
+],
+"コピー": [
+"Copy",
+"复制"
+],
+"サイト": [
+"Site",
+"网站"
+],
+"シート": [
+"Sheet",
+"工作表"
+],
+"プラン": [
+"Plan",
+"套餐"
+],
+"ページ": [
+"Page",
+"页面"
+],
+"ホーム": [
+"Home",
+"首页"
+],
+"マウス": [
+"Mouse",
+"鼠标"
+],
+"ランク": [
+"Rank",
+"等级"
+],
+"リスト": [
+"List",
+"列表"
+],
+"・委任": [
+" / Delegation",
+"・授权"
+],
+"・退会": [
+" / Cancelled",
+"・已退会"
+],
+"・配下": [
+" / Downline",
+"・下线"
+],
+"一覧へ": [
+"Back to list",
+"返回列表"
+],
+"一部は": [
+"Some",
+"部分"
+],
+"下書き": [
+"Draft",
+"草稿"
+],
+"不正な": [
+"Invalid",
+"无效的"
+],
+"人 ／": [
+"people /",
+"人 ／"
+],
+"人）〜": [
+"people)-",
+"人）〜"
+],
+"今すぐ": [
+"Now",
+"立即"
+],
+"件まで": [
+"items max.",
+"条以内"
+],
+"任意・": [
+"Optional /",
+"选填・"
+],
+"使える": [
+"Available",
+"可用"
+],
+"優先:": [
+"Priority:",
+"优先:"
+],
+"全会員": [
+"All members",
+"全体会员"
+],
+"公開に": [
+"Make public",
+"设为公开"
+],
+"公開中": [
+"Published",
+"已公开"
+],
+"共有可": [
+"Shareable",
+"可共享"
+],
+"出典:": [
+"Source:",
+"来源:"
+],
+"初期値": [
+"Default",
+"默认值"
+],
+"前の月": [
+"Previous month",
+"上月"
+],
+"取得元": [
+"Data source",
+"数据来源"
+],
+"右pt": [
+"Right pt",
+"右pt"
+],
+"同時に": [
+"at once",
+"同时"
+],
+"名前・": [
+"Name /",
+"姓名・"
+],
+"回まで": [
+"views max.",
+"次以内"
+],
+"変更後": [
+"After change",
+"更改后"
+],
+"定員は": [
+"Capacity",
+"名额为"
+],
+"対応中": [
+"In progress",
+"处理中"
+],
+"必須・": [
+"Required /",
+"必填・"
+],
+"成功率": [
+"Success rate",
+"成功率"
+],
+"担当者": [
+"Assignee",
+"负责人"
+],
+"拒否:": [
+"Denied:",
+"拒绝:"
+],
+"日まで": [
+"days max.",
+"天以内"
+],
+"日付は": [
+"Date",
+"日期"
+],
+"日本語": [
+"Japanese",
+"日语"
+],
+"旧版:": [
+"Previous version:",
+"旧版:"
+],
+"時間・": [
+"hours /",
+"小时・"
+],
+"最新:": [
+"Latest:",
+"最新:"
+],
+"期間は": [
+"Period",
+"期间"
+],
+"未取得": [
+"Not available",
+"未获取"
+],
+"未対応": [
+"Open",
+"待处理"
+],
+"未設定": [
+"Not set",
+"未设置"
+],
+"次の月": [
+"Next month",
+"下月"
+],
+"次回日": [
+"Next date",
+"下次日期"
+],
+"注意:": [
+"Note:",
+"注意:"
+],
+"準備中": [
+"Coming soon",
+"筹备中"
+],
+"申請中": [
+"Request pending",
+"申请中"
+],
+"登録名": [
+"Registered name",
+"注册姓名"
+],
+"登録日": [
+"Registration date",
+"注册日期"
+],
+"直紹介": [
+"Direct referrals",
+"直接推荐"
+],
+"確認中": [
+"Under review",
+"核实中"
+],
+"管理者": [
+"Admin",
+"管理员"
+],
+"終了日": [
+"End date",
+"结束日期"
+],
+"組織図": [
+"Organization chart",
+"组织图"
+],
+"維持費": [
+"Maintenance fee",
+"维护费"
+],
+"編集:": [
+"Edit:",
+"编辑:"
+],
+"英数字": [
+"Letters and numbers",
+"英文字母和数字"
+],
+"表示名": [
+"Display name",
+"显示名称"
+],
+"要対応": [
+"To-do",
+"待处理"
+],
+"要確認": [
+"Needs review",
+"待确认"
+],
+"認証率": [
+"Verification rate",
+"认证率"
+],
+"連絡先": [
+"Contact details",
+"联系方式"
+],
+"運用費": [
+"Operating costs",
+"运营费用"
+],
+"配信文": [
+"Message",
+"发送内容"
+],
+"閉じる": [
+"Close",
+"关闭"
+],
+"開始日": [
+"Start date",
+"开始日期"
+],
+"開発用": [
+"Development only",
+"开发专用"
+],
+"（次回": [
+"(Next",
+"（下次"
+],
+"（生涯": [
+"(Lifetime",
+"（终身"
+],
+"：追加": [
+": Add",
+"：添加"
+],
+"‹ 前月": [
+"‹ Previous month",
+"‹ 上月"
+],
+"← 前へ": [
+"← Previous",
+"← 上一步"
+],
+"▼ 続き": [
+"▼ More",
+"▼ 更多"
+],
+"お知らせ": [
+"Notices",
+"通知"
+],
+"からのみ": [
+"only from",
+"仅限从"
+],
+"これから": [
+"From now",
+"从现在起"
+],
+"その人数": [
+"Their headcount",
+"其人数"
+],
+"その他へ": [
+"Back to Other",
+"返回其他"
+],
+"それぞれ": [
+"each",
+"分别"
+],
+"の予約者": [
+"booked attendees",
+"预约者"
+],
+"ひとこと": [
+"Short message",
+"简短留言"
+],
+"ようこそ": [
+"Welcome",
+"欢迎"
+],
+"をコピー": [
+"copy",
+"复制"
+],
+"エラー(": [
+"Error(",
+"错误("
+],
+"サイト内": [
+"Within the site",
+"站内"
+],
+"サポート": [
+"Support",
+"支持"
+],
+"システム": [
+"System",
+"系统"
+],
+"スタッフ": [
+"Staff",
+"工作人员"
+],
+"セミナー": [
+"Seminar",
+"研讨会"
+],
+"タイトル": [
+"Rank",
+"等级"
+],
+"トークン": [
+"Token",
+"令牌"
+],
+"バイナリ": [
+"Binary",
+"双轨"
+],
+"ファイル": [
+"File",
+"文件"
+],
+"フォロー": [
+"Follow-up",
+"跟进"
+],
+"ページの": [
+"page's",
+"页面的"
+],
+"ログイン": [
+"Log in",
+"登录"
+],
+"・取得元": [
+" / Data source",
+"・数据来源"
+],
+"・画像・": [
+" / Images /",
+"・图片・"
+],
+"・非公開": [
+" / Private",
+"・不公开"
+],
+"一斉配信": [
+"Broadcast",
+"群发"
+],
+"上が低く": [
+"Lower at top",
+"上方较低"
+],
+"下が高い": [
+"Higher at bottom",
+"下方较高"
+],
+"予定あり": [
+"Scheduled",
+"已有日程"
+],
+"予約する": [
+"Book",
+"预约"
+],
+"予約済み": [
+"Booked",
+"已预约"
+],
+"件まで）": [
+"items max.)",
+"条以内）"
+],
+"任意・例": [
+"Optional / Example",
+"选填・示例"
+],
+"会員ID": [
+"Member ID",
+"会员ID"
+],
+"会員なし": [
+"No members",
+"无会员"
+],
+"使えない": [
+"Unavailable",
+"不可用"
+],
+"元本保証": [
+"Principal guarantee",
+"本金保证"
+],
+"全体表示": [
+"Fit all",
+"显示全部"
+],
+"公開する": [
+"Publish",
+"公开"
+],
+"公開日時": [
+"Publish date/time",
+"公开日期时间"
+],
+"公開範囲": [
+"Visibility",
+"公开范围"
+],
+"共有資料": [
+"Shared materials",
+"共享资料"
+],
+"分類なし": [
+"Uncategorized",
+"未分类"
+],
+"初期設定": [
+"Initial setup",
+"初始设置"
+],
+"利用指標": [
+"Usage metrics",
+"使用指标"
+],
+"動画のみ": [
+"Video only",
+"仅视频"
+],
+"匿名集計": [
+"Anonymous totals",
+"匿名统计"
+],
+"収入保証": [
+"Income guarantee",
+"收入保证"
+],
+"取り消す": [
+"Revoke",
+"撤销"
+],
+"取得元:": [
+"Data source:",
+"数据来源:"
+],
+"営業支援": [
+"Sales support",
+"销售支持"
+],
+"基本機能": [
+"Basic features",
+"基本功能"
+],
+"報酬出金": [
+"Withdraw earnings",
+"提取报酬"
+],
+"報酬制度": [
+"Compensation plan",
+"报酬制度"
+],
+"増えた人": [
+"Members added",
+"新增人数"
+],
+"変更する": [
+"Change",
+"更改"
+],
+"変更履歴": [
+"Change history",
+"更改记录"
+],
+"委任必須": [
+"Delegation required",
+"需授权"
+],
+"委任範囲": [
+"Delegated scope",
+"授权范围"
+],
+"定期同期": [
+"Scheduled sync",
+"定期同步"
+],
+"対象なし": [
+"No targets",
+"无适用对象"
+],
+"対象人数": [
+"Target headcount",
+"目标人数"
+],
+"左の割合": [
+"Left share",
+"左侧占比"
+],
+"必ず儲か": [
+"Sure to profit",
+"一定盈利"
+],
+"必ず稼げ": [
+"Sure to earn",
+"一定赚到"
+],
+"成長分析": [
+"Growth analysis",
+"成长分析"
+],
+"戻す理由": [
+"Reason for reverting",
+"回退原因"
+],
+"承認する": [
+"Approve",
+"批准"
+],
+"承認待ち": [
+"Pending approval",
+"待批准"
+],
+"承認済み": [
+"Approved",
+"已批准"
+],
+"文字まで": [
+"characters max.",
+"字符以内"
+],
+"文字以上": [
+"characters minimum",
+"字符以上"
+],
+"新人向け": [
+"For new members",
+"适合新会员"
+],
+"新人教育": [
+"New member training",
+"新会员培训"
+],
+"日の予定": [
+"day's schedule",
+"当天日程"
+],
+"日利用率": [
+"-day usage rate",
+"日使用率"
+],
+"日本時間": [
+"Japan time",
+"日本时间"
+],
+"時間です": [
+"hours",
+"小时"
+],
+"最終同期": [
+"Last sync",
+"上次同步"
+],
+"最終更新": [
+"Last updated",
+"最后更新"
+],
+"有効会員": [
+"Active members",
+"有效会员"
+],
+"有効期限": [
+"Expiration",
+"有效期"
+],
+"期限切れ": [
+"Expired",
+"已过期"
+],
+"期限超過": [
+"Overdue",
+"已超期"
+],
+"本で移動": [
+"fingers to pan",
+"指移动"
+],
+"本人のみ": [
+"Self only",
+"仅本人"
+],
+"桁コード": [
+"-digit code",
+"位验证码"
+],
+"次へ →": [
+"Next →",
+"下一步 →"
+],
+"次回予定": [
+"Next schedule",
+"下次日程"
+],
+"次月 ›": [
+"Next month ›",
+"下月 ›"
+],
+"比較する": [
+"Compare",
+"比较"
+],
+"減った人": [
+"Members lost",
+"减少人数"
+],
+"満席です": [
+"Fully booked",
+"名额已满"
+],
+"登録済み": [
+"Registered",
+"已注册"
+],
+"監査ログ": [
+"Audit log",
+"审计日志"
+],
+"直近7日": [
+"Last 7 days",
+"最近7天"
+],
+"空で解除": [
+"Leave blank to clear",
+"留空解除"
+],
+"紹介活動": [
+"Referral activities",
+"推荐活动"
+],
+"組織構築": [
+"Organization building",
+"组织建设"
+],
+"統合分析": [
+"Combined analysis",
+"综合分析"
+],
+"絶対儲か": [
+"Guaranteed profit",
+"绝对盈利"
+],
+"絶対稼げ": [
+"Guaranteed earnings",
+"绝对赚到"
+],
+"該当する": [
+"Matching",
+"符合条件"
+],
+"該当なし": [
+"No matches",
+"无匹配项"
+],
+"追加する": [
+"Add",
+"添加"
+],
+"送信済み": [
+"Sent",
+"已发送"
+],
+"連携済み": [
+"Linked",
+"已关联"
+],
+"連絡不可": [
+"Do not contact",
+"不可联系"
+],
+"連絡済み": [
+"Contacted",
+"已联系"
+],
+"進み具合": [
+"Progress",
+"进度"
+],
+"配信日時": [
+"Send date/time",
+"发送日期时间"
+],
+"非公開に": [
+"Make private",
+"设为不公开"
+],
+"（初回）": [
+"(First time)",
+"（首次）"
+],
+"（退会）": [
+"(Cancelled)",
+"（已退会）"
+],
+"＋ 拡大": [
+"＋ Zoom in",
+"＋ 放大"
+],
+"－ 縮小": [
+"－ Zoom out",
+"－ 缩小"
+],
+"／ 予約": [
+" / Booking",
+"／ 预约"
+],
+"／ 会員": [
+" / Member",
+"／ 会员"
+],
+"／ 変更": [
+" / Change",
+"／ 更改"
+],
+"／ 期限": [
+" / Deadline",
+"／ 截止日期"
+],
+"／ 次回": [
+" / Next",
+"／ 下次"
+],
+"／ 申請": [
+" / Request",
+"／ 申请"
+],
+"／ 登録": [
+" / Register",
+"／ 注册"
+],
+"／ 紹介": [
+" / Referral",
+"／ 推荐"
+],
+"／ 講師": [
+" / Instructor",
+"／ 讲师"
+],
+"／ 追加": [
+" / Add",
+"／ 添加"
+],
+"／ 連携": [
+" / Link",
+"／ 关联"
+],
+"／ 配下": [
+" / Downline",
+"／ 下线"
+],
+"／ 閲覧": [
+" / Views",
+"／ 浏览"
+],
+"ONにする": [
+"Turn ON",
+"设为ON"
+],
+"← 一覧へ": [
+"← Back to list",
+"← 返回列表"
+],
+"ありません": [
+"None",
+"没有"
+],
+"お知らせ・": [
+"Notices /",
+"通知・"
+],
+"があります": [
+"available",
+"有"
+],
+"が対象です": [
+"is eligible",
+"为适用对象"
+],
+"が必要です": [
+"required",
+"需要"
+],
+"で開けます": [
+"can be opened with",
+"可通过以下方式打开"
+],
+"になった人": [
+"members who became",
+"变为该状态的人"
+],
+"に入ります": [
+"will appear in",
+"将进入"
+],
+"は拒否され": [
+"will be rejected",
+"将被拒绝"
+],
+"もっと見る": [
+"See more",
+"查看更多"
+],
+"アカウント": [
+"Account",
+"账户"
+],
+"エンロール": [
+"Enrollment",
+"推荐关系"
+],
+"オンライン": [
+"Online",
+"线上"
+],
+"キャンセル": [
+"Cancel",
+"取消"
+],
+"キーワード": [
+"Keywords",
+"关键词"
+],
+"セミナー・": [
+"Seminar /",
+"研讨会・"
+],
+"テスト済み": [
+"Tested",
+"已测试"
+],
+"テスト送信": [
+"Send test",
+"测试发送"
+],
+"データ同期": [
+"Data sync",
+"数据同步"
+],
+"データ更新": [
+"Data update",
+"数据更新"
+],
+"パスワード": [
+"Password",
+"密码"
+],
+"プレビュー": [
+"Preview",
+"预览"
+],
+"ページから": [
+"from the page",
+"从页面"
+],
+"ページには": [
+"on the page",
+"页面上"
+],
+"ポジション": [
+"Position",
+"位置"
+],
+"マニュアル": [
+"Manual",
+"手册"
+],
+"メモを追加": [
+"Add note",
+"添加备注"
+],
+"ユーザー名": [
+"Username",
+"用户名"
+],
+"ランク候補": [
+"Rank candidates",
+"晋级候选"
+],
+"ランク履歴": [
+"Rank history",
+"等级记录"
+],
+"ログアウト": [
+"Log out",
+"退出登录"
+],
+"一斉配信は": [
+"Broadcasts",
+"群发"
+],
+"一覧へ戻る": [
+"Back to list",
+"返回列表"
+],
+"予定を見る": [
+"View schedule",
+"查看日程"
+],
+"予定日です": [
+"scheduled date",
+"预定日期"
+],
+"件までです": [
+"items max.",
+"条以内"
+],
+"例外を作る": [
+"Create exception",
+"创建例外"
+],
+"保留を解除": [
+"Release hold",
+"解除暂缓"
+],
+"個別の例外": [
+"Individual exceptions",
+"个别例外"
+],
+"公式データ": [
+"Official data",
+"官方数据"
+],
+"共有URL": [
+"Share URL",
+"共享URL"
+],
+"共有リンク": [
+"Share link",
+"共享链接"
+],
+"出力に失敗": [
+"Export failed",
+"导出失败"
+],
+"動画を見る": [
+"Watch video",
+"观看视频"
+],
+"勧誘を含む": [
+"Includes recruitment",
+"包含招募"
+],
+"収入を保証": [
+"Guarantee income",
+"保证收入"
+],
+"右ポイント": [
+"Right points",
+"右侧积分"
+],
+"同じ対象は": [
+"Same target",
+"同一对象"
+],
+"同期の状況": [
+"Sync status",
+"同步状态"
+],
+"同期・保守": [
+"Sync / Maintenance",
+"同步・维护"
+],
+"同期成功率": [
+"Sync success rate",
+"同步成功率"
+],
+"名前または": [
+"Name or",
+"姓名或"
+],
+"問い合わせ": [
+"Inquiry",
+"咨询"
+],
+"変更の理由": [
+"Reason for change",
+"更改原因"
+],
+"変更を保存": [
+"Save changes",
+"保存更改"
+],
+"外部に共有": [
+"Share externally",
+"对外共享"
+],
+"外部サイト": [
+"External site",
+"外部网站"
+],
+"委任が必要": [
+"Delegation required",
+"需授权"
+],
+"委任の申請": [
+"Request delegation",
+"申请授权"
+],
+"学習・資料": [
+"Learning / Materials",
+"学习・资料"
+],
+"左ポイント": [
+"Left points",
+"左侧积分"
+],
+"影響を確認": [
+"Check impact",
+"查看影响"
+],
+"必要ランク": [
+"Required rank",
+"所需等级"
+],
+"数字の定義": [
+"Metric definitions",
+"指标定义"
+],
+"新しい順・": [
+"Newest first /",
+"由新到旧・"
+],
+"新しく作る": [
+"Create new",
+"新建"
+],
+"既読にする": [
+"Mark as read",
+"标为已读"
+],
+"日までです": [
+"days max.",
+"天以内"
+],
+"最終同期:": [
+"Last sync:",
+"上次同步:"
+],
+"有効/人数": [
+"Active/Headcount",
+"有效/人数"
+],
+"有効な人数": [
+"Active headcount",
+"有效人数"
+],
+"有効な会員": [
+"Active members",
+"有效会员"
+],
+"有効にする": [
+"Enable",
+"启用"
+],
+"有効期限は": [
+"Expires in",
+"有效期为"
+],
+"本人を除く": [
+"Excluding yourself",
+"不含本人"
+],
+"本文・説明": [
+"Body / Description",
+"正文・说明"
+],
+"次回対応日": [
+"Next follow-up date",
+"下次跟进日期"
+],
+"無効にする": [
+"Disable",
+"停用"
+],
+"生涯ランク": [
+"Lifetime rank",
+"终身等级"
+],
+"登録の承認": [
+"Approve registration",
+"批准注册"
+],
+"登録済み（": [
+"Registered (",
+"已注册（"
+],
+"直近の同期": [
+"Recent sync",
+"最近同步"
+],
+"確認しない": [
+"Do not check",
+"不检查"
+],
+"管理者のみ": [
+"Admin only",
+"仅管理员"
+],
+"系列の分析": [
+"Branch analysis",
+"支线分析"
+],
+"系列の比較": [
+"Branch comparison",
+"支线比较"
+],
+"系列別人数": [
+"Headcount by branch",
+"各支线人数"
+],
+"紹介の案内": [
+"Referral guide",
+"推荐指南"
+],
+"紹介リンク": [
+"Referral link",
+"推荐链接"
+],
+"組織の推移": [
+"Organization trends",
+"组织趋势"
+],
+"絶対に儲か": [
+"Guaranteed profit",
+"绝对盈利"
+],
+"絶対に稼げ": [
+"Guaranteed earnings",
+"绝对赚到"
+],
+"編集・削除": [
+"Edit / Delete",
+"编辑・删除"
+],
+"自分に戻る": [
+"Back to me",
+"返回本人"
+],
+"自分の情報": [
+"My information",
+"我的信息"
+],
+"自分の配下": [
+"My downline",
+"我的下线"
+],
+"自己解決率": [
+"Self-service resolution rate",
+"自助解决率"
+],
+"設定を保存": [
+"Save settings",
+"保存设置"
+],
+"認証アプリ": [
+"Authenticator app",
+"身份验证应用"
+],
+"読み込み中": [
+"Loading",
+"加载中"
+],
+"誰でも稼げ": [
+"Anyone can earn",
+"人人都能赚到"
+],
+"資料を開く": [
+"Open materials",
+"打开资料"
+],
+"資料・動画": [
+"Materials / Videos",
+"资料・视频"
+],
+"質問を送る": [
+"Send question",
+"发送问题"
+],
+"載せる資料": [
+"Materials to include",
+"要展示的资料"
+],
+"連携を解除": [
+"Unlink",
+"解除关联"
+],
+"連絡先なし": [
+"No contact details",
+"无联系方式"
+],
+"配下の人数": [
+"Downline headcount",
+"下线人数"
+],
+"配下の全員": [
+"Entire downline",
+"全体下线"
+],
+"配下を開閉": [
+"Expand/collapse downline",
+"展开/收起下线"
+],
+"配信・設定": [
+"Broadcast / Settings",
+"群发・设置"
+],
+"鮮度の期限": [
+"Data freshness limit",
+"数据时效期限"
+],
+"（準備中）": [
+"(Coming soon)",
+"（筹备中）"
+],
+"／ プラン": [
+" / Plan",
+"／ 套餐"
+],
+"／ ランク": [
+" / Rank",
+"／ 等级"
+],
+"／ 成功率": [
+" / Success rate",
+"／ 成功率"
+],
+"／ 理由:": [
+" / Reason:",
+"／ 原因:"
+],
+"30日利用率": [
+"30-day usage rate",
+"30日使用率"
+],
+"OFFにする": [
+"Turn OFF",
+"设为OFF"
+],
+"← その他へ": [
+"← Back to More",
+"← 返回其他"
+],
+"あなたの情報": [
+"Your information",
+"您的信息"
+],
+"があります（": [
+"available (",
+"有（"
+],
+"ご紹介ページ": [
+"Your referral page",
+"您的推荐页面"
+],
+"すべての分類": [
+"All categories",
+"所有分类"
+],
+"すべての種類": [
+"All types",
+"所有类型"
+],
+"のどれかです": [
+"must be one of these",
+"须为其中之一"
+],
+"の必要ランク": [
+"required rank",
+"所需等级"
+],
+"はありません": [
+"none",
+"没有"
+],
+"は使えません": [
+"unavailable",
+"不可用"
+],
+"は準備中です": [
+"coming soon",
+"筹备中"
+],
+"まだいません": [
+"No one yet",
+"暂无人员"
+],
+"よくある質問": [
+"Frequently asked questions",
+"常见问题"
+],
+"を削除します": [
+"to be deleted",
+"将被删除"
+],
+"を完了にする": [
+"mark complete",
+"标为完成"
+],
+"アクティブ率": [
+"Active rate",
+"有效会员占比"
+],
+"カンマ区切り": [
+"Comma-separated",
+"以逗号分隔"
+],
+"ダウンロード": [
+"Download",
+"下载"
+],
+"バイナリ 右": [
+"Binary Right",
+"双轨 右"
+],
+"バイナリ 左": [
+"Binary Left",
+"双轨 左"
+],
+"バックアップ": [
+"Backup",
+"备份"
+],
+"パスワードは": [
+"Password",
+"密码"
+],
+"フォローメモ": [
+"Follow-up notes",
+"跟进备注"
+],
+"ページを作る": [
+"Create page",
+"创建页面"
+],
+"ホームに戻る": [
+"Back to Home",
+"返回首页"
+],
+"ランクと機能": [
+"Ranks and features",
+"等级与功能"
+],
+"ランクの並び": [
+"Rank order",
+"等级顺序"
+],
+"ランクの分布": [
+"Rank distribution",
+"等级分布"
+],
+"ランク候補者": [
+"Rank candidates",
+"晋级候选人"
+],
+"リーダー分析": [
+"Leader analysis",
+"领导人分析"
+],
+"リーダー向け": [
+"For leaders",
+"适合领导人"
+],
+"リーダー研修": [
+"Leader training",
+"领导人培训"
+],
+"・問い合わせ": [
+" / Inquiries",
+"・咨询"
+],
+"下書きを作る": [
+"Create draft",
+"创建草稿"
+],
+"不正なデータ": [
+"Invalid data",
+"无效数据"
+],
+"予約者を見る": [
+"View attendees",
+"查看预约者"
+],
+"件 ／ 変更": [
+"items / Changes",
+"条 ／ 更改"
+],
+"件 ／ 資料": [
+"items / Materials",
+"条 ／ 资料"
+],
+"会員ポータル": [
+"Member portal",
+"会员门户"
+],
+"会員ログイン": [
+"Member login",
+"会员登录"
+],
+"作成して公開": [
+"Create and publish",
+"创建并公开"
+],
+"作成しました": [
+"Created",
+"已创建"
+],
+"値が不正です": [
+"Invalid value",
+"数值无效"
+],
+"公開したあと": [
+"After publishing",
+"公开后"
+],
+"分類から探す": [
+"Browse categories",
+"按分类查找"
+],
+"利用できます": [
+"Available",
+"可用"
+],
+"利用率が低い": [
+"Low usage rate",
+"使用率偏低"
+],
+"反映しました": [
+"Applied",
+"已应用"
+],
+"取り消し済み": [
+"Revoked",
+"已撤销"
+],
+"名前（必須）": [
+"Name (required)",
+"姓名（必填）"
+],
+"問い合わせは": [
+"Inquiries",
+"咨询"
+],
+"変更しました": [
+"Changed",
+"已更改"
+],
+"委任範囲のみ": [
+"Delegated scope only",
+"仅授权范围"
+],
+"学習ステップ": [
+"Learning steps",
+"学习步骤"
+],
+"履歴の最新日": [
+"Latest history date",
+"最新记录日期"
+],
+"推測しません": [
+"No assumptions",
+"不作推测"
+],
+"文字までです": [
+"characters max.",
+"字符以内"
+],
+"最上位の直下": [
+"Directly below the top",
+"最顶层的直属下级"
+],
+"月の通数上限": [
+"Monthly message limit",
+"每月消息上限"
+],
+"有効な人数:": [
+"Active headcount:",
+"有效人数:"
+],
+"未対応に戻す": [
+"Reopen",
+"恢复为待处理"
+],
+"未接続のため": [
+"Not connected, so",
+"由于未连接"
+],
+"版 ／ 保存": [
+"version / Save",
+"版 ／ 保存"
+],
+"現在のランク": [
+"Current rank",
+"当前等级"
+],
+"理由（必須）": [
+"Reason (required)",
+"原因（必填）"
+],
+"編集をやめる": [
+"Cancel editing",
+"取消编辑"
+],
+"要対応ボード": [
+"To-do board",
+"待处理看板"
+],
+"見込み客メモ": [
+"Prospect notes",
+"潜在客户备注"
+],
+"解決率が低い": [
+"Low resolution rate",
+"解决率偏低"
+],
+"認証アプリの": [
+"Authenticator app's",
+"身份验证应用的"
+],
+"認証情報なし": [
+"No credentials",
+"无认证信息"
+],
+"認証率が低い": [
+"Low verification rate",
+"认证率偏低"
+],
+"読み込み中…": [
+"Loading…",
+"加载中…"
+],
+"講師（任意）": [
+"Instructor (optional)",
+"讲师（选填）"
+],
+"資料ファイル": [
+"Material file",
+"资料文件"
+],
+"返信して完了": [
+"Reply and complete",
+"回复并完成"
+],
+"退会ではなく": [
+"Not cancelled",
+"并非已退会"
+],
+"退会者を含む": [
+"Including cancelled members",
+"含已退会会员"
+],
+"運用費: 月": [
+"Operating costs: monthly",
+"运营费用: 每月"
+],
+"選択しました": [
+"Selected",
+"已选中"
+],
+"配下の全会員": [
+"All downline members",
+"全体下线会员"
+],
+"開催済みです": [
+"Event ended",
+"活动已结束"
+],
+"鮮度の期限は": [
+"Data freshness limit",
+"数据时效期限为"
+],
+"（日本時間）": [
+"(Japan time)",
+"（日本时间）"
+],
+"）／ 左pt": [
+") / Left pt",
+"）／ 左pt"
+],
+"／ バイナリ": [
+" / Binary",
+"／ 双轨"
+],
+"／ 予定あり": [
+" / Scheduled",
+"／ 已有日程"
+],
+"URLをコピー": [
+"Copy URL",
+"复制URL"
+],
+"Zoomを開く": [
+"Open Zoom",
+"打开Zoom"
+],
+"← 自分に戻る": [
+"← Back to me",
+"← 返回本人"
+],
+"あなたの配下で": [
+"In your downline",
+"在您的下线中"
+],
+"お知らせを送る": [
+"Send notice",
+"发送通知"
+],
+"この設定に戻す": [
+"Restore these settings",
+"恢复此设置"
+],
+"つの日を比べる": [
+"dates to compare",
+"个日期比较"
+],
+"に変わった人数": [
+"members who changed to",
+"变为该状态的人数"
+],
+"の連携を解除し": [
+"unlink",
+"解除关联"
+],
+"まだありません": [
+"None yet",
+"暂无"
+],
+"よろしいですか": [
+"Are you sure",
+"是否确认"
+],
+"グループ総人数": [
+"Total group members",
+"团队总人数"
+],
+"コピーしました": [
+"Copied",
+"已复制"
+],
+"セミナー・予約": [
+"Seminars / Bookings",
+"研讨会・预约"
+],
+"ドラッグで移動": [
+"Drag to pan",
+"拖动以移动"
+],
+"バイナリの左右": [
+"Binary left/right",
+"双轨左右"
+],
+"ページのURL": [
+"Page URL",
+"页面URL"
+],
+"上限でスキップ": [
+"Skipped due to limit",
+"因超限跳过"
+],
+"不労所得が確実": [
+"Guaranteed passive income",
+"保证被动收入"
+],
+"不明な機能です": [
+"Unknown feature",
+"未知功能"
+],
+"不明な設定です": [
+"Unknown setting",
+"未知设置"
+],
+"人 → 変更後": [
+"people → After change",
+"人 → 更改后"
+],
+"人数が多いため": [
+"Due to the large headcount",
+"由于人数较多"
+],
+"作成しました:": [
+"Created:",
+"已创建:"
+],
+"個人営業ページ": [
+"Personal sales page",
+"个人销售页面"
+],
+"元に戻せません": [
+"This cannot be undone",
+"此操作无法撤销"
+],
+"公式マイページ": [
+"Official member page",
+"官方会员主页"
+],
+"公式マニュアル": [
+"Official manual",
+"官方手册"
+],
+"出典が必要です": [
+"Source required",
+"需要来源"
+],
+"出典と版が必要": [
+"Source and version required",
+"需要来源和版本"
+],
+"初期パスワード": [
+"Initial password",
+"初始密码"
+],
+"利用できる人数": [
+"Eligible headcount",
+"可使用人数"
+],
+"委任範囲の会員": [
+"Members in delegated scope",
+"授权范围内的会员"
+],
+"学習の進み具合": [
+"Learning progress",
+"学习进度"
+],
+"履歴の最新日:": [
+"Latest history date:",
+"最新记录日期:"
+],
+"左÷(左+右)": [
+"Left÷(Left+Right)",
+"左÷(左+右)"
+],
+"新人の学習未完": [
+"New member learning incomplete",
+"新会员学习未完成"
+],
+"方針だけで計算": [
+"Calculated from policy only",
+"仅按规则计算"
+],
+"日月火水木金土": [
+"Sun Mon Tue Wed Thu Fri Sat",
+"日一二三四五六"
+],
+"最上位から表示": [
+"Show from the top",
+"从最顶层显示"
+],
+"最高達成ランク": [
+"Highest achieved rank",
+"历史最高等级"
+],
+"有効会員の推移": [
+"Active member trends",
+"有效会员趋势"
+],
+"有効期限は1〜": [
+"Expiration is 1-",
+"有效期为1〜"
+],
+"機能ごとの条件": [
+"Feature requirements",
+"各功能条件"
+],
+"比較できる日が": [
+"Comparable dates",
+"可比较日期"
+],
+"版が上がります": [
+"Version will increase",
+"版本将升级"
+],
+"状態が不正です": [
+"Invalid status",
+"状态无效"
+],
+"状態が有効の人": [
+"Members with Active status",
+"状态为有效的会员"
+],
+"画面に収めます": [
+"Fit on screen",
+"适应屏幕"
+],
+"登録できるのは": [
+"Registration is limited to",
+"可注册的范围为"
+],
+"登録の承認依頼": [
+"Registration approval request",
+"注册批准请求"
+],
+"登録日（から）": [
+"Registration date (from)",
+"注册日期（起）"
+],
+"登録日（まで）": [
+"Registration date (to)",
+"注册日期（止）"
+],
+"直紹介メンバー": [
+"Direct referral members",
+"直接推荐会员"
+],
+"確認済みにする": [
+"Mark as verified",
+"标为已确认"
+],
+"種別が不正です": [
+"Invalid type",
+"类别无效"
+],
+"種類が不正です": [
+"Invalid type",
+"类型无效"
+],
+"管理操作の記録": [
+"Admin action records",
+"管理操作记录"
+],
+"管理者ログイン": [
+"Admin login",
+"管理员登录"
+],
+"系列のフォロー": [
+"Branch follow-up",
+"支线跟进"
+],
+"系列の資料管理": [
+"Branch materials management",
+"支线资料管理"
+],
+"終了日に状態が": [
+"Status on the end date",
+"结束日期的状态"
+],
+"組織の基本表示": [
+"Basic organization view",
+"组织基本视图"
+],
+"色＝タイトル:": [
+"Color = Rank:",
+"颜色＝等级:"
+],
+"連絡先（任意）": [
+"Contact details (optional)",
+"联系方式（选填）"
+],
+"配信できません": [
+"Cannot send",
+"无法发送"
+],
+"高度なレポート": [
+"Advanced reports",
+"高级报告"
+],
+"／ データ更新": [
+" / Data update",
+"／ 数据更新"
+],
+"／ ポジション": [
+" / Position",
+"／ 位置"
+],
+"／ 直近30日": [
+" / Last 30 days",
+"／ 最近30天"
+],
+"FAQ自己解決率": [
+"FAQ self-service resolution rate",
+"FAQ自助解决率"
+],
+"OFF（初期値）": [
+"OFF (default)",
+"OFF（默认值）"
+],
+"ZoomのURL": [
+"Zoom URL",
+"Zoom的URL"
+],
+"」の必要ランク「": [
+"\" required rank \"",
+"」所需等级「"
+],
+"お知らせ・FAQ": [
+"Notices / FAQ",
+"通知・FAQ"
+],
+"から利用できます": [
+"and above",
+"起可用"
+],
+"から表示されます": [
+"shown from",
+"起显示"
+],
+"が目的であること": [
+"is the purpose",
+"为目的"
+],
+"ここを中心に表示": [
+"Center here",
+"以此为中心显示"
+],
+"さらに下の階層は": [
+"Further levels below",
+"更下层"
+],
+"さんの問い合わせ": [
+"'s inquiry",
+"的咨询"
+],
+"さんの次回対応日": [
+"'s next follow-up date",
+"的下次跟进日期"
+],
+"その期間に状態が": [
+"Status during that period",
+"该期间的状态"
+],
+"に登録する秘密鍵": [
+"secret key to register with",
+"注册用密钥"
+],
+"の日付が不正です": [
+"has an invalid date",
+"的日期无效"
+],
+"の日時が不正です": [
+"has an invalid date/time",
+"的日期时间无效"
+],
+"エンロールの系列": [
+"Enrollment branch",
+"推荐关系支线"
+],
+"カレンダーに追加": [
+"Add to calendar",
+"添加到日历"
+],
+"キーワードで探す": [
+"Search by keyword",
+"按关键词搜索"
+],
+"スタッフのみ必須": [
+"Required for staff only",
+"仅工作人员必填"
+],
+"セミナーの予約と": [
+"Seminar bookings and",
+"研讨会预约及"
+],
+"バイナリ元データ": [
+"Binary source data",
+"双轨原始数据"
+],
+"ページに出る名前": [
+"Name shown on the page",
+"页面显示的姓名"
+],
+"予定はありません": [
+"No schedule",
+"暂无日程"
+],
+"仮想の配置を試す": [
+"Try hypothetical placement",
+"尝试假设安置"
+],
+"会員CSVを出力": [
+"Export member CSV",
+"导出会员CSV"
+],
+"例外はありません": [
+"No exceptions",
+"无例外"
+],
+"全体の状況を一覧": [
+"Overview of all activity",
+"整体状况一览"
+],
+"全体表示は全員を": [
+"Fit all shows everyone",
+"显示全部将所有人"
+],
+"全体表示をやめる": [
+"Exit fit-all view",
+"退出显示全部"
+],
+"共有リンクを作る": [
+"Create share link",
+"创建共享链接"
+],
+"初期パスワード:": [
+"Initial password:",
+"初始密码:"
+],
+"動画の公開に必須": [
+"Required to publish videos",
+"公开视频时必需"
+],
+"同期成功率が低い": [
+"Low sync success rate",
+"同步成功率偏低"
+],
+"名前・IDで検索": [
+"Search by name / ID",
+"按姓名・ID搜索"
+],
+"問い合わせ上位を": [
+"Top inquiries",
+"高频咨询"
+],
+"困ったときの案内": [
+"Help guide",
+"帮助指南"
+],
+"変更がありません": [
+"No changes",
+"无更改"
+],
+"戻す理由（必須）": [
+"Reason for reverting (required)",
+"回退原因（必填）"
+],
+"手入力・出典必須": [
+"Manual entry / Source required",
+"手动输入・来源必填"
+],
+"承認が未実施です": [
+"Approval not completed",
+"尚未批准"
+],
+"新しいパスワード": [
+"New password",
+"新密码"
+],
+"新しい資料を作る": [
+"Create new materials",
+"新建资料"
+],
+"日のお知らせ上限": [
+"daily notice limit",
+"每日通知上限"
+],
+"旧版はありません": [
+"No previous versions",
+"暂无旧版"
+],
+"有効÷配下の全員": [
+"Active÷Entire downline",
+"有效÷全体下线"
+],
+"有効会員数の推移": [
+"Active member count trends",
+"有效会员人数趋势"
+],
+"未読はありません": [
+"No unread notices",
+"无未读通知"
+],
+"本文は準備中です": [
+"Content coming soon",
+"正文筹备中"
+],
+"権限がありません": [
+"Permission denied",
+"无权限"
+],
+"欠落・循環・重複": [
+"Missing / Cycles / Duplicates",
+"缺失・循环・重复"
+],
+"次のランクの目安": [
+"Guide to the next rank",
+"下一等级参考"
+],
+"減った人（退会）": [
+"Members lost (Cancelled)",
+"减少人数（已退会）"
+],
+"状態が変わった人": [
+"Members with status changes",
+"状态已变化的会员"
+],
+"現在のパスワード": [
+"Current password",
+"当前密码"
+],
+"空のファイルです": [
+"File is empty",
+"文件为空"
+],
+"管理者として入る": [
+"Log in as Admin",
+"以管理员身份登录"
+],
+"系列どうしの比較": [
+"Compare branches",
+"支线间比较"
+],
+"系列へのお知らせ": [
+"Branch notices",
+"支线通知"
+],
+"紹介リンクの案内": [
+"Referral link guide",
+"推荐链接指南"
+],
+"組織の人数の推移": [
+"Organization headcount trends",
+"组织人数趋势"
+],
+"組織図の基本表示": [
+"Basic organization chart",
+"组织图基本视图"
+],
+"解決しないときは": [
+"If unresolved",
+"如仍未解决"
+],
+"資料は準備中です": [
+"Materials coming soon",
+"资料筹备中"
+],
+"資料・マニュアル": [
+"Materials / Manuals",
+"资料・手册"
+],
+"資料・動画を検索": [
+"Search materials / videos",
+"搜索资料・视频"
+],
+"載せられる資料は": [
+"Materials available to include",
+"可展示的资料"
+],
+"退会・停止を含む": [
+"Including Cancelled / Suspended",
+"含已退会・已停用"
+],
+"配下はありません": [
+"No downline",
+"无下线"
+],
+"開始（日本時間）": [
+"Start (Japan time)",
+"开始（日本时间）"
+],
+"FAQは準備中です": [
+"FAQ coming soon",
+"FAQ筹备中"
+],
+"FAQ・問い合わせ": [
+"FAQ / Inquiries",
+"FAQ・咨询"
+],
+"LINE一斉配信:": [
+"LINE broadcast:",
+"LINE群发:"
+],
+"LINE配信・設定": [
+"LINE broadcast / Settings",
+"LINE群发・设置"
+],
+"あなたが使える機能": [
+"Your available features",
+"您可使用的功能"
+],
+"あなたが紹介した方": [
+"People you referred",
+"您推荐的人"
+],
+"あなたの配下の動き": [
+"Your downline activity",
+"您的下线动态"
+],
+"から開いてください": [
+"open from",
+"请通过此处打开"
+],
+"が並びにありません": [
+"is missing from the order",
+"不在排序中"
+],
+"が必ず表示されます": [
+"is always displayed",
+"始终显示"
+],
+"この内容で反映する": [
+"Apply these changes",
+"应用这些更改"
+],
+"さんの問い合わせ:": [
+"'s inquiry:",
+"的咨询:"
+],
+"さんの学習が未完了": [
+"'s learning is incomplete",
+"的学习尚未完成"
+],
+"さんの次回対応日（": [
+"'s next follow-up date (",
+"的下次跟进日期（"
+],
+"そのポジション配下": [
+"Downline of that position",
+"该位置的下线"
+],
+"で保存して選びます": [
+"save and select using",
+"保存后选择"
+],
+"で指定してください": [
+"specify using",
+"请使用以下格式指定"
+],
+"で確認してください": [
+"check at",
+"请在此确认"
+],
+"の履歴がありません": [
+"has no history",
+"无记录"
+],
+"は使えなくなります": [
+"will become unavailable",
+"将无法使用"
+],
+"を入力してください": [
+"please enter",
+"请输入"
+],
+"エンロール元データ": [
+"Enrollment source data",
+"推荐关系原始数据"
+],
+"カテゴリが不正です": [
+"Invalid category",
+"分类无效"
+],
+"カーボーナスの試算": [
+"Car bonus estimate",
+"汽车奖金估算"
+],
+"スプレッドシートの": [
+"Spreadsheet's",
+"电子表格的"
+],
+"バイナリ右側の人数": [
+"Binary right headcount",
+"双轨右侧人数"
+],
+"バイナリ左側の人数": [
+"Binary left headcount",
+"双轨左侧人数"
+],
+"バイナリ組織の詳細": [
+"Binary organization details",
+"双轨组织详情"
+],
+"ページを作りました": [
+"Page created",
+"页面已创建"
+],
+"ユーザー名は英数字": [
+"Username uses letters and numbers",
+"用户名须为英文字母和数字"
+],
+"ランク別プレビュー": [
+"Preview by rank",
+"按等级预览"
+],
+"リーダーごとの動き": [
+"Activity by leader",
+"各领导人动态"
+],
+"リーダー向けの研修": [
+"Training for leaders",
+"领导人培训"
+],
+"下から質問できます": [
+"Ask a question below",
+"可在下方提问"
+],
+"今すぐバックアップ": [
+"Back up now",
+"立即备份"
+],
+"件だけ登録されます": [
+"entry only",
+"条记录"
+],
+"会員用サイトを開く": [
+"Open member site",
+"打开会员网站"
+],
+"全体の統合的な分析": [
+"Combined organization analysis",
+"整体综合分析"
+],
+"公式データから連続": [
+"Consecutive absences from official data",
+"连续未出现在官方数据中"
+],
+"出典と版が必要です": [
+"Source and version required",
+"需要来源和版本"
+],
+"動画の権利確認済み": [
+"Video rights verified",
+"已确认视频使用权"
+],
+"問い合わせへの返信": [
+"Reply to inquiry",
+"回复咨询"
+],
+"回 ／ 問い合わせ": [
+"views / Inquiries",
+"次 ／ 咨询"
+],
+"変更の理由（必須）": [
+"Reason for change (required)",
+"更改原因（必填）"
+],
+"外部共有できるのは": [
+"External sharing is limited to",
+"可对外共享的仅限于"
+],
+"対象ポジションなし": [
+"No target position",
+"无目标位置"
+],
+"復旧確認はコマンド": [
+"Restore check command",
+"恢复检查命令"
+],
+"担当者のユーザー名": [
+"Assignee's username",
+"负责人的用户名"
+],
+"携帯用の画面を見る": [
+"View mobile layout",
+"查看手机版"
+],
+"新人の学習未完など": [
+"Incomplete new member learning, etc.",
+"新会员学习未完成等"
+],
+"最後に成功した同期": [
+"Last successful sync",
+"最近一次成功同步"
+],
+"未対応の問い合わせ": [
+"Open inquiries",
+"待处理咨询"
+],
+"本文は準備中です。": [
+"Content coming soon.",
+"正文筹备中。"
+],
+"次回予定は消えます": [
+"Next schedule will be cleared",
+"下次日程将清除"
+],
+"現在のランクで判定": [
+"Based on current rank",
+"按当前等级判断"
+],
+"直下の人はいません": [
+"No direct members below",
+"无直属下级"
+],
+"系列のセミナー管理": [
+"Branch seminar management",
+"支线研讨会管理"
+],
+"系列向け資料の管理": [
+"Manage branch materials",
+"管理支线资料"
+],
+"純増＝新規−退会。": [
+"Net growth = New-Cancelled.",
+"净增＝新增−已退会。"
+],
+"紹介したい方に渡す": [
+"Share with potential referrals",
+"发送给拟推荐的人"
+],
+"紹介用の個人ページ": [
+"Personal referral page",
+"个人推荐页面"
+],
+"終了日時は必須です": [
+"End date/time required",
+"结束日期时间必填"
+],
+"経営ダッシュボード": [
+"Management dashboard",
+"经营仪表盘"
+],
+"自前計算はしません": [
+"No independent calculations",
+"不自行计算"
+],
+"要対応はありません": [
+"No to-dos",
+"无待处理事项"
+],
+"退会ではありません": [
+"Not cancelled",
+"并非已退会"
+],
+"送信は記録のみです": [
+"Sends are logged only",
+"发送仅作记录"
+],
+"連携を解除（失効）": [
+"Unlink (invalidate)",
+"解除关联（失效）"
+],
+"配信を予約しました": [
+"Send scheduled",
+"已预约发送"
+],
+"配信日時が不正です": [
+"Invalid send date/time",
+"发送日期时间无效"
+],
+"開始日の履歴に無く": [
+"Absent from start-date history",
+"不在开始日期的记录中"
+],
+"開始（空=今すぐ）": [
+"Start (blank=now)",
+"开始（空=立即）"
+],
+"鮮度の期限（時間）": [
+"Data freshness limit (hours)",
+"数据时效期限（小时）"
+],
+"お知らせはありません": [
+"No notices",
+"暂无通知"
+],
+"この機能は準備中です": [
+"Feature coming soon",
+"此功能筹备中"
+],
+"これまでの問い合わせ": [
+"Past inquiries",
+"历史咨询"
+],
+"さんの学習が未完了（": [
+"'s learning is incomplete (",
+"的学习尚未完成（"
+],
+"は今だけ表示されます": [
+"shown only now",
+"仅在此刻显示"
+],
+"まだ反映していません": [
+"Not applied yet",
+"尚未应用"
+],
+"まだ変更はありません": [
+"No changes yet",
+"暂无更改"
+],
+"まだ履歴がありません": [
+"No history yet",
+"暂无记录"
+],
+"まだ登録がありません": [
+"No registrations yet",
+"暂无注册"
+],
+"エンロール組織の詳細": [
+"Enrollment organization details",
+"推荐关系组织详情"
+],
+"エンロール／バイナリ": [
+"Enrollment / Binary",
+"推荐关系／双轨"
+],
+"ドメイン追加なら年約": [
+"Adding a domain costs about per year",
+"添加域名每年约"
+],
+"バイナリ組織図・検索": [
+"Binary organization chart / Search",
+"双轨组织图・搜索"
+],
+"ページを作る（同時に": [
+"Create page (at once",
+"创建页面（同时"
+],
+"ホイールで拡大・縮小": [
+"Scroll to zoom in / out",
+"滚轮放大・缩小"
+],
+"ユーザー名（英数字）": [
+"Username (letters and numbers)",
+"用户名（英文字母和数字）"
+],
+"一覧にないランク表記": [
+"Rank labels not in the list",
+"列表中没有的等级名称"
+],
+"公式資料に基づく内容": [
+"Based on official materials",
+"基于官方资料的内容"
+],
+"公開日時（空=すぐ）": [
+"Publish date/time (blank=now)",
+"公开日期时间（空=立即）"
+],
+"利用指標（匿名集計）": [
+"Usage metrics (anonymous totals)",
+"使用指标（匿名统计）"
+],
+"同期が拒否されました": [
+"Sync rejected",
+"同步被拒绝"
+],
+"報酬シミュレーション": [
+"Compensation simulation",
+"报酬模拟"
+],
+"成長分析・組織の推移": [
+"Growth analysis / Organization trends",
+"成长分析・组织趋势"
+],
+"戦略シミュレーション": [
+"Strategy simulation",
+"策略模拟"
+],
+"手動またはスクリプト": [
+"Manually or with a script",
+"手动或通过脚本"
+],
+"承認待ちはありません": [
+"No pending approvals",
+"无待批准项"
+],
+"承認後に利用できます": [
+"Available after approval",
+"批准后可用"
+],
+"日で指定してください": [
+"specify in days",
+"请以天为单位指定"
+],
+"日付を選んでください": [
+"Select a date",
+"请选择日期"
+],
+"最後に成功した同期:": [
+"Last successful sync:",
+"最近一次成功同步:"
+],
+"最後の成功より新しい": [
+"Newer than the last success",
+"晚于上次成功记录"
+],
+"最高達成ランクで判定": [
+"Based on highest achieved rank",
+"按历史最高等级判断"
+],
+"期限つきのページです": [
+"Page with an expiration date",
+"有有效期的页面"
+],
+"未対応の問い合わせ（": [
+"Open inquiries (",
+"待处理咨询（"
+],
+"本人を除く配下の全員": [
+"Entire downline excluding yourself",
+"不含本人的全体下线"
+],
+"申請を受け付けました": [
+"Request received",
+"已收到申请"
+],
+"白はそれ以外・未取得": [
+"White means Other / Not available",
+"白色为其他・未获取"
+],
+"直下の系列ランキング": [
+"Direct branch ranking",
+"直属支线排名"
+],
+"系列へのお知らせ配信": [
+"Send branch notices",
+"向支线发送通知"
+],
+"終了日の履歴にいる人": [
+"Members in end-date history",
+"结束日期记录中的会员"
+],
+"詳細なレポートの出力": [
+"Export detailed reports",
+"导出详细报告"
+],
+"連絡を希望していない": [
+"Does not wish to be contacted",
+"不希望被联系"
+],
+"配信を予約しました:": [
+"Send scheduled:",
+"已预约发送:"
+],
+"配信日時（空=すぐ）": [
+"Send date/time (blank=now)",
+"发送日期时间（空=立即）"
+],
+"配置シミュレーション": [
+"Placement simulation",
+"安置模拟"
+],
+"閲覧は回数だけを数え": [
+"Only view counts are tracked",
+"仅统计浏览次数"
+],
+"項目が見つかりません": [
+"Item not found",
+"未找到条目"
+],
+"1〜100000の数値": [
+"Value from 1-100000",
+"1〜100000的数值"
+],
+"1人1日のお知らせ上限": [
+"Notice limit per 1 person per 1 day",
+"每1人每1天的通知上限"
+],
+"。この機能は準備中です": [
+". This feature is coming soon",
+"。此功能筹备中"
+],
+"この例外を取り消します": [
+"Revoke this exception",
+"撤销此例外"
+],
+"さんの申請を却下します": [
+"'s request will be rejected",
+"的申请将被驳回"
+],
+"そのポジション配下のみ": [
+"Only the downline of that position",
+"仅该位置的下线"
+],
+"よくある質問（FAQ）": [
+"Frequently asked questions (FAQ)",
+"常见问题（FAQ）"
+],
+"シート1（エンロール）": [
+"Sheet 1 (Enrollment)",
+"工作表1（推荐关系）"
+],
+"テスト送信が未実施です": [
+"Test send not completed",
+"尚未测试发送"
+],
+"バイナリの左右バランス": [
+"Binary left/right balance",
+"双轨左右平衡"
+],
+"ファイルが大きすぎます": [
+"File is too large",
+"文件过大"
+],
+"マニュアル・資料・動画": [
+"Manuals / Materials / Videos",
+"手册・资料・视频"
+],
+"ランクを選んでください": [
+"Select a rank",
+"请选择等级"
+],
+"ランク候補は準備中です": [
+"Rank candidates coming soon",
+"晋级候选筹备中"
+],
+"ログインを無効にします": [
+"Disable login",
+"禁用登录"
+],
+"一斉配信を有効にします": [
+"Enable broadcasts",
+"启用群发"
+],
+"不正なfile_key": [
+"Invalid file_key",
+"无效的file_key"
+],
+"人 ／ 上限でスキップ": [
+"people / Skipped due to limit",
+"人 ／ 因超限跳过"
+],
+"今週の予定はありません": [
+"No schedule this week",
+"本周暂无日程"
+],
+"仮想の数字で報酬を試算": [
+"Estimate compensation with hypothetical figures",
+"使用假设数值估算报酬"
+],
+"仮想データでの戦略検討": [
+"Explore strategies with hypothetical data",
+"使用假设数据研究策略"
+],
+"会員が外部に共有できる": [
+"Members can share externally",
+"会员可对外共享"
+],
+"公式の登録名は出ません": [
+"Official registered name is hidden",
+"不显示官方注册姓名"
+],
+"再読み込みしてください": [
+"Please reload",
+"请重新加载"
+],
+"動画URL（動画のみ）": [
+"Video URL (video only)",
+"视频URL（仅视频）"
+],
+"同期が拒否されました:": [
+"Sync rejected:",
+"同步被拒绝:"
+],
+"学習ステップと進み具合": [
+"Learning steps and progress",
+"学习步骤与进度"
+],
+"定員は1〜100000": [
+"Capacity is 1-100000",
+"名额为1〜100000"
+],
+"戻せる履歴がありません": [
+"No history to restore",
+"无可恢复记录"
+],
+"担当・期限・メモを編集": [
+"Edit assignee / deadline / notes",
+"编辑负责人・期限・备注"
+],
+"担当者が見つかりません": [
+"Assignee not found",
+"未找到负责人"
+],
+"文字以上にしてください": [
+"characters minimum required",
+"字符以上"
+],
+"新規メンバーのフォロー": [
+"New member follow-up",
+"新会员跟进"
+],
+"日以上たまると使えます": [
+"days required to enable",
+"天以上即可使用"
+],
+"有効な人数の多い順です": [
+"Most active members first",
+"按有效人数降序排列"
+],
+"期間は366日までです": [
+"Period must be within 366 days",
+"期间不得超过366天"
+],
+"未設定(認証情報なし)": [
+"Not set(no credentials)",
+"未设置(无认证信息)"
+],
+"本でつまんで拡大・縮小": [
+"fingers to pinch-zoom in / out",
+"指捏合放大・缩小"
+],
+"状態が正しくありません": [
+"Invalid status",
+"状态不正确"
+],
+"理由を入力してください": [
+"Enter a reason",
+"请输入原因"
+],
+"管理者・スタッフを追加": [
+"Add Admin / Staff",
+"添加管理员・工作人员"
+],
+"系列向けセミナーの管理": [
+"Manage branch seminars",
+"管理支线研讨会"
+],
+"自分が直接紹介した人と": [
+"People you directly referred and",
+"您直接推荐的人及"
+],
+"自分だけが見られるメモ": [
+"Notes only you can see",
+"仅本人可见的备注"
+],
+"自分のパスワードを変更": [
+"Change my password",
+"更改我的密码"
+],
+"自分用の見込み客メモと": [
+"Your private prospect notes and",
+"您个人的潜在客户备注及"
+],
+"表示名（例: やまだ）": [
+"Display name (e.g.: Yamada)",
+"显示名称（例: 山田）"
+],
+"許可された集計での試算": [
+"Estimate using permitted aggregates",
+"使用获准的汇总数据估算"
+],
+"認証アプリの6桁コード": [
+"6-digit code from authenticator app",
+"身份验证应用的6位验证码"
+],
+"読み込みに失敗しました": [
+"Loading failed",
+"加载失败"
+],
+"返信を入力してください": [
+"Enter a reply",
+"请输入回复"
+],
+"運営の権限の委任を申請": [
+"Request delegated operating permissions",
+"申请运营权限授权"
+],
+"（現在のランクで判定）": [
+"(Based on current rank)",
+"（按当前等级判断）"
+],
+"Sheets出力に失敗:": [
+"Sheets export failed:",
+"Sheets导出失败:"
+],
+"あなたが直接紹介した人数": [
+"Number of people you directly referred",
+"您直接推荐的人数"
+],
+"このステップを完了にする": [
+"Complete this step",
+"完成此步骤"
+],
+"このページには載せません": [
+"Not shown on this page",
+"不在此页面显示"
+],
+"このページを取り消します": [
+"Revoke this page",
+"撤销此页面"
+],
+"このリンクを取り消します": [
+"Revoke this link",
+"撤销此链接"
+],
+"この日の予定はありません": [
+"No schedule for this day",
+"当天暂无日程"
+],
+"この画面は管理者のみです": [
+"This screen is for Admin only",
+"此页面仅供管理员使用"
+],
+"すべての資料・動画を見る": [
+"View all materials / videos",
+"查看所有资料・视频"
+],
+"つを本人に渡してください": [
+"items to give to the person",
+"项请交给本人"
+],
+"まで・会員だけが期限付き": [
+"max. / Members only, time-limited",
+"以内・仅会员可用，有有效期"
+],
+"よくある質問と質問の送信": [
+"FAQ and question submission",
+"常见问题与提问"
+],
+"サーバーに接続できません": [
+"Cannot connect to server",
+"无法连接服务器"
+],
+"シートを読めませんでした": [
+"Could not read sheet",
+"无法读取工作表"
+],
+"スタッフ（委任範囲のみ）": [
+"Staff (delegated scope only)",
+"工作人员（仅授权范围）"
+],
+"セミナーの予約とZoom": [
+"Seminar bookings and Zoom",
+"研讨会预约与Zoom"
+],
+"セミナー・Zoomを作る": [
+"Create seminar / Zoom",
+"创建研讨会・Zoom"
+],
+"バイナリ組織の右側の人数": [
+"Binary organization right headcount",
+"双轨组织右侧人数"
+],
+"バイナリ組織の左側の人数": [
+"Binary organization left headcount",
+"双轨组织左侧人数"
+],
+"ランクが未取得の有効会員": [
+"Active members with rank not available",
+"等级未获取的有效会员"
+],
+"ランクの分布（有効会員）": [
+"Rank distribution (active members)",
+"等级分布（有效会员）"
+],
+"ランクアップで使える機能": [
+"Features unlocked by rank advancement",
+"晋级后可用的功能"
+],
+"今月の通数上限を超えます": [
+"Monthly message limit would be exceeded",
+"将超出本月消息上限"
+],
+"会員のお知らせに届きます": [
+"Delivered to member notices",
+"发送至会员通知"
+],
+"会員のデータは使いません": [
+"Member data is not used",
+"不使用会员数据"
+],
+"会員用サイトの案内を優先": [
+"Prioritize member site guidance",
+"优先介绍会员网站"
+],
+"作ったページはありません": [
+"No pages created",
+"尚未创建页面"
+],
+"動画の権利確認が必要です": [
+"Video rights verification required",
+"需确认视频使用权"
+],
+"動画を見る（外部サイト）": [
+"Watch video (external site)",
+"观看视频（外部网站）"
+],
+"取込ログと拒否理由を確認": [
+"Check import logs and rejection reasons",
+"检查导入日志和拒绝原因"
+],
+"同時に公開できるページは": [
+"Pages publishable at once",
+"可同时公开的页面数"
+],
+"学習ステップは準備中です": [
+"Learning steps coming soon",
+"学习步骤筹备中"
+],
+"履歴の無い日は補いません": [
+"Dates without history are not filled in",
+"不补全无记录的日期"
+],
+"手動同期が拒否されました": [
+"Manual sync rejected",
+"手动同步被拒绝"
+],
+"控えてからお使いください": [
+"Save a copy before use",
+"请先保存再使用"
+],
+"本番データは変わりません": [
+"Production data will not change",
+"正式环境数据不会更改"
+],
+"次のランクまでの基本情報": [
+"Basic information for the next rank",
+"下一等级基本信息"
+],
+"状態・ランクが変わった人": [
+"Members with status / rank changes",
+"状态・等级已变化的会员"
+],
+"理由は記録されていません": [
+"No reason recorded",
+"未记录原因"
+],
+"見込み客メモ・営業ページ": [
+"Prospect notes / Sales pages",
+"潜在客户备注・销售页面"
+],
+"許可されていない形式です": [
+"Format not allowed",
+"不允许的格式"
+],
+"誰が見たかは記録しません": [
+"Viewer identities are not recorded",
+"不记录浏览者身份"
+],
+"（最高達成ランクで判定）": [
+"(Based on highest achieved rank)",
+"（按历史最高等级判断）"
+],
+"（白はそれ以外・未取得）": [
+"(White means Other / Not available)",
+"（白色为其他・未获取）"
+],
+"あなたの情報（公式データ）": [
+"Your information (official data)",
+"您的信息（官方数据）"
+],
+"お知らせを送る（サイト内）": [
+"Send notice (within the site)",
+"发送通知（站内）"
+],
+"ここに質問を書いてください": [
+"Enter your question here",
+"请在此填写问题"
+],
+"この区分の会員が使える機能": [
+"Features available to this member category",
+"此类别会员可使用的功能"
+],
+"この条件の資料は準備中です": [
+"Materials matching these criteria are coming soon",
+"符合此条件的资料筹备中"
+],
+"この画面でのみ表示されます": [
+"Shown only on this screen",
+"仅在此页面显示"
+],
+"ご本人に直接お渡しください": [
+"Give directly to the person",
+"请直接交给本人"
+],
+"と登録名を入力してください": [
+"and registered name are required",
+"并填写注册姓名"
+],
+"キーワード（カンマ区切り）": [
+"Keywords (comma-separated)",
+"关键词（以逗号分隔）"
+],
+"サーバーに接続できません。": [
+"Cannot connect to server.",
+"无法连接服务器。"
+],
+"シートを読めませんでした:": [
+"Could not read sheet:",
+"无法读取工作表:"
+],
+"バックアップに失敗しました": [
+"Backup failed",
+"备份失败"
+],
+"ホーム・お知らせ・予定など": [
+"Home / Notices / Schedule, etc.",
+"首页・通知・日程等"
+],
+"ランクアップが近い人の一覧": [
+"Members close to the next rank",
+"即将晋级的会员列表"
+],
+"予定（セミナー・Zoom）": [
+"Schedule (Seminars / Zoom)",
+"日程（研讨会・Zoom）"
+],
+"公式データの確認が古いため": [
+"Official data verification is outdated",
+"由于官方数据核实时间过久"
+],
+"収入や成果を保証しないこと": [
+"Income and results are not guaranteed",
+"不保证收入或成果"
+],
+"取り消せる例外がありません": [
+"No exceptions to revoke",
+"无可撤销的例外"
+],
+"声かけの目安になる項目です": [
+"Items to help plan follow-ups",
+"用于安排跟进的参考事项"
+],
+"手動同期が拒否されました:": [
+"Manual sync rejected:",
+"手动同步被拒绝:"
+],
+"担当範囲の分だけ表示します": [
+"Only your assigned scope is shown",
+"仅显示您负责的范围"
+],
+"有効な会員が見つかりません": [
+"No active members found",
+"未找到有效会员"
+],
+"版（例: 2026-12）": [
+"Version (e.g.: 2026-12)",
+"版本（例: 2026-12）"
+],
+"現状の指標に目立つ弱点なし": [
+"No notable weaknesses in current metrics",
+"当前指标无明显弱项"
+],
+"発行したリンクはありません": [
+"No links issued",
+"暂无已生成的链接"
+],
+"監査ログ（管理操作の記録）": [
+"Audit log (admin action records)",
+"审计日志（管理操作记录）"
+],
+"系列ごとの人数や動きの集計": [
+"Headcount and activity totals by branch",
+"各支线人数与动态统计"
+],
+"系列内の人へのフォロー管理": [
+"Manage follow-ups within your branch",
+"管理支线内成员的跟进"
+],
+"系列別人数（最上位の直下）": [
+"Headcount by branch (directly below the top)",
+"各支线人数（最顶层的直属下级）"
+],
+"紹介用のページを作って共有": [
+"Create and share a referral page",
+"创建并共享推荐页面"
+],
+"紹介者に直接お尋ねください": [
+"Contact your sponsor directly",
+"请直接联系推荐人"
+],
+"終了（必須・366日まで）": [
+"End (required / Within 366 days)",
+"结束（必填・366天以内）"
+],
+"自分自身は無効にできません": [
+"You cannot disable yourself",
+"无法停用自己的账户"
+],
+"言語（任意・例: 日本語）": [
+"Language (optional / e.g.: Japanese)",
+"语言（选填・例: 日语）"
+],
+"設定は管理者だけが変更でき": [
+"Only Admin can change settings",
+"仅管理员可更改设置"
+],
+"許可されていない形式です:": [
+"Format not allowed:",
+"不允许的格式:"
+],
+"長押しでコピーしてください": [
+"Press and hold to copy",
+"请长按复制"
+],
+"開始と終了を入れてください": [
+"Enter start and end dates",
+"请输入开始和结束日期"
+],
+"開発用（このPCからのみ）": [
+"Development only (from this PC only)",
+"开发专用（仅限此PC）"
+],
+"LINE一斉配信はOFFです": [
+"LINE broadcasts are OFF",
+"LINE群发为OFF"
+],
+"あなたの紹介の系列にいる全員": [
+"Everyone in your referral branch",
+"您的推荐支线中的所有人"
+],
+"そのユーザー名は使用済みです": [
+"Username already in use",
+"该用户名已被使用"
+],
+"つのファイルを選んでください": [
+"files to select",
+"个文件请选择"
+],
+"もう一度ログインしてください": [
+"Please log in again",
+"请重新登录"
+],
+"データが古い可能性があります": [
+"Data may be outdated",
+"数据可能已过时"
+],
+"ランクの名前が重複しています": [
+"Duplicate rank names",
+"等级名称重复"
+],
+"人はリスト表示で確認できます": [
+"people can be viewed in the list",
+"人可在列表中查看"
+],
+"会員ID（例: M0003）": [
+"Member ID (e.g.: M0003)",
+"会员ID（例: M0003）"
+],
+"個別の例外は人数に含みません": [
+"Individual exceptions are excluded from headcounts",
+"人数不含个别例外"
+],
+"公式の表記に合わせてください": [
+"Use official labels",
+"请使用官方名称"
+],
+"公式データの自分の情報と人数": [
+"Your information and headcount from official data",
+"官方数据中的个人信息与人数"
+],
+"出典（例: 公式マイページ）": [
+"Source (e.g.: Official member page)",
+"来源（例: 官方会员主页）"
+],
+"出典（例: 公式マニュアル）": [
+"Source (e.g.: Official manual)",
+"来源（例: 官方手册）"
+],
+"営業用の公開してよい資料だけ": [
+"Only sales materials approved for public use",
+"仅限可公开用于销售的资料"
+],
+"回答（公式資料に基づく内容）": [
+"Answer (based on official materials)",
+"回答（基于官方资料的内容）"
+],
+"変更の理由を入力してください": [
+"Enter the reason for change",
+"请输入更改原因"
+],
+"変更はすぐ会員に反映されます": [
+"Changes apply to members immediately",
+"更改将立即对会员生效"
+],
+"変更を保存（版が上がります）": [
+"Save changes (version will increase)",
+"保存更改（版本将升级）"
+],
+"委任範囲の会員IDが必要です": [
+"Member ID required for delegated scope",
+"授权范围需要会员ID"
+],
+"学習が終わると自動で消えます": [
+"Automatically removed when learning is complete",
+"学习完成后自动消失"
+],
+"成功した同期はまだありません": [
+"No successful sync yet",
+"尚无成功同步"
+],
+"担当範囲の分だけ表示します。": [
+"Only your assigned scope is shown.",
+"仅显示您负责的范围。"
+],
+"未取得（退会ではありません）": [
+"Not available (not cancelled)",
+"未获取（并非已退会）"
+],
+"本番データは変わっていません": [
+"Production data is unchanged",
+"正式环境数据未更改"
+],
+"次回以降に戻ることがあります": [
+"May reappear in a future sync",
+"可能在后续同步中重新出现"
+],
+"2つのファイルを選んでください": [
+"Select 2 files",
+"请选择2个文件"
+],
+"FAQを追加（出典と版が必要）": [
+"Add FAQ (source and version required)",
+"添加FAQ（需要来源和版本）"
+],
+"さんから利用申請が届いています": [
+"has requested access",
+"已提交使用申请"
+],
+"バイナリ組織の左・右にいる人数": [
+"Headcount on the left / right of the Binary organization",
+"双轨组织左・右两侧的人数"
+],
+"ユーザー名は英数字3〜32文字": [
+"Username must be 3-32 letters and numbers",
+"用户名须为3〜32个英文字母和数字"
+],
+"ランク履歴（手入力・出典必須）": [
+"Rank history (manual entry / Source required)",
+"等级记录（手动输入・来源必填）"
+],
+"上限を超えた人には送られません": [
+"Recipients over the limit will not receive messages",
+"超出上限的人员不会收到消息"
+],
+"使用中の必要ランクは消せません": [
+"Required ranks in use cannot be deleted",
+"无法删除正在使用的所需等级"
+],
+"先に機能の設定を変えてください": [
+"Change feature settings first",
+"请先更改功能设置"
+],
+"初回取込を含む期間は数えません": [
+"Periods including the initial import are excluded",
+"不统计包含首次导入的期间"
+],
+"収入を約束する表現は使えません": [
+"Promises of income are not allowed",
+"不得使用承诺收入的表述"
+],
+"回見えなくなった場合も含みます": [
+"times absent are also included",
+"次未出现的情况也包括在内"
+],
+"基準は現在か最高のどちらかです": [
+"Basis must be current or highest rank",
+"判断标准须为当前或最高等级"
+],
+"外部共有が許可されたものだけ・": [
+"Only materials approved for external sharing /",
+"仅限允许对外共享的资料・"
+],
+"対象: 会員ID（空=全会員）": [
+"Target: Member ID (blank=all members)",
+"对象: 会员ID（空=全体会员）"
+],
+"担当者に問い合わせを送りました": [
+"Inquiry sent to the person in charge",
+"已向负责人发送咨询"
+],
+"担当者のユーザー名（空で解除）": [
+"Assignee's username (blank to clear)",
+"负责人的用户名（留空解除）"
+],
+"新しく入った人への声かけの目安": [
+"Guide to following up with new members",
+"新会员跟进参考"
+],
+"終了は開始より後にしてください": [
+"End must be after start",
+"结束时间须晚于开始时间"
+],
+"組織の推移（2つの日を比べる）": [
+"Organization trends (compare 2 dates)",
+"组织趋势（比较2个日期）"
+],
+"要確認: 一覧にないランク表記": [
+"Needs review: Rank labels not in the list",
+"待确认: 列表中没有的等级名称"
+],
+"載せられる資料はまだありません": [
+"No materials available to include yet",
+"暂无可展示的资料"
+],
+"通知とセミナー案内で利用を促す": [
+"Encourage use with notices and seminar invitations",
+"通过通知和研讨会邀请促进使用"
+],
+"配下の増減・系列・左右バランス": [
+"Downline growth/decline / Branches / Left/right balance",
+"下线增减・支线・左右平衡"
+],
+"あなたの直紹介の人とその下の全員": [
+"Your direct referrals and everyone below them",
+"您的直接推荐会员及其全部下线"
+],
+"このページでの受付は終了しました": [
+"This page is no longer accepting inquiries",
+"此页面已停止受理"
+],
+"このメモはあなただけが見られます": [
+"Only you can see these notes",
+"仅您本人可见此备注"
+],
+"は現在のランクでは利用できません": [
+"is unavailable at your current rank",
+"在当前等级下不可用"
+],
+"ひとこと（任意・400文字まで）": [
+"Short message (optional / 400 characters max.)",
+"简短留言（选填・400字符以内）"
+],
+"ログイン・ホーム画面への追加など": [
+"Login / Add to Home screen, etc.",
+"登录・添加到主屏幕等"
+],
+"不要なページを取り消してください": [
+"Revoke unused pages",
+"请撤销不需要的页面"
+],
+"公式の最新情報も確認してください": [
+"Also check the latest official information",
+"请同时确认官方最新信息"
+],
+"同期が正常に終わると記録されます": [
+"Recorded after a successful sync",
+"同步成功后记录"
+],
+"同期の無かった期間は表示しません": [
+"Periods without syncs are not shown",
+"不显示未同步的期间"
+],
+"新しいパスワード（10文字以上）": [
+"New password (10 characters minimum)",
+"新密码（10字符以上）"
+],
+"次回予定の日付が正しくありません": [
+"Invalid next scheduled date",
+"下次预定日期不正确"
+],
+"確実な回答が見つかりませんでした": [
+"No reliable answer found",
+"未找到可靠的回答"
+],
+"系列向け資料の管理（委任が必要）": [
+"Manage branch materials (delegation required)",
+"管理支线资料（需授权）"
+],
+"編集すると前の版がここに残ります": [
+"Previous versions are kept here after editing",
+"编辑后旧版将保存在此处"
+],
+"自分が直接紹介した人と、その人数": [
+"People you directly referred and their count",
+"您直接推荐的人及其人数"
+],
+"資料・マニュアル（分類から探す）": [
+"Materials / Manuals (browse categories)",
+"资料・手册（按分类查找）"
+],
+"返信（会員のお知らせに届きます）": [
+"Reply (delivered to member notices)",
+"回复（发送至会员通知）"
+],
+"連絡が来ることへの同意が必要です": [
+"Consent to being contacted is required",
+"需要对方同意被联系"
+],
+"運営・上位の方にも表示されません": [
+"Hidden from operators / upline members too",
+"运营人员・上级也无法查看"
+],
+"鮮度の期限は0〜8760時間です": [
+"Data freshness limit is 0-8760 hours",
+"数据时效期限为0〜8760小时"
+],
+"（本番データは変わっていません）": [
+"(Production data is unchanged)",
+"（正式环境数据未更改）"
+],
+"このリンクはログインなしで開けます": [
+"This link opens without login",
+"此链接无需登录即可打开"
+],
+"この動画の利用権利を確認済みですか": [
+"Have you verified the rights to use this video",
+"是否已确认此视频的使用权"
+],
+"ご本人の了解なく連絡先を登録したり": [
+"Registering contact details without consent",
+"未经本人同意登记联系方式"
+],
+"しばらくしてから再試行してください": [
+"Please try again later",
+"请稍后重试"
+],
+"スタッフは自分だけを担当にできます": [
+"Staff can only assign themselves",
+"工作人员只能将自己设为负责人"
+],
+"プレビュー（まだ反映していません）": [
+"Preview (not applied yet)",
+"预览（尚未应用）"
+],
+"下の一覧から編集・非公開にできます": [
+"Edit / make private from the list below",
+"可从下方列表编辑・设为不公开"
+],
+"個別の情報は一時的に表示できません": [
+"Individual information is temporarily unavailable",
+"个人信息暂时无法显示"
+],
+"同期が正常に終わった日だけ選べます": [
+"Only dates with successful syncs are selectable",
+"仅可选择同步成功的日期"
+],
+"名前またはIDで検索（2文字以上）": [
+"Search by name or ID (2 characters minimum)",
+"按姓名或ID搜索（2字符以上）"
+],
+"変更履歴（新しい順・100件まで）": [
+"Change history (newest first / 100 items max.)",
+"更改记录（由新到旧・100条以内）"
+],
+"外部に共有（72時間・50回まで）": [
+"Share externally (72 hours / 50 views max.)",
+"对外共享（72小时・50次以内）"
+],
+"最新の履歴の日の紹介関係で数えます": [
+"Counted using referral relationships on the latest history date",
+"按最新记录日期的推荐关系统计"
+],
+"系列へのお知らせ配信（委任が必要）": [
+"Send branch notices (delegation required)",
+"向支线发送通知（需授权）"
+],
+"自分の系列すべての階層を展開・検索": [
+"Expand / search all levels of your branch",
+"展开・搜索本人支线的全部层级"
+],
+"要確認: ランクが未取得の有効会員": [
+"Needs review: Active members with rank not available",
+"待确认: 等级未获取的有效会员"
+],
+"見せてよい相手にだけ送ってください": [
+"Send only to people allowed to view it",
+"仅发送给获准查看的人"
+],
+"資料の詳細画面で発行したリンクです": [
+"Links issued from material detail pages",
+"从资料详情页生成的链接"
+],
+"開始は終了より前の日にしてください": [
+"Start date must be before end date",
+"开始日期须早于结束日期"
+],
+"鮮度の期限（時間。0=確認しない）": [
+"Data freshness limit (hours. 0=do not check)",
+"数据时效期限（小时。0=不检查）"
+],
+"この動画の利用権利を確認済みですか？": [
+"Have you verified the rights to use this video?",
+"是否已确认此视频的使用权？"
+],
+"その期間に初めて同期で確認された人数": [
+"People first detected by sync during the period",
+"该期间首次通过同步确认的人数"
+],
+"キーワードで探す（例: 紹介リンク）": [
+"Search by keyword (e.g.: Referral link)",
+"按关键词搜索（例: 推荐链接）"
+],
+"ランクの条件だけを一時的に満たします": [
+"Temporarily satisfies only the rank requirement",
+"仅临时满足等级条件"
+],
+"ランクは公式データの値のみ表示します": [
+"Only ranks from official data are shown",
+"仅显示官方数据中的等级"
+],
+"会員IDと登録名を入力してください。": [
+"Enter your member ID and registered name.",
+"请输入会员ID和注册姓名。"
+],
+"共有ノートの最新スナップショットから": [
+"From the latest shared-note snapshot",
+"从共享笔记的最新快照"
+],
+"収入や成果を保証する表現は使えません": [
+"Promises of income or results are not allowed",
+"不得使用保证收入或成果的表述"
+],
+"変更の理由は履歴と監査ログに残ります": [
+"Change reasons are saved in history and audit logs",
+"更改原因将保存在历史记录与审计日志中"
+],
+"履歴は同期が正常に終わった日だけです": [
+"History includes only successful sync dates",
+"仅记录同步成功的日期"
+],
+"必要ランクがランクの並びにありません": [
+"Required rank is missing from the rank order",
+"所需等级不在等级排序中"
+],
+"次のランクまでの基本情報（本人のみ）": [
+"Basic information for the next rank (self only)",
+"下一等级基本信息（仅本人）"
+],
+"系列向けセミナーの管理（委任が必要）": [
+"Manage branch seminars (delegation required)",
+"管理支线研讨会（需授权）"
+],
+"FILE_SIGN_SECRET未設定": [
+"FILE_SIGN_SECRET not set",
+"未设置FILE_SIGN_SECRET"
+],
+"ファイルが大きすぎます(50MBまで)": [
+"File is too large(50MB max.)",
+"文件过大(50MB以内)"
+],
+"公式の条件が確認できるまで表示しません": [
+"Hidden until official requirements are verified",
+"确认官方条件前不予显示"
+],
+"公開中の説明会・セミナーの予定を載せる": [
+"Show published briefing / seminar schedules",
+"展示已公开的说明会・研讨会日程"
+],
+"動画の権利確認済み（動画の公開に必須）": [
+"Video rights verified (required to publish videos)",
+"已确认视频使用权（公开视频时必需）"
+],
+"同期が正常に終わった日だけ比較できます": [
+"Only dates with successful syncs can be compared",
+"仅可比较同步成功的日期"
+],
+"同期が正常に終わった日だけ記録されます": [
+"Only dates with successful syncs are recorded",
+"仅记录同步成功的日期"
+],
+"履歴がたまると推移グラフが表示されます": [
+"Trend charts appear as history accumulates",
+"积累记录后显示趋势图"
+],
+"最新の内容は公式サイトでご確認ください": [
+"Check the official site for the latest details",
+"请在官方网站查看最新内容"
+],
+"最新は公式マイページで確認してください": [
+"Check the official member page for the latest information",
+"请在官方会员主页查看最新信息"
+],
+"発行した外部共有リンクの確認・取り消し": [
+"Review / revoke issued external share links",
+"查看・撤销已生成的对外共享链接"
+],
+"）。公式の最新情報も確認してください。": [
+"). Also check the latest official information.",
+"）。请同时确认官方最新信息。"
+],
+"この例外を取り消します。よろしいですか？": [
+"Revoke this exception. Are you sure?",
+"将撤销此例外。是否确认？"
+],
+"この機能は現在のランクでは利用できません": [
+"This feature is unavailable at your current rank",
+"当前等级无法使用此功能"
+],
+"さんの申請を却下します。よろしいですか？": [
+"'s request will be rejected. Are you sure?",
+"的申请将被驳回。是否确认？"
+],
+"で変更前後の人数を確認してから保存します": [
+"to check headcounts before and after changes, then save",
+"确认更改前后的人数后保存"
+],
+"スプレッドシートのファイルをアップロード": [
+"Upload spreadsheet files",
+"上传电子表格文件"
+],
+"データが古い可能性があります（最終更新:": [
+"Data may be outdated (last updated:",
+"数据可能已过时（最后更新:"
+],
+"ランクは公式データの値をそのまま使います": [
+"Ranks are used exactly as provided in official data",
+"等级直接采用官方数据中的值"
+],
+"個別の情報を扱う機能は一時的に使えません": [
+"Features handling individual information are temporarily unavailable",
+"涉及个人信息的功能暂时不可用"
+],
+"委任範囲: 会員ID（スタッフのみ必須）": [
+"Delegated scope: Member ID (required for staff only)",
+"授权范围: 会员ID（仅工作人员必填）"
+],
+"認証率が低い: 会員用サイトの案内を優先": [
+"Low verification rate: Prioritize member site guidance",
+"认证率偏低: 优先介绍会员网站"
+],
+"選択しました。長押しでコピーしてください": [
+"Selected. Press and hold to copy",
+"已选中。请长按复制"
+],
+"配信日時を指定した場合はその日に数えます": [
+"Scheduled messages count toward the scheduled date",
+"指定发送日期时间时，计入该日期"
+],
+"A. 共有ノートの最新スナップショットから": [
+"A. From the latest shared-note snapshot",
+"A. 从共享笔记的最新快照"
+],
+"LINE一斉配信（テスト送信→承認→送信）": [
+"LINE broadcast (Test send→Approve→Send)",
+"LINE群发（测试发送→批准→发送）"
+],
+"LINE未接続のため、送信は記録のみです。": [
+"LINE is not connected, so sends are logged only.",
+"LINE未连接，发送仅作记录。"
+],
+"あなたの紹介の系列にいる全員（本人を除く）": [
+"Everyone in your referral branch (excluding yourself)",
+"您的推荐支线中的所有人（不含本人）"
+],
+"このリンクを取り消します。よろしいですか？": [
+"Revoke this link. Are you sure?",
+"将撤销此链接。是否确认？"
+],
+"学習ステップや資料の詳細画面に表示されます": [
+"Shown on learning step and material detail pages",
+"显示在学习步骤及资料详情页"
+],
+"本人だと確認できた場合だけ承認してください": [
+"Approve only after confirming their identity",
+"仅在确认本人身份后批准"
+],
+"終了日の同期で公式データから見えなかった人": [
+"Members absent from official data in the end-date sync",
+"结束日期同步时未出现在官方数据中的会员"
+],
+"自分用の見込み客メモと、紹介用の個人ページ": [
+"Private prospect notes and a personal referral page",
+"个人潜在客户备注与个人推荐页面"
+],
+"載せる資料（外部共有が許可されたものだけ・": [
+"Materials to include (only those approved for external sharing /",
+"要展示的资料（仅限允许对外共享的资料・"
+],
+"連絡を希望していない（次回予定は消えます）": [
+"Does not wish to be contacted (next schedule will be cleared)",
+"不希望被联系（将清除下次日程）"
+],
+"またはあなたのグループの方からの利用申請です": [
+"or access requests from people in your group",
+"或您团队成员的使用申请"
+],
+"件までです。不要なページを取り消してください": [
+"items max. Revoke unused pages",
+"条以内。请撤销不需要的页面"
+],
+"反映の前に必ずプレビューで内容を確認できます": [
+"You can always review a preview before applying changes",
+"应用前可通过预览确认内容"
+],
+"同期成功率が低い: 取込ログと拒否理由を確認": [
+"Low sync success rate: Check import logs and rejection reasons",
+"同步成功率偏低: 检查导入日志和拒绝原因"
+],
+"変更しました。もう一度ログインしてください。": [
+"Changed. Please log in again.",
+"已更改。请重新登录。"
+],
+"申請を受け付けました。承認後に利用できます。": [
+"Request received. Access is available after approval.",
+"已收到申请。批准后即可使用。"
+],
+"解決しないときは、ここに質問を書いてください": [
+"If unresolved, enter your question here",
+"如仍未解决，请在此填写问题"
+],
+"B. スプレッドシートのファイルをアップロード": [
+"B. Upload spreadsheet files",
+"B. 上传电子表格文件"
+],
+"ランクの並びは空でない文字列で指定してください": [
+"Rank order entries must be nonempty text",
+"等级排序须使用非空文本"
+],
+"ランクの条件は公式プログラムで定められています": [
+"Rank requirements are set by the official program",
+"等级条件由官方计划规定"
+],
+"停止＝その期間に状態が「停止」に変わった人数。": [
+"Suspended = People whose status changed to \"Suspended\" during the period.",
+"已停用＝该期间状态变为「已停用」的人数。"
+],
+"利用率が低い: 通知とセミナー案内で利用を促す": [
+"Low usage rate: Encourage use with notices and seminar invitations",
+"使用率偏低: 通过通知和研讨会邀请促进使用"
+],
+"新人の学習未完・未対応の問い合わせ・次回対応日": [
+"Incomplete new member learning / Open inquiries / Next follow-up dates",
+"新会员学习未完成・待处理咨询・下次跟进日期"
+],
+"登録用のリンクは公式マイページで確認したものを": [
+"Use registration links verified on the official member page",
+"请使用在官方会员主页确认过的注册链接"
+],
+"連絡を希望しない方へ連絡したりしないでください": [
+"Do not contact people who do not wish to be contacted",
+"请勿联系不希望被联系的人"
+],
+"」を削除します。元に戻せません。よろしいですか？": [
+"\" will be deleted. This cannot be undone. Are you sure?",
+"」将被删除。此操作无法撤销。是否确认？"
+],
+"バイナリ組織の詳細が使えるようになると表示します": [
+"Shown once Binary organization details become available",
+"双轨组织详情可用后显示"
+],
+"日付は YYYY-MM-DD で指定してください": [
+"Use the date format YYYY-MM-DD",
+"请使用YYYY-MM-DD格式指定日期"
+],
+"未取得・不明な表記の会員は一般会員として扱います": [
+"Members with unavailable / unknown rank labels are treated as general members",
+"等级未获取・名称未知的会员按普通会员处理"
+],
+"該当するFAQはありません。下から質問できます。": [
+"No matching FAQ. You can ask a question below.",
+"无匹配的FAQ。可在下方提问。"
+],
+"読み込みに失敗しました。再読み込みしてください。": [
+"Loading failed. Please reload.",
+"加载失败。请重新加载。"
+],
+"FAQ解決率が低い: 問い合わせ上位をFAQへ追加": [
+"Low FAQ resolution rate: Add top inquiries to FAQ",
+"FAQ解决率偏低: 将高频咨询添加到FAQ"
+],
+"バイナリ組織の詳細が使えるようになると表示します。": [
+"Shown once Binary organization details become available.",
+"双轨组织详情可用后显示。"
+],
+"公開したあと、下の一覧から編集・非公開にできます。": [
+"After publishing, edit / make private from the list below.",
+"公开后，可从下方列表编辑・设为不公开。"
+],
+"増えた人＝開始日の履歴に無く、終了日の履歴にいる人": [
+"Members added = Absent from start-date history, present in end-date history",
+"新增人数＝不在开始日期记录中，但在结束日期记录中的会员"
+],
+"対象: 会員ID（空=全会員。そのポジション配下）": [
+"Target: Member ID (blank=all members. Downline of that position)",
+"对象: 会员ID（空=全体会员。该位置的下线）"
+],
+"有効期限・閲覧回数を過ぎると自動で使えなくなります": [
+"Automatically disabled when expiration / view limits are exceeded",
+"超过有效期・浏览次数后自动失效"
+],
+"減った人（退会）＝終了日に状態が「退会」になった人": [
+"Members lost (Cancelled) = Members whose status is \"Cancelled\" on the end date",
+"减少人数（已退会）＝结束日期状态为「已退会」的会员"
+],
+"表示名（ページに出る名前。公式の登録名は出ません）": [
+"Display name (shown on the page. Official registered name is hidden)",
+"显示名称（页面显示的姓名。不显示官方注册姓名）"
+],
+"」が並びにありません。先に機能の設定を変えてください": [
+"\" is missing from the order. Change feature settings first",
+"」不在排序中。请先更改功能设置"
+],
+"旧版はありません（編集すると前の版がここに残ります）": [
+"No previous versions (editing keeps the prior version here)",
+"暂无旧版（编辑后旧版将保存在此处）"
+],
+"紹介リンクは公式マイページで確認・コピーしてください": [
+"Check / copy referral links from the official member page",
+"请在官方会员主页确认・复制推荐链接"
+],
+"人数が多いため、一部は「▼ 続き」から開いてください。": [
+"Due to the large headcount, open some members from \"▼ More\".",
+"由于人数较多，请从「▼ 更多」展开部分成员。"
+],
+"会員が外部に共有できる（営業用の公開してよい資料だけ）": [
+"Members can share externally (only sales materials approved for public use)",
+"会员可对外共享（仅限可公开用于销售的资料）"
+],
+"紹介リンクは公式マイページで確認・コピーしてください。": [
+"Check / copy referral links from the official member page.",
+"请在官方会员主页确认・复制推荐链接。"
+],
+"の連携を解除し、ログインを無効にします。よろしいですか？": [
+"will be unlinked and login disabled. Are you sure?",
+"将解除关联并禁用登录。是否确认？"
+],
+"まだ履歴がありません。同期が正常に終わると記録されます。": [
+"No history yet. Records are created after a successful sync.",
+"暂无记录。同步成功后将生成记录。"
+],
+"公式アカウント未接続の間は実際には送信されず記録のみです": [
+"Until the official account is connected, sends are logged but not delivered",
+"官方账户未连接期间仅记录发送，不实际发送"
+],
+"本文・説明（学習ステップや資料の詳細画面に表示されます）": [
+"Body / Description (shown on learning step and material detail pages)",
+"正文・说明（显示在学习步骤及资料详情页）"
+],
+"公開範囲: 会員ID（空=全会員。そのポジション配下のみ）": [
+"Visibility: Member ID (blank=all members. Only the downline of that position)",
+"公开范围: 会员ID（空=全体会员。仅该位置的下线）"
+],
+"期間は day / week / month のどれかです": [
+"Period must be day / week / month",
+"期间须为day / week / month之一"
+],
+"このページでの受付は終了しました。紹介者に直接お尋ねください": [
+"This page is no longer accepting inquiries. Contact your sponsor directly",
+"此页面已停止受理。请直接联系推荐人"
+],
+"の履歴がありません（同期が正常に終わった日だけ比較できます）": [
+"has no history (only successful sync dates can be compared)",
+"无记录（仅可比较同步成功的日期）"
+],
+"アクティブ率＝有効な会員÷配下の全会員（退会・停止を含む）。": [
+"Active rate = Active members÷All downline members (including Cancelled / Suspended).",
+"有效会员占比＝有效会员÷全体下线会员（含已退会・已停用）。"
+],
+"次の2つを本人に渡してください。この画面でのみ表示されます。": [
+"Give the following 2 items to the person. They are shown only on this screen.",
+"请将以下2项交给本人。仅在此页面显示。"
+],
+"公開範囲を限定していないマニュアル・資料・ページ・動画だけです": [
+"Only manuals / materials / pages / videos with unrestricted visibility",
+"仅限未限制公开范围的手册・资料・页面・视频"
+],
+"同期が正常に終わった日だけ選べます。履歴の無い日は補いません。": [
+"Only successful sync dates are selectable. Dates without history are not filled in.",
+"仅可选择同步成功的日期。不补全无记录的日期。"
+],
+"バイナリの左右＝バイナリ組織の左・右にいる人数（退会者を含む）。": [
+"Binary left/right = Headcount on the left / right of the Binary organization (including cancelled members).",
+"双轨左右＝双轨组织左・右两侧的人数（含已退会会员）。"
+],
+"公式データの確認が古いため、個別の情報は一時的に表示できません。": [
+"Official data verification is outdated, so individual information is temporarily unavailable.",
+"由于官方数据核实时间过久，个人信息暂时无法显示。"
+],
+"系列＝あなたの直紹介の人とその下の全員。有効な人数の多い順です。": [
+"Branch = Your direct referrals and everyone below them. Sorted by active headcount, highest first.",
+"支线＝您的直接推荐会员及其全部下线。按有效人数降序排列。"
+],
+"ランク候補は準備中です（公式の条件が確認できるまで表示しません）。": [
+"Rank candidates are coming soon (hidden until official requirements are verified).",
+"晋级候选筹备中（确认官方条件前不予显示）。"
+],
+"未取得・不明な表記の会員は一般会員として扱います（推測しません）。": [
+"Members with unavailable / unknown rank labels are treated as general members (no assumptions).",
+"等级未获取・名称未知的会员按普通会员处理（不作推测）。"
+],
+"確実な回答が見つかりませんでした。担当者に問い合わせを送りました。": [
+"No reliable answer found. Your inquiry has been sent to the person in charge.",
+"未找到可靠的回答。已向负责人发送咨询。"
+],
+"このページを取り消します。URLは使えなくなります。よろしいですか？": [
+"Revoke this page. Its URL will stop working. Are you sure?",
+"将撤销此页面，其URL将无法使用。是否确认？"
+],
+"停止中の会員・系列の範囲・公開停止・データ鮮度は例外でも変わりません": [
+"Exceptions do not override member suspension / branch scope / publication suspension / data freshness",
+"例外不会改变会员停用状态・支线范围・停止公开状态・数据时效要求"
+],
+"この区分の会員が使える機能（方針だけで計算。会員のデータは使いません）": [
+"Features available to this member category (calculated from policy only. Member data is not used)",
+"此类别会员可使用的功能（仅按规则计算。不使用会员数据）"
+],
+"公式データの確認が古いため、個別の情報を扱う機能は一時的に使えません。": [
+"Official data verification is outdated, so features handling individual information are temporarily unavailable.",
+"由于官方数据核实时间过久，涉及个人信息的功能暂时不可用。"
+],
+"このリンクはログインなしで開けます。見せてよい相手にだけ送ってください。": [
+"This link opens without login. Send only to people allowed to view it.",
+"此链接无需登录即可打开。仅发送给获准查看的人。"
+],
+"さんから利用申請が届いています。「その他」→「承認」で確認してください。": [
+"has requested access. Check \"Other\" → \"Approve\".",
+"已提交使用申请。请在「其他」→「批准」中查看。"
+],
+"履歴は同期が正常に終わった日だけです。同期の無かった期間は表示しません。": [
+"History includes only successful sync dates. Periods without syncs are not shown.",
+"仅记录同步成功的日期。不显示未同步的期间。"
+],
+"productionでDEV_LOGIN/TEST_LOGINは使えません": [
+"DEV_LOGIN/TEST_LOGIN cannot be used in production",
+"production中无法使用DEV_LOGIN/TEST_LOGIN"
+],
+"ページを作りました。URLは今だけ表示されます。控えてからお使いください。": [
+"Page created. The URL is shown only now. Save a copy before use.",
+"页面已创建。URL仅在此刻显示，请先保存再使用。"
+],
+"認証アプリ(Google Authenticator等)に登録する秘密鍵:": [
+"Secret key to register in an authenticator app(Google Authenticator, etc.):",
+"在身份验证应用(Google Authenticator等)中注册的密钥:"
+],
+"あなたの配下で、声かけの目安になる項目です（学習が終わると自動で消えます）。": [
+"Items to help plan follow-ups in your downline (automatically removed when learning is complete).",
+"用于安排下线跟进的参考事项（学习完成后自动消失）。"
+],
+"新規＝その期間に初めて同期で確認された人数（初回取込を含む期間は数えません）。": [
+"New = People first detected by sync during the period (periods including the initial import are excluded).",
+"新增＝该期间首次通过同步确认的人数（不统计包含首次导入的期间）。"
+],
+"新人の学習未完・未対応の問い合わせ・次回対応日。同じ対象は1件だけ登録されます。": [
+"Incomplete new member learning / Open inquiries / Next follow-up dates. Only 1 item is registered per target.",
+"新会员学习未完成・待处理咨询・下次跟进日期。同一对象仅登记1条。"
+],
+"外部共有できるのは、公開範囲を限定していないマニュアル・資料・ページ・動画だけです": [
+"External sharing is limited to manuals / materials / pages / videos with unrestricted visibility",
+"仅可对外共享未限制公开范围的手册・资料・页面・视频"
+],
+"比較できる日が2日以上たまると使えます（同期が正常に終わった日だけ記録されます）。": [
+"Available after at least 2 comparable dates accumulate (only successful sync dates are recorded).",
+"积累至少2个可比较日期后即可使用（仅记录同步成功的日期）。"
+],
+"「影響を確認」で変更前後の人数を確認してから保存します。個別の例外は人数に含みません。": [
+"Use \"Check impact\" to compare headcounts before and after changes, then save. Individual exceptions are excluded.",
+"请先用「查看影响」确认更改前后的人数，再保存。人数不含个别例外。"
+],
+"ランクの条件は公式プログラムで定められています。最新の内容は公式サイトでご確認ください。": [
+"Rank requirements are set by the official program. Check the official site for the latest details.",
+"等级条件由官方计划规定。请在官方网站查看最新内容。"
+],
+"定期同期: 未設定（手動またはスクリプト tools/auto_sync.sh で実行）": [
+"Scheduled sync: Not set (run manually or with tools/auto_sync.sh)",
+"定期同步: 未设置（手动或通过脚本tools/auto_sync.sh执行）"
+],
+"資料の詳細画面で発行したリンクです。有効期限・閲覧回数を過ぎると自動で使えなくなります。": [
+"Links issued from material detail pages. Automatically disabled when expiration / view limits are exceeded.",
+"从资料详情页生成的链接。超过有效期・浏览次数后自动失效。"
+],
+"自分の配下（エンロールの系列。本人を除く）が対象です。最新の履歴の日の紹介関係で数えます。": [
+"Applies to your downline (Enrollment branch, excluding yourself). Counted using referral relationships on the latest history date.",
+"对象为您的下线（推荐关系支线，不含本人）。按最新记录日期的推荐关系统计。"
+],
+"1人1日3件まで（上限を超えた人には送られません。配信日時を指定した場合はその日に数えます）。": [
+"Up to 3 notices per 1 person per 1 day (recipients over the limit will not receive messages. Scheduled messages count toward the scheduled date).",
+"每1人每1天最多3条（超出上限的人员不会收到消息。指定发送日期时间时，计入该日期）。"
+],
+"未取得＝退会ではなく、終了日の同期で公式データから見えなかった人（次回以降に戻ることがあります）": [
+"Not available = Not cancelled, but absent from official data in the end-date sync (may reappear in future syncs)",
+"未获取＝并非已退会，而是在结束日期同步时未出现在官方数据中（可能在后续同步中重新出现）"
+],
+"復旧確認はコマンド tools/restore_check.sh（docs/RUNBOOK.md）": [
+"Restore check command tools/restore_check.sh (docs/RUNBOOK.md)",
+"恢复检查命令为tools/restore_check.sh（docs/RUNBOOK.md）"
+],
+"退会＝その期間に状態が「退会」に変わった人数。公式データから連続3回見えなくなった場合も含みます。": [
+"Cancelled = People whose status changed to \"Cancelled\" during the period. Includes those absent from official data for 3 consecutive syncs.",
+"已退会＝该期间状态变为「已退会」的人数。包括连续3次未出现在官方数据中的人员。"
+],
+"ファイル（PDF・画像・Office・mp4 / 50MBまで・会員だけが期限付きURLで開けます）": [
+"File (PDF / Images / Office / mp4 / 50MB max. / Members only via time-limited URL)",
+"文件（PDF・图片・Office・mp4 / 50MB以内・仅会员可通过有有效期的URL打开）"
+],
+"ランクは公式データの値のみ表示します（自前計算はしません）。最新は公式マイページで確認してください。": [
+"Only ranks from official data are shown (no independent calculations). Check the official member page for the latest information.",
+"仅显示官方数据中的等级（不自行计算）。请在官方会员主页查看最新信息。"
+],
+"登録用のリンクは公式マイページで確認したものを、ご本人に直接お渡しください（このページには載せません）。": [
+"Give registration links verified on the official member page directly to the person (not shown on this page).",
+"请将在官方会员主页确认过的注册链接直接交给本人（不在此页面显示）。"
+],
+"ランクの条件だけを一時的に満たします。停止中の会員・系列の範囲・公開停止・データ鮮度は例外でも変わりません。": [
+"Temporarily satisfies only the rank requirement. Exceptions do not override member suspension / branch scope / publication suspension / data freshness.",
+"仅临时满足等级条件。例外不会改变会员停用状态・支线范围・停止公开状态・数据时效要求。"
+],
+"あなたが紹介した方、またはあなたのグループの方からの利用申請です。本人だと確認できた場合だけ承認してください。": [
+"Access requests from people you referred or people in your group. Approve only after confirming their identity.",
+"来自您推荐的人或团队成员的使用申请。仅在确认本人身份后批准。"
+],
+"ランクの並び（上が低く、下が高い。1行に1つ）。公式の表記に合わせてください。使用中の必要ランクは消せません。": [
+"Rank order (lower at top, higher at bottom. 1 rank per 1 line). Use official labels. Required ranks in use cannot be deleted.",
+"等级顺序（上方较低，下方较高。每1行1个）。请使用官方名称。无法删除正在使用的所需等级。"
+],
+"既存VPS・PC・Postgres(Docker)・Let's Encrypt。ドメイン追加なら年約1,500円": [
+"Existing VPS / PC / Postgres(Docker) / Let's Encrypt. Adding a domain costs about 1,500 JPY per year",
+"现有VPS・PC・Postgres(Docker)・Let's Encrypt。添加域名每年约1,500日元"
+],
+"LINE一斉配信を有効にします。LINE公式アカウント未接続の間は実際には送信されず記録のみです。よろしいですか？": [
+"Enable LINE broadcasts. Until the LINE official account is connected, sends are logged but not delivered. Are you sure?",
+"将启用LINE群发。LINE官方账户未连接期间仅记录发送，不实际发送。是否确认？"
+],
+"%。反映の前に必ずプレビューで内容を確認できます。不正なデータ（欠落・循環・重複）は拒否され、本番データは変わりません。": [
+"%. You can always review a preview before applying changes. Invalid data (missing / cycles / duplicates) is rejected, and production data will not change.",
+"%。应用前可通过预览确认内容。无效数据（缺失・循环・重复）将被拒绝，正式环境数据不会更改。"
+],
+"Googleスプレッドシートの「シート1」と「バイナリ」を、それぞれ［ファイル→ダウンロード→CSV］で保存して選びます。": [
+"Save \"Sheet 1\" and \"Binary\" from Google Sheets using ［File→Download→CSV］ for each, then select them.",
+"将Google电子表格中的「工作表1」和「双轨」分别通过［文件→下载→CSV］保存后选择。"
+],
+"マウス: ホイールで拡大・縮小、ドラッグで移動。指: 2本でつまんで拡大・縮小、1本で移動。全体表示は全員を1画面に収めます。": [
+"Mouse: Scroll to zoom in / out, drag to pan. Fingers: Pinch with 2 to zoom in / out, use 1 to pan. Fit all shows everyone on 1 screen.",
+"鼠标: 滚轮放大・缩小，拖动以移动。手指: 2指捏合放大・缩小，1指移动。显示全部会将所有人放入1个屏幕。"
+],
+"紹介したい方に渡す、期限つきのページです。閲覧は回数だけを数え、誰が見たかは記録しません。問い合わせは「見込み客メモ」に入ります。": [
+"A time-limited page to share with potential referrals. Only view counts are tracked; viewer identities are not recorded. Inquiries go to \"Prospect notes\".",
+"发送给拟推荐对象的限时页面。仅统计浏览次数，不记录浏览者身份。咨询将进入「潜在客户备注」。"
+],
+"ページには「紹介（勧誘を含む）が目的であること」と「収入や成果を保証しないこと」が必ず表示されます。収入を約束する表現は使えません。": [
+"The page always states \"The purpose is referral (including recruitment)\" and \"Income and results are not guaranteed\". Promises of income are not allowed.",
+"页面始终显示「以推荐（含招募）为目的」和「不保证收入或成果」。不得使用承诺收入的表述。"
+],
+"ランクは公式データの値をそのまま使います。設定は管理者だけが変更でき、変更はすぐ会員に反映されます。変更の理由は履歴と監査ログに残ります。": [
+"Ranks are used exactly as provided in official data. Only Admin can change settings, and changes apply to members immediately. Change reasons are saved in history and audit logs.",
+"等级直接采用官方数据中的值。仅管理员可更改设置，更改将立即对会员生效。更改原因将保存在历史记录与审计日志中。"
+],
+"このメモはあなただけが見られます（運営・上位の方にも表示されません）。ご本人の了解なく連絡先を登録したり、連絡を希望しない方へ連絡したりしないでください。": [
+"Only you can see these notes (hidden from operators / upline members too). Do not register contact details without consent or contact people who do not wish to be contacted.",
+"仅您本人可见此备注（运营人员・上级也无法查看）。请勿未经本人同意登记联系方式，也请勿联系不希望被联系的人。"
+],
+"デモ版": [
+"Demo",
+"演示版"
+],
+"架空のデータです": [
+"Fictional data",
+"虚构数据"
+],
+"デモ版: 架空のデータです": [
+"Demo: fictional data",
+"演示版：虚构数据"
+],
+"デモ版: 架空のデータです・操作しても保存されません": [
+"Demo: fictional data. Changes are not saved",
+"演示版：虚构数据，操作不会保存"
+],
+"デモ版のため、この操作は保存されません": [
+"This is a demo; changes are not saved",
+"演示版，此操作不会保存"
+],
+"デモ版にはこのデータがありません": [
+"Not available in the demo",
+"演示版中没有此数据"
+],
+"デモ版ではダウンロードできません": [
+"Downloads are not available in the demo",
+"演示版无法下载"
+],
+"STEP1 はじめに": [
+"STEP1 Getting started",
+"STEP1 开始之前"
+],
+"はじめに": [
+"Getting started",
+"开始之前"
+],
+"STEP2 紹介リンクの作り方": [
+"STEP2 How to get your referral link",
+"STEP2 如何获取推荐链接"
+],
+"紹介リンクの作り方": [
+"How to get your referral link",
+"如何获取推荐链接"
+],
+"STEP3 報酬体系を知る": [
+"STEP3 Understand the compensation plan",
+"STEP3 了解奖励制度"
+],
+"報酬体系を知る": [
+"Understand the compensation plan",
+"了解奖励制度"
+],
+"Zoomの入り方": [
+"How to join Zoom",
+"如何加入Zoom"
+],
+"の入り方": [
+"how to join",
+"的加入方法"
+],
+"お知らせのセミナー欄から予約すると、Zoomのリンクが表示されます。": [
+"Book from the seminar section of Notices and the Zoom link will be shown.",
+"在通知的研讨会栏预约后，会显示Zoom链接。"
+],
+"まず全体像をつかみます。": [
+"First, get the big picture.",
+"首先了解整体情况。"
+],
+"まず全体像をつかみます。\n\n1. 公式マイページにログインします。\n2. 基本の流れを一通り確認します。\n（デモ用の文章です）": [
+"First, get the big picture.\n\n1. Log in to the official My Page.\n2. Go through the basic flow once.\n(Demo text)",
+"首先了解整体情况。\n\n1. 登录官方个人页面。\n2. 完整确认一遍基本流程。\n（演示用文字）"
+],
+"デモ講師A": [
+"Demo speaker A",
+"演示讲师A"
+],
+"デモ講師B": [
+"Demo speaker B",
+"演示讲师B"
+],
+"デモ講師": [
+"Demo speaker",
+"演示讲师"
+],
+"デモ": [
+"Demo",
+"演示"
+],
+"プレゼン動画（デモ）": [
+"Presentation video (demo)",
+"介绍视频（演示）"
+],
+"プレゼン動画": [
+"Presentation video",
+"介绍视频"
+],
+"予約画面の見方をまとめた資料です（デモ）。": [
+"A guide to reading the booking screen (demo).",
+"汇总了预订页面查看方法的资料（演示）。"
+],
+"公式マイページで確認します。": [
+"Check it on the official My Page.",
+"在官方个人页面确认。"
+],
+"公式マイページで紹介リンクを確認し、コピーして使います。\n\n紹介の前に、相手の状況をよく聞きましょう。（デモ）": [
+"Find your referral link on the official My Page, then copy and use it.\n\nBefore introducing, listen carefully to the other person's situation. (Demo)",
+"在官方个人页面确认推荐链接，复制后使用。\n\n介绍之前，请先仔细了解对方的情况。（演示）"
+],
+"営業用マニュアル（共有テスト）": [
+"Sales manual (share test)",
+"销售手册（共享测试）"
+],
+"営業用マニュアル": [
+"Sales manual",
+"销售手册"
+],
+"共有テスト": [
+"share test",
+"共享测试"
+],
+"報酬体系の資料（デモ）": [
+"Compensation plan material (demo)",
+"奖励制度资料（演示）"
+],
+"報酬体系の資料": [
+"Compensation plan material",
+"奖励制度资料"
+],
+"新人向けZoomセミナー（デモ）": [
+"Zoom seminar for new members (demo)",
+"新人Zoom研讨会（演示）"
+],
+"旅行サイトの見方": [
+"How to read the travel site",
+"旅行网站的查看方法"
+],
+"本文を直しました。": [
+"The text has been revised.",
+"正文已修改。"
+],
+"権利確認済みの動画リンクの例。": [
+"An example of a rights-cleared video link.",
+"已确认版权的视频链接示例。"
+],
+"紹介リンクは公式マイページで確認・コピーできます。": [
+"You can check and copy your referral link on the official My Page.",
+"推荐链接可在官方个人页面确认并复制。"
+],
+"資料を読んで報酬の仕組みを理解します。\n\n数字は必ず公式の資料で確認してください。（デモ）": [
+"Read the material to understand how compensation works.\n\nAlways confirm figures in the official materials. (Demo)",
+"阅读资料，了解奖励机制。\n\n数字请务必以官方资料为准。（演示）"
+],
+"資料を読んで理解します。": [
+"Read the material to understand it.",
+"阅读资料并理解。"
+],
+"限定資料のデモです。": [
+"A demo of a restricted material.",
+"限定资料的演示。"
+],
+"セミナーのご案内": [
+"Seminar information",
+"研讨会通知"
+],
+"運用ルール": [
+"Operating rules",
+"运营规则"
+],
+"ズーム": [
+"Zoom",
+"Zoom"
+],
+"テスト版: 実データ(MWRシート 12/03 21:26版)・このPC内だけで動作・外部には出ていません": [
+"Test version: real data (MWR sheet, 12/03 21:26). Runs only on this PC; nothing is sent outside.",
+"测试版：真实数据（MWR表 12/03 21:26版）・仅在本机运行・未对外公开"
+],
+"左の人数": [
+"Left headcount",
+"左侧人数"
+],
+"右の人数": [
+"Right headcount",
+"右侧人数"
+],
+"あなたの紹介リンク": [
+"Your referral link",
+"您的推荐链接"
+],
+"サイト名（半角英数字）": [
+"Site name (letters and digits)",
+"网站名（半角英数字）"
+],
+"サイト名（公式サイトのアドレスに使われている名前）": [
+"Site name (the name used in your official site address)",
+"网站名（官方网站地址中使用的名称）"
+],
+"リンクをコピー": [
+"Copy link",
+"复制链接"
+],
+"サイト名を入力すると、紹介リンクを表示します。": [
+"Enter your site name to show your referral link.",
+"输入网站名后，将显示推荐链接。"
+],
+"サイト名を変更": [
+"Change site name",
+"修改网站名"
+],
+"紹介リンクを読み込めませんでした。": [
+"Could not load the referral link.",
+"无法加载推荐链接。"
+],
+"紹介リンクは、公式データのサイト名から作っています。": [
+"This link is built from the site name in the official data.",
+"此链接根据官方数据中的网站名生成。"
+],
+"サイト名は公式マイページで確認できます。": [
+"You can find your site name on the official My Page.",
+"网站名可在官方个人页面确认。"
+],
+"サイト名は半角の英数字・ハイフン・下線で2〜40文字です": [
+"Site name must be 2-40 letters, digits, hyphens or underscores",
+"网站名须为2〜40个半角英数字、连字符或下划线"
+],
+"バイナリ未配置（配置待ちなど）": [
+"Not yet placed in binary",
+"尚未安置到双轨"
+],
+"上位の方からの配置": [
+"Placed by upline",
+"由上级安置"
+],
+"グループ総人数（": [
+"Total group members (",
+"团队总人数（"
+],
+"人）は紹介の系列で数えます。左・右はバイナリ組織に配置済みの人だけを数えるため、まだ配置されていない人がいると、左＋右は総人数より少なくなります。": [
+") is counted along your referral line. Left and Right count only people already placed in the binary organization, so Left + Right is lower than the total while some people are not yet placed.",
+"人）按推荐关系统计。左、右只统计已安置到双轨组织的人，因此有人尚未安置时，左＋右会少于总人数。"
+],
+"バイナリ左 配置確定済": [
+"Binary Left (placed)",
+"双轨左侧 已安置"
+],
+"バイナリ右 配置確定済": [
+"Binary Right (placed)",
+"双轨右侧 已安置"
+],
+"バイナリ組織の左側に配置が確定している人数": [
+"People confirmed placed on the left side of the binary organization",
+"已确定安置在双轨组织左侧的人数"
+],
+"バイナリ組織の右側に配置が確定している人数": [
+"People confirmed placed on the right side of the binary organization",
+"已确定安置在双轨组织右侧的人数"
+],
+"総数": [
+"Total",
+"总数"
+],
+"配置済": [
+"Placed",
+"已安置"
+],
+"未配置": [
+"Not placed",
+"未安置"
+],
+"人）は紹介の系列で数えます。バイナリ左・右は配置が確定している人だけを数えるため、未配置の人がいる間は、左＋右は総数より少なくなります。": [
+") is counted along your referral line. Binary Left and Right count only people whose placement is confirmed, so Left + Right is lower than the total while some people are not yet placed.",
+"人）按推荐关系统计。双轨左、右只统计已确定安置的人，因此有人尚未安置时，左＋右会少于总数。"
+],
+"バイナリ左 配置済": [
+"Binary Left (placed)",
+"双轨左侧 已安置"
+],
+"バイナリ右 配置済": [
+"Binary Right (placed)",
+"双轨右侧 已安置"
+],
+"バイナリ左": [
+"Binary Left",
+"双轨左侧"
+],
+"バイナリ右": [
+"Binary Right",
+"双轨右侧"
+],
+"左右未定": [
+"Side undecided",
+"左右未定"
+],
+"人（配置済": [
+" people (placed ",
+"人（已安置"
+],
+"人、未配置": [
+", not placed ",
+"人，未安置"
+],
+"人（未配置）": [
+" people (not placed)",
+"人（未安置）"
+],
+"未配置の人は、紹介者をさかのぼって最初に見つかる配置済みの人がいる側に数えています（見込みです。実際の配置で変わることがあります）。あなたの直紹介の系列でまだ誰も配置されていない人は「左右未定」です。": [
+"People not yet placed are counted on the side of the first placed person found going up their sponsor line (an estimate; actual placement may differ). People in your direct line where nobody is placed yet are shown as \"Side undecided\".",
+"尚未安置的人，按其推荐人向上追溯时最先找到的已安置者所在一侧统计（为预估，实际安置后可能变化）。您直接推荐的支线中尚无人安置的，显示为“左右未定”。"
+],
+"データは1日2回更新しています。新しく登録された方がいても、すぐには反映されません。反映されるまでお待ちください。": [
+"Data is updated twice a day. New registrations do not appear immediately; please wait until they are reflected.",
+"数据每天更新2次。新注册的成员不会立即显示，请等待数据更新。"
+],
+"サイト名の変更も、すぐには反映されません。変更した直後は、紹介リンクが変更前のサイト名のままになっていることがあります。サイト名を変えたあとに紹介リンクを使うときは、新しいサイト名になっているか必ず確認してください。": [
+"Site name changes are also not reflected immediately. Right after a change, your referral link may still show the old site name. If you have changed your site name, always check that the link shows the new one before using it.",
+"网站名的变更也不会立即生效。变更后短时间内，推荐链接可能仍是旧的网站名。修改网站名后使用推荐链接时，请务必确认链接已是新的网站名。"
+],
+"サイト名がまだ反映されていないときは、MWR公式サイトのマイページで、ご自身のサイト名を確認してください。": [
+"If your site name is not reflected yet, check it yourself on My Page of the official MWR site.",
+"网站名尚未更新时，请在MWR官方网站的个人页面自行确认您的网站名。"
+],
+"このサイトは M9 が独自に作っているもので、MWR の公式サイトではありません。": [
+"This site is built independently by M9 and is not an official MWR site.",
+"本网站由M9自行制作，并非MWR官方网站。"
+],
+"★ お気に入りから外す": [
+"★ Remove from favorites",
+"★ 取消收藏"
+],
+"☆ お気に入りに入れる": [
+"☆ Add to favorites",
+"☆ 加入收藏"
+],
+"お気に入り": [
+"Favorites",
+"收藏"
+],
+"最近見た資料": [
+"Recently viewed",
+"最近查看的资料"
+],
+"仮想配置を試す（保存されません）": [
+"Try a virtual placement (not saved)",
+"试算虚拟安置（不会保存）"
+],
+"未配置の人はいません。": [
+"No one is waiting for placement.",
+"没有未安置的人。"
+],
+"まだ配置されていない人を左右に置いた場合の人数を試せます。この画面の中だけの試算で、実際の配置やデータは変わりません。": [
+"See how the left and right counts would look if people not yet placed were put on either side. This is a calculation on this screen only; the real placement and data do not change.",
+"可以试算把尚未安置的人放到左侧或右侧后的人数。仅在本页面内试算，实际安置和数据不会改变。"
+],
+"左に置く人数": [
+"Number to put on the left",
+"放在左侧的人数"
+],
+"人のうち": [
+"people:",
+"人中"
+],
+"左に": [
+"left",
+"左侧"
+],
+"右に": [
+"right",
+"右侧"
+],
+"検索": [
+"Search",
+"搜索"
+],
+"サイト内を検索": [
+"Search this site",
+"站内搜索"
+],
+"資料・予定・FAQ・メンバーを検索": [
+"Search materials, schedule, FAQ and members",
+"搜索资料、日程、FAQ、成员"
+],
+"見つかりませんでした。別の言葉で試してください。": [
+"Nothing found. Please try another word.",
+"未找到。请换个词再试。"
+],
+"2文字以上で検索してください。": [
+"Enter at least 2 characters.",
+"请输入2个字以上再搜索。"
+],
+"メンバー": [
+"Members",
+"成员"
+],
+"自分の目標": [
+"My goals",
+"我的目标"
+],
+"自分だけの目標と進み具合": [
+"Your own goals and progress",
+"只属于自己的目标与进度"
+],
+"自分だけが見られるメモです。上位の方や管理者には表示されません。数字は自分で更新します。": [
+"Only you can see these notes. They are not shown to your upline or to administrators. You update the numbers yourself.",
+"这是只有自己能看到的备注，不会显示给上级或管理员。数字由自己更新。"
+],
+"目標（例: 今月の紹介）": [
+"Goal (e.g. referrals this month)",
+"目标（例：本月的推荐）"
+],
+"目標の数": [
+"Target number",
+"目标数量"
+],
+"期限（任意）": [
+"Deadline (optional)",
+"截止日期（选填）"
+],
+"目標を追加": [
+"Add a goal",
+"添加目标"
+],
+"まだ目標はありません": [
+"No goals yet",
+"暂无目标"
+],
+"達成": [
+"Achieved",
+"已达成"
+],
+"現在の数": [
+"Current number",
+"当前数量"
+],
+"この目標を削除します。よろしいですか？": [
+"Delete this goal?",
+"要删除这个目标吗？"
+],
+"終わったセミナー（予約したもの）": [
+"Past seminars (ones you booked)",
+"已结束的研讨会（已预约的）"
+],
+"参加済み": [
+"Attended",
+"已参加"
+],
+"参加の記録なし": [
+"No attendance record",
+"无参加记录"
+],
+"予約者・参加を見る": [
+"View bookings / attendance",
+"查看预约者与参加情况"
+],
+"参加済みにする": [
+"Mark as attended",
+"标记为已参加"
+],
+"参加を取り消す": [
+"Undo attended",
+"取消已参加"
+],
+"うち参加": [
+"attended",
+"其中参加"
+],
+"予約者": [
+"bookings",
+"预约者"
+],
+"対象: 担当系列の会員ID（必須）": [
+"Audience: member ID in your branch (required)",
+"对象：负责支线的会员ID（必填）"
+],
+"資料の利用状況（人数のみ）": [
+"Material usage (head counts only)",
+"资料使用情况（仅人数）"
+],
+"誰が見たかは表示しません。見た人数とお気に入りの人数だけを集計しています。": [
+"Who viewed is not shown. Only the number of viewers and favorites is counted.",
+"不显示是谁查看的，只统计查看人数和收藏人数。"
+],
+"資料名": [
+"Title",
+"资料名称"
+],
+"見た人": [
+"Viewers",
+"查看人数"
+],
+"委任の期限": [
+"Delegation deadline",
+"委任期限"
+],
+"CSV出力": [
+"CSV export",
+"CSV导出"
+],
+"お知らせ・セミナー": [
+"Notices / Seminars",
+"通知・研讨会"
+],
+"全体の管理者": [
+"Full administrator",
+"全体管理员"
+],
+"スタッフは担当範囲の会員だけを扱えます。期限を入れると、その日の終わり（日本時間）で自動的に使えなくなります。CSV出力と、担当系列へのお知らせ・セミナーは、チェックを入れたスタッフだけができます。スタッフを全体の管理者に切り替えることはできません。": [
+"Staff can only handle members in their assigned range. If you set a deadline, access ends automatically at the end of that day (Japan time). Only staff with the boxes ticked can export CSV or send notices and seminars to their branch. Staff cannot be switched to full administrator.",
+"工作人员只能处理负责范围内的会员。设置期限后，将在当天结束时（日本时间）自动失效。只有勾选了的工作人员才能导出CSV、向负责支线发送通知和研讨会。无法把工作人员切换为全体管理员。"
+],
+"運営の状況": [
+"Operations status",
+"运营状况"
+],
+"運営の状況（担当範囲）": [
+"Operations status (your range)",
+"运营状况（负责范围）"
+],
+"ランク未取得の会員": [
+"Members with no rank data",
+"未取得等级的会员"
+],
+"7日以内に期限": [
+"Expiring within 7 days",
+"7天内到期"
+],
+"日以内に期限": [
+"days until expiry",
+"天内到期"
+],
+"追加費用": [
+"Extra cost",
+"额外费用"
+],
+"追加費用が0円の根拠": [
+"Why the extra cost is 0 JPY",
+"额外费用为0日元的依据"
+],
+"有料のAPI・クラウドの契約はありません（このPCの中だけで動いています）": [
+"No paid API or cloud contracts (it runs only on this PC)",
+"没有付费API或云服务合同（仅在这台电脑内运行）"
+],
+"LINE配信は接続していません（配信数0）": [
+"LINE delivery is not connected (0 messages sent)",
+"未连接LINE群发（发送数0）"
+],
+"公開デモは無料の GitHub Pages で、架空データだけです": [
+"The public demo is on free GitHub Pages and uses fictional data only",
+"公开演示使用免费的 GitHub Pages，只有虚构数据"
+],
+"会員CSVを出力（ID/氏名/状態のみ）": [
+"Export member CSV (ID / name / status only)",
+"导出会员CSV（仅ID/姓名/状态）"
+],
+"会員CSVを出力（担当範囲・ID/氏名/状態のみ）": [
+"Export member CSV (your range; ID / name / status only)",
+"导出会员CSV（负责范围；仅ID/姓名/状态）"
+],
+"期限が近い": [
+"Expiring soon (7 days)",
+"即将到期（7天内）"
+],
+"登録日(米時間)": [
+"Join date (US time)",
+"注册日期（美国时间）"
+],
+"次のランクの目安（参考）": [
+"Next rank guide (reference)",
+"下一等级的参考"
+],
+"次のランク": [
+"Next rank",
+"下一等级"
+],
+"必要なエンロールポイント": [
+"Enrollment points required",
+"所需的推荐团队积分"
+],
+"数えられるポイント": [
+"Points that count",
+"可计入的积分"
+],
+"点": [
+"pts",
+"分"
+],
+"1系列は最大": [
+"max per branch:",
+"每条支线最多"
+],
+"点まで": [
+"pts",
+"分"
+],
+"あと": [
+"short by",
+"还差"
+],
+"条件を満たしています": [
+"Requirement met",
+"已满足条件"
+],
+"バイナリの左右それぞれに必要": [
+"Required on each binary side",
+"双轨左右各自所需"
+],
+"系列ごとのポイント": [
+"Points by branch",
+"各支线积分"
+],
+"公式のエンロールポイント": [
+"Official enrollment points",
+"官方推荐团队积分"
+],
+"いちばん上のランクです。": [
+"You are at the top rank.",
+"已是最高等级。"
+],
+"会員 約": [
+"members, about",
+"会员 约"
+],
+"人分のポイントが足りません": [
+"people's worth of points short",
+"人份的积分不足"
+],
+"1人＝6点": [
+"1 person = 6 pts",
+"1人＝6分"
+],
+"現在のランクの継続報酬（デュアルチーム）の規定額: 1日": [
+"Standard Dual Team residual for your current rank: per day",
+"当前等级的持续奖励（双轨团队）规定金额：每日"
+],
+"条件を満たした場合の規定額で、受け取りを約束するものではありません。": [
+"This is the standard amount when the conditions are met; it is not a promise of payment.",
+"这是满足条件时的规定金额，并不保证能够领取。"
+],
+"カーボーナスの条件: エンロール": [
+"Car Bonus requirement: enrollment",
+"购车奖励条件：推荐团队"
+],
+"月最大": [
+"Up to per month:",
+"每月最多"
+],
+"車種などの条件あり。": [
+"Vehicle conditions apply.",
+"有车型等条件。"
+],
+"ポイントは、公式で Qualified の Elite・Turbo 会員1人＝6点、VIP会員1人＝1点として、このサイトが計算した参考の値です。当日に登録した人は、公式の集計にまだ入っていないことがあります。ランクの判定は公式マイページが正です。": [
+"Points are a reference figure calculated by this site: 6 pts per officially Qualified Elite/Turbo member and 1 pt per VIP member. People who joined today may not be in the official totals yet. The official My Page is the authority on rank.",
+"积分是本网站计算的参考值：官方认定为 Qualified 的 Elite/Turbo 会员每人6分，VIP会员每人1分。当天注册的人可能尚未计入官方统计。等级判定以官方个人主页为准。"
+],
+"報酬制度の説明を見る": [
+"See the compensation plan guide",
+"查看奖励制度说明"
+],
+"グループの紹介リンクを探す": [
+"Find a group member's referral link",
+"查找团队成员的推荐链接"
+],
+"あなたのグループの人の紹介リンクを、名前で探せます。": [
+"Search your group members' referral links by name.",
+"可以按姓名查找团队成员的推荐链接。"
+],
+"名前で探す（ローマ字・ひらがな・カタカナ・漢字）": [
+"Search by name (romaji, hiragana, katakana, kanji)",
+"按姓名查找（罗马字、平假名、片假名、汉字）"
+],
+"グループの人の名前": [
+"Group member's name",
+"团队成员姓名"
+],
+"サイト名が未取得のため、リンクを表示できません": [
+"The site name is not available, so the link cannot be shown",
+"未取得网站名，无法显示链接"
+],
+"検索できませんでした。": [
+"Search failed.",
+"搜索失败。"
+],
+"見つかりませんでした。別の書き方（ローマ字・かな）でも試してください。": [
+"Nothing found. Try another spelling (romaji or kana).",
+"未找到。请尝试其他写法（罗马字、假名）。"
+],
+"次のランクまでに足りないポイント（本人のみ・参考）": [
+"Points still needed for the next rank (yourself only, reference)",
+"距离下一等级还差的积分（仅本人・参考）"
+],
+"系列は最大": [
+"max per branch:",
+"每条支线最多"
+],
+"カーボーナスの条件": [
+"Car Bonus requirement",
+"购车奖励条件"
+],
+"車種などの条件あり": [
+"Vehicle conditions apply",
+"有车型等条件"
+],
+"公式": [
+"Official",
+"官方"
+],
+"確認": [
+"checked",
+"确认"
+],
+"系列ごとの上限": [
+"per-branch cap",
+"每条支线上限"
+],
+"車種などの条件があります": [
+"Vehicle conditions apply",
+"有车型等条件"
+],
+"リーダー機能へ": [
+"Back to leader tools",
+"返回领导人工具"
+],
+"入って": [
+"Joined within the last",
+"加入后"
+],
+"日以内の人と声かけの記録": [
+"days: members and contact records",
+"天内的会员及联系记录"
+],
+"配下の全員のフォロー記録": [
+"Follow-up records for your entire downline",
+"所有下线的跟进记录"
+],
+"試算": [
+"Estimate",
+"试算"
+],
+"仮の数字で規定額を試算": [
+"Estimate plan amounts using hypothetical figures",
+"用假设数字试算规定金额"
+],
+"未配置の人を左右に置いた場合": [
+"See what happens when unplaced members go left or right",
+"试算将未安置会员放到左右两侧的情况"
+],
+"人数を増やすとどのランクに届くか": [
+"See which rank you could reach with more members",
+"试算增加人数后可达到的等级"
+],
+"分析": [
+"Analysis",
+"分析"
+],
+"配下を持つ人ごとの動き": [
+"Activity of each member with a downline",
+"有下线的会员各自的动态"
+],
+"次のランクが近い人": [
+"Members close to the next rank",
+"接近下一等级的会员"
+],
+"直紹介の系列どうしを比べる": [
+"Compare direct referral lines",
+"比较各直接推荐系列"
+],
+"ランク・プラン・登録月の内訳": [
+"Breakdown by rank, plan, and registration month",
+"按等级、计划及注册月份的分布"
+],
+"全体の状況と対応が必要な人": [
+"Overview and members needing attention",
+"整体情况及需要跟进的会员"
+],
+"配下の一覧を": [
+"Export your downline list as",
+"将下线列表以"
+],
+"で出力": [
+"format",
+"格式导出"
+],
+"運営": [
+"Administration",
+"运营管理"
+],
+"系列向けの配信などの権限を申請": [
+"Request permission to send line notices and more",
+"申请向系列发送通知等权限"
+],
+"自分の系列向けのセミナー": [
+"Seminars for your line",
+"面向自己系列的研讨会"
+],
+"自分の系列へのお知らせ配信": [
+"Send notices to your line",
+"向自己的系列发送通知"
+],
+"利用できる機能は": [
+"Available features",
+"可用功能"
+],
+"公式データのランクで決まります": [
+"depend on your rank in the official data",
+"由官方数据中的等级决定"
+],
+"な機能は": [
+"features",
+"的功能"
+],
+"運営の承認があるときだけ使えます": [
+"require approval from the administration",
+"仅在运营方批准后可用"
+],
+"声かけ済み": [
+"Contacted",
+"已联系"
+],
+"自分だけが見られます": [
+"Only visible to you",
+"仅自己可见"
+],
+"次回の予定日": [
+"Next scheduled date",
+"下次预定日期"
+],
+"米時間": [
+"US time",
+"美国时间"
+],
+"日前": [
+"days ago",
+"天前"
+],
+"紹介者": [
+"Referrer",
+"推荐人"
+],
+"期限の目安": [
+"Estimated deadline",
+"预计截止日期"
+],
+"配置済み": [
+"Placed",
+"已安置"
+],
+"保存しました": [
+"Saved",
+"已保存"
+],
+"日以内": [
+"days or less",
+"天内"
+],
+"全員": [
+"Everyone",
+"全部会员"
+],
+"配下の人はまだいません": [
+"You have no downline members yet",
+"暂无下线会员"
+],
+"日以内に入った人はいません": [
+"days: no new members",
+"天内没有新加入的会员"
+],
+"先頭の": [
+"Showing the first",
+"正在显示前"
+],
+"人を表示しています": [
+"members",
+"人"
+],
+"全": [
+"total:",
+"共"
+],
+"ランクなし": [
+"No rank",
+"无等级"
+],
+"カーボーナスの条件を満たしている": [
+"Meets Car Bonus requirements",
+"满足汽车奖金条件"
+],
+"メンバーボーナス": [
+"Member Bonus",
+"会员奖金"
+],
+"新規の登録": [
+"New registrations",
+"新注册"
+],
+"ファストスタート": [
+"Fast Start",
+"快速启动"
+],
+"ブーストボーナス": [
+"Boost Bonus",
+"助推奖金"
+],
+"以上が対象": [
+"and above qualify",
+"及以上可享"
+],
+"更新料の報酬": [
+"Renewal fee earnings",
+"续费报酬"
+],
+"デュアルチームの継続報酬": [
+"Dual Team Residuals",
+"双团队持续奖金（Dual Team Residuals）"
+],
+"日分": [
+"days' worth",
+"天的金额"
+],
+"カーボーナス": [
+"Car Bonus",
+"汽车奖金"
+],
+"月の上限": [
+"Monthly cap",
+"每月上限"
+],
+"試算の結果": [
+"Estimate results",
+"试算结果"
+],
+"規定額": [
+"Plan amount",
+"规定金额"
+],
+"その月だけの報酬": [
+"One-time earnings for the month",
+"仅当月的报酬"
+],
+"小計": [
+"Subtotal",
+"小计"
+],
+"毎月の報酬": [
+"Monthly earnings",
+"每月报酬"
+],
+"年版": [
+"edition",
+"年版"
+],
+"では": [
+"reports that",
+"中显示"
+],
+"の方が": [
+"members'",
+"会员的"
+],
+"仮定": [
+"Hypothetical",
+"假设"
+],
+"今月": [
+"This month:",
+"本月"
+],
+"自分で登録した": [
+"personally enrolled",
+"亲自注册的"
+],
+"の人数": [
+"member count",
+"会员人数"
+],
+"ファストスタートを達成した回数": [
+"Number of Fast Start achievements",
+"达成快速启动的次数"
+],
+"最大": [
+"up to",
+"最多"
+],
+"ブーストボーナスを達成した週の数": [
+"Weeks qualifying for the Boost Bonus",
+"达成助推奖金条件的周数"
+],
+"自分で登録した人のうち": [
+"Among your personally enrolled members:",
+"在您亲自注册的会员中"
+],
+"更新している": [
+"renewing",
+"正在续费的"
+],
+"更新料の報酬は": [
+"Renewal fee earnings apply when",
+"续费报酬适用于"
+],
+"自分で登録した会員が": [
+"your personally enrolled member count is",
+"亲自注册的会员人数达到"
+],
+"人以上のときに対象になります": [
+"or more",
+"人及以上的情况"
+],
+"今": [
+"currently",
+"当前"
+],
+"条件を満たします": [
+"Meets requirements",
+"满足条件"
+],
+"ポイント": [
+"Points",
+"积分"
+],
+"に必要": [
+"requirements",
+"所需"
+],
+"左右それぞれ": [
+"each side:",
+"左右各"
+],
+"置く側": [
+"Placement side",
+"安置侧"
+],
+"点・期限の目安": [
+"points / estimated deadline:",
+"分・预计截止日期"
+],
+"左右を選べる人": [
+"Members who can be placed on either side",
+"可选择左右侧的会员"
+],
+"すべて左": [
+"All left",
+"全部放左侧"
+],
+"すべて右": [
+"All right",
+"全部放右侧"
+],
+"交互に置く": [
+"Alternate sides",
+"左右交替安置"
+],
+"左右を選べる未配置の人はいません": [
+"No unplaced members can be placed on either side",
+"暂无可选择左右侧的未安置会员"
+],
+"入る側が決まっている人": [
+"Members with a fixed placement side",
+"安置侧已确定的会员"
+],
+"約": [
+"about",
+"约"
+],
+"人分": [
+"members' worth",
+"人份"
+],
+"条件を満たすランクの目安": [
+"Estimated qualifying rank",
+"预计满足条件的等级"
+],
+"そのランクの継続報酬の規定額": [
+"Recurring earnings at that rank's plan amount",
+"该等级持续报酬的规定金额"
+],
+"・月": [
+"/ month:",
+"・每月"
+],
+"エンロールポイントの合計": [
+"Total Enrollment points",
+"注册积分合计"
+],
+"バイナリのポイント": [
+"Binary points",
+"双轨积分"
+],
+"今の値は未取得のため": [
+"Current values are unavailable; using",
+"当前数值未获取，按"
+],
+"として計算": [
+"for this estimate",
+"计算"
+],
+"のエンロールポイント": [
+"Enrollment points",
+"的注册积分"
+],
+"系列で数えられるのは": [
+"line can contribute up to",
+"个系列最多可计入"
+],
+"次のランクのバイナリ": [
+"Binary requirements for the next rank",
+"下一等级的双轨要求"
+],
+"点・": [
+"points /",
+"分・"
+],
+"系列ごとに": [
+"For each line, add",
+"按各系列增加的"
+],
+"会員が何人増えたら": [
+"members to see",
+"会员人数，试算"
+],
+"どのランクの条件に届くかを試せます": [
+"which rank's requirements you could meet",
+"可达到哪个等级的条件"
+],
+"点で計算します": [
+"points for this estimate",
+"分计算"
+],
+"入力は保存されません": [
+"Your inputs are not saved",
+"输入内容不会保存"
+],
+"今の系列に増やす人数": [
+"Members to add to existing lines",
+"现有系列增加的人数"
+],
+"の系列": [
+"'s line",
+"的系列"
+],
+"系列はまだありません": [
+"No lines yet",
+"暂无系列"
+],
+"新しい系列": [
+"New lines",
+"新系列"
+],
+"新しく作る系列の数": [
+"Number of new lines",
+"新建系列数"
+],
+"その系列": [
+"Members per",
+"每"
+],
+"つあたりの人数": [
+"new line",
+"个新系列的人数"
+],
+"バイナリに増やす人数": [
+"Members to add to Binary",
+"双轨增加的人数"
+],
+"左に増やす人数": [
+"Members to add on the left",
+"左侧增加的人数"
+],
+"右に増やす人数": [
+"Members to add on the right",
+"右侧增加的人数"
+],
+"段": [
+"Level",
+"层"
+],
+"日以内の新規": [
+"days: new members",
+"天内新增"
+],
+"配下を持つ人はまだいません": [
+"No members have a downline yet",
+"暂无有下线的会员"
+],
+"エンロールポイント": [
+"Enrollment points",
+"注册积分"
+],
+"バイナリは": [
+"Binary:",
+"双轨为"
+],
+"候補の人はまだいません": [
+"No candidates yet",
+"暂无候选人"
+],
+"ランク保有者": [
+"Rank holders",
+"有等级的会员"
+],
+"深さ": [
+"Depth",
+"深度"
+],
+"データがありません": [
+"No data",
+"暂无数据"
+],
+"最高ランクの内訳": [
+"Highest rank breakdown",
+"最高等级分布"
+],
+"プランの内訳": [
+"Plan breakdown",
+"计划分布"
+],
+"登録月ごとの人数": [
+"Members by registration month",
+"按注册月份统计的人数"
+],
+"か月": [
+"months",
+"个月"
+],
+"段ごとの人数": [
+"Members by level",
+"各层人数"
+],
+"該当する人はいません": [
+"No matching members",
+"无符合条件的会员"
+],
+"の割合": [
+"share",
+"的占比"
+],
+"その前の": [
+"In the preceding",
+"此前"
+],
+"日は": [
+"days:",
+"天为"
+],
+"系列の数": [
+"Number of lines",
+"系列数"
+],
+"最大の系列がポイントの": [
+"Largest line's share of points:",
+"最大系列占积分的"
+],
+"自分の次のランク": [
+"Your next rank",
+"自己的下一等级"
+],
+"参考": [
+"For reference",
+"仅供参考"
+],
+"は条件を満たしています": [
+"meets requirements",
+"已满足条件"
+],
+"配置の期限が近い人": [
+"Members nearing their placement deadline",
+"即将到达安置截止日期的会员"
+],
+"期限を過ぎています": [
+"Past the deadline",
+"已超过截止日期"
+],
+"ランクが近い人": [
+"Members close to a rank upgrade",
+"接近晋级的会员"
+],
+"次は": [
+"Next:",
+"下一等级为"
+],
+"停止中の人": [
+"Suspended members",
+"已暂停的会员"
+],
+"出力できませんでした": [
+"Export failed",
+"导出失败"
+],
+"をダウンロード": [
+"download",
+"下载"
+],
+"自分の配下の一覧を": [
+"Your downline list,",
+"将自己的下线列表"
+],
+"表計算ソフトで開ける形式": [
+"in a spreadsheet-compatible format",
+"以可用电子表格软件打开的格式"
+],
+"で出力します": [
+"will be exported",
+"导出"
+],
+"出力したことは記録に残ります": [
+"Exports are logged",
+"导出操作会被记录"
+],
+"配下の一覧": [
+"Downline list",
+"下线列表"
+],
+"・氏名・ランク・プラン・状態・登録日": [
+"/ Name / Rank / Plan / Status / Registration date",
+"・姓名・等级・计划・状态・注册日期"
+],
+"・系列・紹介者・配下の人数・ポイント": [
+"/ Line / Referrer / Downline count / Points",
+"・系列・推荐人・下线人数・积分"
+],
+"系列ごとの集計": [
+"Totals by line",
+"各系列汇总"
+],
+"直紹介の系列ごとの人数・有効・": [
+"By direct referral line: Members / Active /",
+"各直接推荐系列的人数・有效・"
+],
+"・ポイント・新規・停止・退会": [
+"/ Points / New / Suspended / Withdrawn",
+"・积分・新增・暂停・退出"
+],
+"出力したファイルには会員の氏名が入ります": [
+"Exported files include members' names",
+"导出的文件包含会员姓名"
+],
+"自分の活動のためだけに使い": [
+"Use them only for your own activities",
+"请仅用于自己的活动"
+],
+"他の人に渡したり": [
+"do not share them with others",
+"请勿转交他人"
+],
+"公開の場所に置いたりしないでください": [
+"or post them publicly",
+"或放在公开位置"
+],
+"申請の理由": [
+"Reason for request",
+"申请理由"
+],
+"系列の勉強会を毎週開くため": [
+"To hold weekly study sessions for my line",
+"为自己的系列每周举办学习会"
+],
+"審査中": [
+"Under review",
+"审核中"
+],
+"見送り": [
+"Declined",
+"未获批准"
+],
+"系列向けの機能は": [
+"Line features",
+"面向系列的功能"
+],
+"承認されると": [
+"Once approved",
+"获批后"
+],
+"期限つきで使えるようになります": [
+"you can use them for a limited period",
+"可在限定期限内使用"
+],
+"未承認": [
+"Not approved",
+"未获批准"
+],
+"申請する": [
+"Apply",
+"申请"
+],
+"申請する機能": [
+"Feature to request",
+"申请使用的功能"
+],
+"申請を送る": [
+"Submit request",
+"提交申请"
+],
+"申請の履歴": [
+"Request history",
+"申请记录"
+],
+"まだ申請はありません": [
+"No requests yet",
+"暂无申请"
+],
+"参加用のアドレス": [
+"Join URL",
+"参会链接"
+],
+"ここで作ったセミナーは": [
+"Seminars created here",
+"在此创建的研讨会"
+],
+"自分と自分の配下の人だけに表示されます": [
+"are visible only to you and your downline",
+"仅自己及自己的下线可见"
+],
+"日時は日本時間で入力します": [
+"Enter dates and times in Japan time",
+"请按日本时间输入日期和时间"
+],
+"種別": [
+"Type",
+"类型"
+],
+"予約した人だけに表示": [
+"Visible only to registered attendees",
+"仅已预约者可见"
+],
+"セミナーを公開": [
+"Publish seminar",
+"发布研讨会"
+],
+"停止中": [
+"Suspended",
+"已暂停"
+],
+"・予約": [
+"/ Reservations:",
+"・预约"
+],
+"公開を止める": [
+"Unpublish",
+"停止发布"
+],
+"もう一度公開": [
+"Republish",
+"重新发布"
+],
+"まだセミナーはありません": [
+"No seminars yet",
+"暂无研讨会"
+],
+"自分の配下の有効な会員": [
+"Active members in your downline:",
+"自己下线中的有效会员"
+],
+"人の": [
+"members'",
+"人的"
+],
+"に届きます": [
+"will receive this notice",
+"将收到此通知"
+],
+"送れるのは": [
+"Sending limit: per",
+"发送限制为每"
+],
+"時間に": [
+"hours,",
+"小时"
+],
+"残り": [
+"remaining:",
+"剩余"
+],
+"送ったあとは取り消せません": [
+"Sent notices cannot be recalled",
+"发送后无法撤回"
+],
+"収入を約束する表現や": [
+"Do not promise income or",
+"请勿承诺收入或"
+],
+"公式の資料にない条件は書かないでください": [
+"state conditions not found in official materials",
+"写入官方资料中未列出的条件"
+],
+"人にお知らせを送ります": [
+"members will receive this notice",
+"人将收到通知"
+],
+"人に送りました": [
+"members received the notice",
+"人已收到通知"
+],
+"日の上限のため": [
+"-day sending limit reached;",
+"天的发送上限已达到，"
+],
+"人には送っていません": [
+"members were not sent the notice",
+"人未发送"
+],
+"送った記録": [
+"Sent notices",
+"发送记录"
+],
+"まだ送っていません": [
+"No notices sent yet",
+"尚未发送"
+],
+"承認すると": [
+"Approval",
+"批准后"
+],
+"その会員にその機能を期限つきで許可します": [
+"grants the member access to the feature for a limited period",
+"将允许该会员在限定期限内使用该功能"
+],
+"に記録されます": [
+"will contain the record",
+"中会记录此操作"
+],
+"許可する日数": [
+"Days of access",
+"授权天数"
+],
+"申請はありません": [
+"No requests",
+"暂无申请"
+],
+"このサイトが公式データから計算した参考の値です": [
+"These are reference values calculated by this site from official data",
+"这些数值由本站根据官方数据计算，仅供参考"
+],
+"ランクや報酬の判定は公式マイページが正で": [
+"The official member page is authoritative for rank and earnings",
+"等级和报酬以官方个人主页的判定为准"
+],
+"受け取りを約束するものではありません": [
+"payment is not guaranteed",
+"不保证实际获得报酬"
+],
+"範囲は": [
+"Scope must be",
+"范围必须为"
+],
+"のどちらかです": [
+"only",
+"中的一种"
+],
+"フォローの記録は自分だけが見られます": [
+"Follow-up records are visible only to you",
+"跟进记录仅自己可见"
+],
+"上位の方や管理者には表示されません": [
+"They are not shown to upline members or admins",
+"不会向上线或管理员显示"
+],
+"次回の日付が不正です": [
+"Invalid next scheduled date",
+"下次预定日期无效"
+],
+"公式の報酬プランに書かれた規定額を": [
+"The plan amounts in the official compensation plan",
+"官方报酬计划中的规定金额"
+],
+"入力した仮の数字に当てはめただけの試算です": [
+"are simply applied to your hypothetical inputs for this estimate",
+"仅用于根据您输入的假设数字进行试算"
+],
+"実際の報酬は条件の達成状況で変わり": [
+"Actual earnings depend on which requirements you meet",
+"实际报酬因条件达成情况而异"
+],
+"ビルダーボーナス・プレジデンシャルボーナス・ランク達成ボーナスは": [
+"Builder, Presidential, and Rank Achievement Bonuses",
+"建设者奖金、总裁奖金及等级达成奖金"
+],
+"この試算に含めていません": [
+"are not included in this estimate",
+"不包含在本次试算中"
+],
+"この画面の中だけの試算で": [
+"This estimate is limited to this screen",
+"这仅是本页面内的试算"
+],
+"実際の配置やデータは変わりません": [
+"actual placements and data remain unchanged",
+"实际安置和数据不会改变"
+],
+"配置済みの人の下に入る人は": [
+"Members joining below a placed member",
+"加入已安置会员下方的会员"
+],
+"その人がいる側に入るものとして数えます": [
+"are counted on that member's side",
+"按加入该会员所在侧计算"
+],
+"期限を過ぎると公式の規定で自動的に配置されます": [
+"After the deadline, placement is automatic under official rules",
+"超过截止日期后，将按官方规定自动安置"
+],
+"リーダー": [
+"Leader",
+"领导人"
+],
+"自分の配下に": [
+"a member with at least",
+"自己的下线有"
+],
+"人以上いる人": [
+"downline member(s)",
+"人及以上的会员"
+],
+"人数はその人の配下": [
+"The count is that member's downline",
+"人数指该会员的下线人数"
+],
+"次のランクに必要なエンロールポイントの半分以上に届いている人です": [
+"Members with at least half the Enrollment points needed for the next rank",
+"注册积分已达到下一等级所需积分一半及以上的会员"
+],
+"あなたの直紹介の人と": [
+"your direct referral and",
+"您直接推荐的会员及"
+],
+"その下の全員です": [
+"everyone below them",
+"其下方所有会员"
+],
+"段目": [
+"level",
+"层"
+],
+"対象は自分の配下": [
+"Includes your downline",
+"对象为自己的下线"
+],
+"本人を除く・退会者を除く": [
+"excluding yourself and withdrawn members",
+"不含本人及已退出会员"
+],
+"登録月は登録日": [
+"Registration month uses the registration date",
+"注册月份按注册日期"
+],
+"で数えます": [
+"as the basis",
+"统计"
+],
+"配置の期限は登録日から": [
+"The estimated placement deadline is",
+"安置截止日期从注册日起按"
+],
+"日で数えた目安です": [
+"days after registration",
+"天估算"
+],
+"氏名": [
+"Full name",
+"姓名"
+],
+"最高ランク": [
+"Highest rank",
+"最高等级"
+],
+"系列ポイント": [
+"Line points",
+"系列积分"
+],
+"本人": [
+"Self",
+"本人"
+],
+"種類は": [
+"Type must be",
+"类型必须为"
+],
+"申請できない機能です": [
+"This feature cannot be requested",
+"此功能无法申请"
+],
+"同じ申請が審査中です": [
+"The same request is already under review",
+"相同申请正在审核中"
+],
+"審査中の申請がありません": [
+"No requests under review",
+"没有审核中的申请"
+],
+"日です": [
+"days",
+"天"
+],
+"委任の申請を承認": [
+"Approve delegation request",
+"批准委任申请"
+],
+"タイトルを入力してください": [
+"Enter a title",
+"请输入标题"
+],
+"終了は開始より後で": [
+"The end must be after the start",
+"结束时间必须晚于开始时间"
+],
+"これからの日時にしてください": [
+"and in the future",
+"且必须是未来的时间"
+],
+"参加用のアドレスは": [
+"The join URL must start with",
+"参会链接须以"
+],
+"で始めてください": [
+"as its prefix",
+"开头"
+],
+"人です": [
+"members",
+"人"
+],
+"自分の系列向けのセミナーではありません": [
+"This seminar is not for your line",
+"此研讨会不面向您的系列"
+],
+"系列へのお知らせは": [
+"Line notices are limited to: per",
+"系列通知限制为每"
+],
+"回までです": [
+"times max.",
+"次以内"
+],
+"さんからのお知らせ": [
+"sent this notice",
+"发来的通知"
+],
+"この機能は": [
+"This feature",
+"此功能"
+],
+"リーダー機能": [
+"Leader tools",
+"领导人工具"
+],
+"から申請できます": [
+"is where you can apply",
+"中可提交申请"
+],
+"フォロー・試算・分析・レポート": [
+"Follow-up / Estimates / Analysis / Reports",
+"跟进・试算・分析・报告"
+],
+"バイナリは未取得": [
+"Binary: not available",
+"双轨：未获取"
+],
+"バイナリは条件を満たしています": [
+"Binary: requirement met",
+"双轨：已满足条件"
+],
+"バイナリはあと": [
+"Binary: short by ",
+"双轨：还差"
+],
+"系列へのお知らせは現在のランクでは利用できません": [
+"Line notices are not available at your current rank",
+"当前等级无法使用系列通知"
+],
+"系列のセミナー管理は現在のランクでは利用できません": [
+"Line seminar management is not available at your current rank",
+"当前等级无法使用系列研讨会管理"
+],
+"ランク候補者を見る": [
+"View rank candidates",
+"查看等级候选人"
+],
+"ランクが近い人は、会員用サイトの「リーダー機能」の「ランク候補者」で確認できます（参考の計算です）。": [
+"Members close to a rank are listed under \"Leader tools\" → \"Rank candidates\" on the member site (reference calculation).",
+"接近升级的会员可在会员网站的“领导者功能”→“等级候选人”中查看（参考计算）。"
+],
+"ポータルを使い始めるための準備をまとめます。ログイン、ホーム画面への追加、自分の紹介リンクの確認など、最初に一度だけ行う設定です。": [
+"Get started with the portal. These one-time settings cover logging in, adding it to your home screen, and checking your referral link.",
+"这里汇总了开始使用门户所需的准备，包括登录、添加到主屏幕、确认自己的推荐链接等首次使用时只需完成一次的设置。"
+],
+"ポータルへのログイン方法": [
+"How to log in to the portal",
+"如何登录门户"
+],
+"会員IDと登録名でのログイン手順と、承認待ちになったときの流れ": [
+"How to log in with your member ID and registered name, and what happens while approval is pending",
+"使用会员ID和注册姓名登录的步骤，以及等待审核时的流程"
+],
+"ホーム画面に追加する方法": [
+"How to add the portal to your home screen",
+"如何添加到主屏幕"
+],
+"iPhone・Android でポータルをアプリのように開けるようにする手順": [
+"How to open the portal like an app on iPhone or Android",
+"在iPhone或Android上像使用应用一样打开门户的设置步骤"
+],
+"公式マイページの見方": [
+"Guide to your official account page",
+"官方个人页面使用指南"
+],
+"公式マイページで自分のランク・ポイント・サイト名を確認する場所": [
+"Where to find your rank, points, and site name on your official account page",
+"在官方个人页面查看自己的等级、积分和网站名称的位置"
+],
+"登録したばかりの方が、最初に知っておくことをまとめます。学習ステップと合わせて、順番に読めば全体が分かるようにします。": [
+"The essentials for new members. Read these in order alongside the learning steps to get the full picture.",
+"这里汇总了新会员首先需要了解的内容。配合学习步骤按顺序阅读，即可了解整体情况。"
+],
+"登録してから最初の1週間でやること": [
+"What to do in your first week after registration",
+"注册后第一周要做的事"
+],
+"登録直後に確認すること・設定することの一覧": [
+"A checklist of things to review and set up right after registration",
+"注册后需要立即确认和设置的事项清单"
+],
+"よく使う言葉の一覧": [
+"Common terms",
+"常用术语表"
+],
+"エンロール、バイナリ、配置、Qualified など、よく出てくる言葉の意味": [
+"Definitions of common terms such as Enrollment, Binary, placement, and Qualified",
+"注册、双轨、安置、Qualified（符合资格）等常用术语的含义"
+],
+"新人向けの説明動画": [
+"Introductory video for new members",
+"新会员入门视频"
+],
+"事業の全体像を短く説明する動画": [
+"A short video overview of the business",
+"简要介绍业务全貌的视频"
+],
+"人に紹介するときの流れと、守るルールをまとめます。紹介リンクの使い方、登録の手順、使ってよい資料がここに入ります。": [
+"The referral process and rules to follow. This section covers referral links, registration steps, and approved materials.",
+"这里汇总了推荐流程和需要遵守的规则，包括推荐链接的使用方法、注册步骤和允许使用的资料。"
+],
+"紹介の流れ": [
+"Referral process",
+"推荐流程"
+],
+"声をかけてから登録が終わるまでの順番": [
+"Steps from the first conversation to completed registration",
+"从初次沟通到完成注册的步骤"
+],
+"登録の手順（画面つき）": [
+"Registration guide (with screenshots)",
+"注册步骤（附界面截图）"
+],
+"紹介された方が登録するときの画面と入力する内容": [
+"Registration screens and required information for referred members",
+"被推荐人注册时的界面及需要填写的信息"
+],
+"紹介に使える資料・画像": [
+"Materials and images for referrals",
+"可用于推荐的资料和图片"
+],
+"相手に見せてよい公式の資料と画像": [
+"Official materials and images approved for sharing",
+"允许向对方展示的官方资料和图片"
+],
+"組織づくりの考え方をまとめます。エンロールとバイナリの違い、配置の進め方、フォローの仕方がここに入ります。配置は登録から30日以内に行います。": [
+"Guidance on building your organization, including Enrollment vs. Binary, placement, and follow-up. Complete placement within 30 days of registration.",
+"这里汇总了组织建设的基本思路，包括注册与双轨的区别、安置流程和跟进方法。请在注册后30天内完成安置。"
+],
+"配置の考え方": [
+"Placement guidelines",
+"安置思路"
+],
+"未配置の人を左右のどちらに置くかを決めるときの考え方": [
+"How to decide whether to place an unplaced member on the left or right",
+"决定将未安置会员放在左侧还是右侧时的参考思路"
+],
+"フォローの進め方": [
+"How to follow up",
+"如何跟进"
+],
+"新しく入った人への声かけの時期と内容の目安": [
+"Guidance on when to contact new members and what to discuss",
+"联系新会员的时机和沟通内容参考"
+],
+"組織図の見方": [
+"How to read the organization chart",
+"如何查看组织图"
+],
+"このポータルの組織図（エンロール・バイナリ）の読み方": [
+"How to read this portal's organization charts (Enrollment and Binary)",
+"如何查看本门户的组织图（注册・双轨）"
+],
+"報酬の種類、ランクの条件、規定額をまとめます。数字は公式の報酬プランのものです。報酬は条件を満たした場合のもので、受け取りを約束するものではありません。": [
+"Compensation types, rank requirements, and specified amounts. Figures come from the official compensation plan. Compensation depends on meeting the requirements and is not guaranteed.",
+"这里汇总了报酬类型、等级条件和规定金额。数据来自官方报酬计划。报酬须满足相关条件，并不保证获得。"
+],
+"報酬プランの資料（PDF）": [
+"Compensation plan (PDF)",
+"报酬计划资料（PDF）"
+],
+"公式の報酬プランをまとめた資料ファイル": [
+"A document outlining the official compensation plan",
+"汇总官方报酬计划的资料文件"
+],
+"報酬プランの説明動画": [
+"Compensation plan video",
+"报酬计划讲解视频"
+],
+"報酬の仕組みを順番に説明する動画": [
+"A video explaining how compensation works, step by step",
+"逐步讲解报酬机制的视频"
+],
+"報酬が入る日と、出金の方法をまとめます。出金の操作は公式マイページで行います。": [
+"Compensation payment dates and withdrawal methods. Withdrawals are handled on your official account page.",
+"这里汇总了报酬到账日期和提现方法。提现操作请在官方个人页面进行。"
+],
+"出金の手順（画面つき）": [
+"Withdrawal guide (with screenshots)",
+"提现步骤（附界面截图）"
+],
+"公式マイページで出金を申請するときの画面と手順": [
+"Screens and steps for requesting a withdrawal on your official account page",
+"在官方个人页面申请提现的界面和步骤"
+],
+"出金の前に必要な登録": [
+"Required setup before withdrawal",
+"提现前所需的登记"
+],
+"出金の前に済ませておく登録や確認": [
+"Registrations and checks to complete before withdrawing",
+"提现前需要完成的登记和确认事项"
+],
+"会員の種類ごとの料金と、毎月の維持費をまとめます。支払いが止まると会員の状態が「停止」になるため、更新日を確認しておきます。": [
+"Fees by membership type and monthly maintenance fees. Check your renewal date, as missed payments change your membership status to Suspended.",
+"这里汇总了各类会员的费用和每月维持费。停止付款后，会员状态将变为“已暂停”，请提前确认续费日期。"
+],
+"維持費の支払い方法と更新日": [
+"Maintenance fee payments and renewal dates",
+"维持费支付方式与续费日期"
+],
+"毎月の支払いの方法と、更新日の確認の仕方": [
+"How to make monthly payments and check your renewal date",
+"每月付款方式及续费日期的确认方法"
+],
+"支払いが止まったときの対応": [
+"What to do if payments stop",
+"停止付款后的处理方法"
+],
+"状態が「停止」になったときに行う手続き": [
+"Steps to take when your status becomes Suspended",
+"状态变为“已暂停”时需办理的手续"
+],
+"トークンに関する公式の案内をまとめる場所です。内容は公式の発表を確認してから載せます。": [
+"Official information about tokens. Content will be added after official announcements are verified.",
+"这里汇总有关代币的官方信息。确认官方公告后再发布内容。"
+],
+"トークンの概要": [
+"Token overview",
+"代币概述"
+],
+"公式の発表にもとづく説明": [
+"An explanation based on official announcements",
+"基于官方公告的说明"
+],
+"トークンの受け取り方・使い方": [
+"How to receive and use tokens",
+"如何领取和使用代币"
+],
+"受け取りと利用の手順": [
+"Steps for receiving and using tokens",
+"领取和使用步骤"
+],
+"旅行サービスの内容と、予約サイトの使い方をまとめます。": [
+"Travel services and how to use the booking site.",
+"这里汇总了旅行服务内容和预订网站的使用方法。"
+],
+"予約サイトの使い方（画面つき）": [
+"Booking site guide (with screenshots)",
+"预订网站使用指南（附界面截图）"
+],
+"ホテルなどを探して予約するまでの手順": [
+"Steps to search for and book hotels and more",
+"搜索酒店等并完成预订的步骤"
+],
+"ロイヤルティポイントの使い方": [
+"How to use loyalty points",
+"如何使用忠诚度积分"
+],
+"ポイントのたまり方と使い方": [
+"How to earn and use points",
+"积分的累积和使用方法"
+],
+"予約の例": [
+"Booking examples",
+"预订示例"
+],
+"実際の予約画面を使った例": [
+"Examples using actual booking screens",
+"使用实际预订界面的示例"
+],
+"事業を説明するときに使う資料をまとめます。相手に見せてよい資料は、資料の画面から期限つきの共有リンクを作って送れます。": [
+"Materials for explaining the business. For materials approved for sharing, you can create and send a time-limited link from the materials page.",
+"这里汇总了介绍业务时使用的资料。对于允许向对方展示的资料，可在资料页面生成有时限的分享链接并发送。"
+],
+"事業説明の資料（PDF）": [
+"Business overview (PDF)",
+"业务介绍资料（PDF）"
+],
+"事業の全体を説明するときに使う資料": [
+"Materials for presenting the business overview",
+"用于介绍业务全貌的资料"
+],
+"プレゼン用のスライド": [
+"Presentation slides",
+"演示幻灯片"
+],
+"対面やオンラインで説明するときのスライド": [
+"Slides for in-person or online presentations",
+"用于线下或线上介绍的幻灯片"
+],
+"SNSで使える画像": [
+"Images for social media",
+"可用于社交媒体的图片"
+],
+"公式のルールの範囲で使える画像": [
+"Images you can use under the official rules",
+"可在官方规则允许范围内使用的图片"
+],
+"セミナーの予定と、参加の方法をまとめます。予約と参加用のアドレスは「予定」の画面にあります。": [
+"Seminar schedules and how to attend. Booking and joining links are on the Schedule page.",
+"这里汇总了研讨会安排和参加方法。预约及参会链接位于“日程”页面。"
+],
+"セミナーの参加方法": [
+"How to attend a seminar",
+"如何参加研讨会"
+],
+"予約から当日の参加までの手順（Zoom の使い方を含む）": [
+"Steps from booking to attending, including how to use Zoom",
+"从预约到当天参会的步骤（包括Zoom的使用方法）"
+],
+"過去のセミナーの録画": [
+"Past seminar recordings",
+"往期研讨会录像"
+],
+"終わったセミナーの録画": [
+"Recordings of completed seminars",
+"已结束的研讨会录像"
+],
+"セミナーの資料": [
+"Seminar materials",
+"研讨会资料"
+],
+"セミナーで使った資料": [
+"Materials used in seminars",
+"研讨会使用的资料"
+],
+"困ったときの案内をまとめます。よくある質問で解決しないときは、問い合わせを送れます。": [
+"Help when you need it. If the FAQ doesn't resolve your issue, you can send an inquiry.",
+"这里汇总了遇到问题时的帮助信息。如果常见问题无法解决您的问题，可以提交咨询。"
+],
+"困ったときの連絡先": [
+"Support contacts",
+"求助联系方式"
+],
+"内容ごとの問い合わせ先": [
+"Who to contact for each type of inquiry",
+"各类问题的咨询联系方式"
+],
+"よくあるトラブルと対処": [
+"Common issues and fixes",
+"常见问题及处理方法"
+],
+"ログインできない・表示がおかしいときの対処": [
+"What to do if you can't log in or pages look wrong",
+"无法登录或页面显示异常时的处理方法"
+],
+"あなたの設定": [
+"Your settings",
+"您的设置"
+],
+"紹介リンクは設定済みです": [
+"Your referral link is set up",
+"您的推荐链接已设置"
+],
+"サイト名がまだ入っていません": [
+"Your site name hasn't been entered yet",
+"尚未填写网站名称"
+],
+"ホームの": [
+"On Home, open",
+"在首页的"
+],
+"で入力できます": [
+"to enter it",
+"中即可填写"
+],
+"ホームで確認": [
+"Check on Home",
+"在首页查看"
+],
+"次のステップ": [
+"Next step",
+"下一步"
+],
+"学習ステップはすべて完了しています": [
+"You've completed all learning steps",
+"您已完成所有学习步骤"
+],
+"学習ステップを見る": [
+"View learning steps",
+"查看学习步骤"
+],
+"あなたの組織": [
+"Your organization",
+"您的组织"
+],
+"エンロールの総人数": [
+"Total Enrollment members",
+"注册总人数"
+],
+"まだ配置されていない人が": [
+"There are",
+"尚有"
+],
+"人います": [
+"unplaced members",
+"人未安置"
+],
+"組織図を見る": [
+"View organization chart",
+"查看组织图"
+],
+"あなたのランクと次の目安": [
+"Your rank and next milestone",
+"您的等级及下一等级参考目标"
+],
+"次のランクの目安は": [
+"Guidance on the next rank",
+"下一等级的参考目标"
+],
+"ホームで確認できます": [
+"is available on Home",
+"可在首页查看"
+],
+"ホームで詳しく見る": [
+"See details on Home",
+"在首页查看详情"
+],
+"出金の操作": [
+"Withdrawals",
+"提现操作"
+],
+"出金の申請は公式マイページで行います": [
+"Request withdrawals on your official account page",
+"请在官方个人页面申请提现"
+],
+"公式マイページを開く": [
+"Open official account page",
+"打开官方个人页面"
+],
+"あなたの会員情報": [
+"Your membership details",
+"您的会员信息"
+],
+"次の更新日の目安": [
+"Estimated next renewal date",
+"预计下次续费日期"
+],
+"更新日の目安は": [
+"The estimated renewal date is",
+"预计续费日期按"
+],
+"登録日と同じ日": [
+"the same day of the month as your registration date",
+"注册日期对应的每月同一日"
+],
+"その日が無い月は月末": [
+"or the last day if that day doesn't exist in the month",
+"如当月无对应日期，则为月末"
+],
+"として計算しています": [
+"as an estimate",
+"计算"
+],
+"正確な日付は公式マイページで確認してください": [
+"Check your official account page for the exact date",
+"准确日期请以官方个人页面为准"
+],
+"外部共有リンク": [
+"External sharing links",
+"对外分享链接"
+],
+"発行している共有リンク": [
+"Sharing links issued",
+"已生成的分享链接"
+],
+"資料の画面で": [
+"On the materials page, click",
+"在资料页面点击"
+],
+"を押すと": [
+"to create a link valid for",
+"即可生成有效期为"
+],
+"時間だけ開けるリンクを作れます": [
+"hours",
+"小时的链接"
+],
+"共有リンクを確認": [
+"View sharing links",
+"查看分享链接"
+],
+"これからのセミナー": [
+"Upcoming seminars",
+"即将举行的研讨会"
+],
+"予定されているセミナーはありません": [
+"No seminars are scheduled",
+"暂无已安排的研讨会"
+],
+"これまでに予約したセミナー": [
+"Seminars you've booked so far",
+"您已预约过的研讨会"
+],
+"予定を見る・予約する": [
+"View schedule / Book",
+"查看日程・预约"
+],
+"よくある質問は準備中です": [
+"FAQ coming soon",
+"常见问题准备中"
+],
+"すべての質問・問い合わせ": [
+"All FAQs and inquiries",
+"所有常见问题与咨询"
+],
+"学習・資料へ": [
+"Learning & materials",
+"学习与资料"
+],
+"この分類の資料はまだありません": [
+"No materials in this category yet",
+"此分类暂无资料"
+],
+"これから載せる資料": [
+"Upcoming materials",
+"即将发布的资料"
+],
+"準備ができしだい": [
+"Once ready,",
+"准备就绪后"
+],
+"ここに載せます": [
+"materials will appear here",
+"将在此发布"
+],
+"すべての資料・動画を探す": [
+"Find all materials and videos",
+"查找所有资料与视频"
+],
+"ポータルを使い始めるための準備をまとめます": [
+"Get started with the portal",
+"这里汇总了开始使用门户所需的准备"
+],
+"ホーム画面への追加": [
+"adding it to your home screen",
+"添加到主屏幕"
+],
+"自分の紹介リンクの確認など": [
+"checking your referral link, and more",
+"确认自己的推荐链接等"
+],
+"最初に一度だけ行う設定です": [
+"These are one-time setup steps",
+"这些是首次使用时只需完成一次的设置"
+],
+"と登録名でのログイン手順と": [
+"and registered name: login steps and",
+"和注册姓名登录的步骤，以及"
+],
+"承認待ちになったときの流れ": [
+"what happens while approval is pending",
+"等待审核时的流程"
+],
+"でポータルをアプリのように開けるようにする手順": [
+": how to open the portal like an app",
+"上像使用应用一样打开门户的设置步骤"
+],
+"登録したばかりの方が": [
+"For new members,",
+"为刚注册的会员"
+],
+"最初に知っておくことをまとめます": [
+"here are the essentials to know first",
+"汇总首先需要了解的内容"
+],
+"学習ステップと合わせて": [
+"Alongside the learning steps,",
+"配合学习步骤"
+],
+"順番に読めば全体が分かるようにします": [
+"read these in order to get the full picture",
+"按顺序阅读即可了解整体情况"
+],
+"登録してから最初の": [
+"What to do in the first",
+"注册后前"
+],
+"週間でやること": [
+"week(s) after registration",
+"周要做的事"
+],
+"配置": [
+"Placement",
+"安置"
+],
+"など": [
+"and more",
+"等"
+],
+"よく出てくる言葉の意味": [
+"Definitions of common terms",
+"常用术语的含义"
+],
+"人に紹介するときの流れと": [
+"The referral process and",
+"这里汇总了推荐流程及"
+],
+"守るルールをまとめます": [
+"rules to follow",
+"需要遵守的规则"
+],
+"紹介リンクの使い方": [
+"How to use referral links",
+"推荐链接的使用方法"
+],
+"登録の手順": [
+"Registration steps",
+"注册步骤"
+],
+"使ってよい資料がここに入ります": [
+"and approved materials are covered here",
+"以及允许使用的资料均收录于此"
+],
+"画面つき": [
+"with screenshots",
+"附界面截图"
+],
+"組織づくりの考え方をまとめます": [
+"Guidance on building your organization",
+"这里汇总了组织建设的基本思路"
+],
+"エンロールとバイナリの違い": [
+"Enrollment vs. Binary",
+"注册与双轨的区别"
+],
+"配置の進め方": [
+"How to handle placement",
+"安置流程"
+],
+"フォローの仕方がここに入ります": [
+"and follow-up methods are covered here",
+"以及跟进方法均收录于此"
+],
+"配置は登録から": [
+"Complete placement within",
+"请在注册后"
+],
+"日以内に行います": [
+"days of registration",
+"天内完成安置"
+],
+"このポータルの組織図": [
+"This portal's organization charts",
+"本门户的组织图"
+],
+"エンロール・バイナリ": [
+"Enrollment / Binary",
+"注册・双轨"
+],
+"の読み方": [
+": how to read them",
+"的查看方法"
+],
+"報酬の種類": [
+"Compensation types",
+"报酬类型"
+],
+"ランクの条件": [
+"rank requirements",
+"等级条件"
+],
+"規定額をまとめます": [
+"and specified amounts are covered here",
+"以及规定金额均汇总于此"
+],
+"数字は公式の報酬プランのものです": [
+"Figures come from the official compensation plan",
+"数据来自官方报酬计划"
+],
+"報酬は条件を満たした場合のもので": [
+"Compensation depends on meeting the requirements, and",
+"报酬须满足相关条件，且"
+],
+"報酬プランの資料": [
+"Compensation plan materials",
+"报酬计划资料"
+],
+"報酬が入る日と": [
+"Compensation payment dates and",
+"这里汇总了报酬到账日期和"
+],
+"出金の方法をまとめます": [
+"withdrawal methods are covered here",
+"提现方法"
+],
+"出金の操作は公式マイページで行います": [
+"Withdrawals are handled on your official account page",
+"提现操作请在官方个人页面进行"
+],
+"出金の手順": [
+"Withdrawal steps",
+"提现步骤"
+],
+"会員の種類ごとの料金と": [
+"Fees by membership type and",
+"这里汇总了各类会员的费用和"
+],
+"毎月の維持費をまとめます": [
+"monthly maintenance fees are covered here",
+"每月维持费"
+],
+"支払いが止まると会員の状態が": [
+"If payments stop, your membership status becomes",
+"停止付款后，会员状态将变为"
+],
+"になるため": [
+", so",
+"，因此"
+],
+"更新日を確認しておきます": [
+"check your renewal date",
+"请提前确认续费日期"
+],
+"毎月の支払いの方法と": [
+"How to make monthly payments and",
+"每月付款方式及"
+],
+"更新日の確認の仕方": [
+"check your renewal date",
+"续费日期的确认方法"
+],
+"状態が": [
+"If your status becomes",
+"状态变为"
+],
+"になったときに行う手続き": [
+", follow these steps",
+"时需办理的手续"
+],
+"トークンに関する公式の案内をまとめる場所です": [
+"Official information about tokens",
+"这里汇总有关代币的官方信息"
+],
+"内容は公式の発表を確認してから載せます": [
+"Content will be added after official announcements are verified",
+"确认官方公告后再发布内容"
+],
+"旅行サービスの内容と": [
+"Travel services and",
+"这里汇总了旅行服务内容和"
+],
+"予約サイトの使い方をまとめます": [
+"how to use the booking site are covered here",
+"预订网站的使用方法"
+],
+"予約サイトの使い方": [
+"How to use the booking site",
+"预订网站使用指南"
+],
+"事業を説明するときに使う資料をまとめます": [
+"Materials for explaining the business",
+"这里汇总了介绍业务时使用的资料"
+],
+"相手に見せてよい資料は": [
+"For materials approved for sharing,",
+"对于允许向对方展示的资料"
+],
+"資料の画面から期限つきの共有リンクを作って送れます": [
+"create and send a time-limited link from the materials page",
+"可在资料页面生成有时限的分享链接并发送"
+],
+"事業説明の資料": [
+"Business overview materials",
+"业务介绍资料"
+],
+"で使える画像": [
+"images",
+"可用的图片"
+],
+"セミナーの予定と": [
+"Seminar schedules and",
+"这里汇总了研讨会安排和"
+],
+"参加の方法をまとめます": [
+"how to attend are covered here",
+"参加方法"
+],
+"予約と参加用のアドレスは": [
+"For booking and joining links, open",
+"预约及参会链接位于"
+],
+"の画面にあります": [
+"page",
+"页面"
+],
+"予約から当日の参加までの手順": [
+"Steps from booking to attending",
+"从预约到当天参会的步骤"
+],
+"の使い方を含む": [
+"instructions included",
+"的使用方法也包含在内"
+],
+"困ったときの案内をまとめます": [
+"Help when you need it",
+"这里汇总了遇到问题时的帮助信息"
+],
+"よくある質問で解決しないときは": [
+"If the FAQ doesn't resolve your issue,",
+"如果常见问题无法解决您的问题"
+],
+"問い合わせを送れます": [
+"you can send an inquiry",
+"可以提交咨询"
+],
+"これから載せる資料の枠": [
+"Placeholders for upcoming materials",
+"待发布资料的占位栏"
+],
+"会員の画面では": [
+"Members see",
+"会员页面显示为"
+],
+"と表示されています": [
+"as the status",
+"状态"
+],
+"同じ分類・同じタイトルで公開すると": [
+"Publish with the same category and title, and",
+"使用相同分类和标题发布后"
+],
+"その枠が資料に置き換わります": [
+"the material will replace the placeholder",
+"资料将替换该占位栏"
+],
+"この枠に載せる": [
+"Add to this placeholder",
+"添加到此占位栏"
+],
+"機能・資料・予定・FAQ・メンバーを検索": [
+"Search features, materials, events, FAQ, members",
+"搜索功能、资料、日程、常见问题、成员"
+],
+"新しく入った人のうち、フォローの記録が「未対応」の人": [
+"New members whose follow-up record is still \"Open\"",
+"新加入的成员中，跟进记录为“未处理”的人"
+],
+"公式データの時点": [
+"Official data as of",
+"官方数据时间"
+],
+"あなたのグループの人からの利用申請": [
+"Access requests from people in your group",
+"来自您团队成员的使用申请"
+],
+"あなたの人数": [
+"Your numbers",
+"您的人数"
+],
+"から使えます。": [
+"or higher unlocks these.",
+"起可使用。"
+],
+"すべて見る": [
+"View all",
+"查看全部"
+],
+"個": [
+"",
+"个"
+],
+"フォロー・戦略・分析・運営": [
+"Follow-up / Strategy / Analysis / Operations",
+"跟进・策略・分析・运营"
+],
+"今の時点の件数です。対応すると減ります。": [
+"Counts as of now. They go down as you handle them.",
+"这是当前的件数，处理后会减少。"
+],
+"使える機能": [
+"Available features",
+"可用功能"
+],
+"機能の名前は、ホームの検索からも探せます。": [
+"You can also find features by name from the search on Home.",
+"也可以在首页的搜索中按功能名称查找。"
+],
+"合計": [
+"Total",
+"合计"
+],
+"声かけがまだの新しい人": [
+"New members not yet contacted",
+"尚未联系的新成员"
+],
+"学習の続き": [
+"Continue learning",
+"继续学习"
+],
+"学習を始める": [
+"Start learning",
+"开始学习"
+],
+"学習を再開する": [
+"Resume learning",
+"继续学习"
+],
+"学習ステップはすべて終わりました。": [
+"You have finished all learning steps.",
+"学习步骤已全部完成。"
+],
+"学習・資料を見る": [
+"View learning & materials",
+"查看学习・资料"
+],
+"戦略": [
+"Strategy",
+"策略"
+],
+"新人の学習がまだの人": [
+"New members who have not finished learning",
+"尚未完成学习的新成员"
+],
+"機能・ページ": [
+"Features & pages",
+"功能・页面"
+],
+"次のランクで使える主な機能": [
+"Main features at the next rank",
+"下一等级可用的主要功能"
+],
+"登録の承認待ち": [
+"Registrations awaiting approval",
+"待批准的注册"
+],
+"直近の予定": [
+"Next event",
+"最近的日程"
+],
+"配下の新人のうち、学習ステップが終わっていない人": [
+"New members in your team who have not finished the learning steps",
+"团队新成员中尚未完成学习步骤的人"
+],
+"要対応を読み込めませんでした。": [
+"Could not load the to-do list.",
+"无法读取待处理事项。"
+],
+"公式マイページを開く（外部サイト）": [
+"Open the official member page (external site)",
+"打开官方会员主页（外部网站）"
+],
+"ランク・ポイント・サイト名は、公式マイページの内容が正です。": [
+"For rank, points and site name, the official member page is authoritative.",
+"等级、积分和站点名称以官方会员主页为准。"
+],
+"エンロール・バイナリの組織": [
+"Enrollment and binary organization",
+"推荐与双轨组织"
+],
+"学習ステップとマニュアル": [
+"Learning steps and manuals",
+"学习步骤与手册"
+],
+"運営からのお知らせ": [
+"Notices from the administrators",
+"运营方通知"
+],
+"発行した外部共有リンク": [
+"External share links you issued",
+"已发行的外部共享链接"
+],
+"使うポジション": [
+"Position in use",
+"使用的位置"
+],
+"この人を起点に表示": [
+"Show from this person",
+"以此人为起点显示"
+],
+"空き枠": [
+"Open slot",
+"空位"
+],
+"表示できません（権限なし）": [
+"Cannot be shown (no permission)",
+"无法显示（无权限）"
+],
+"表示できません": [
+"Cannot be shown",
+"无法显示"
+],
+"権限なし": [
+"no permission",
+"无权限"
+],
+"読み込めませんでした": [
+"Could not load",
+"无法加载"
+],
+"会員の詳細": [
+"Member details",
+"会员详情"
+],
+"バイナリの位置": [
+"Binary side",
+"双轨位置"
+],
+"状態: すべて": [
+"Status: all",
+"状态：全部"
+],
+"ランク: すべて": [
+"Rank: all",
+"等级：全部"
+],
+"ランクなし・未取得": [
+"No rank / not available",
+"无等级・未获取"
+],
+"状態で絞り込む": [
+"Filter by status",
+"按状态筛选"
+],
+"ランクで絞り込む": [
+"Filter by rank",
+"按等级筛选"
+],
+"表示中の": [
+"Of the",
+"当前显示的"
+],
+"人が当てはまります": [
+"match",
+"人符合条件"
+],
+"まだ開いていない階層は数えません": [
+"levels not opened yet are not counted",
+"尚未展开的层级不计入"
+],
+"点線の枠＝空き枠（まだ誰もいない位置）。「▼ 続き」＝その先をまだ読み込んでいません。": [
+"Dotted box = open slot (no one placed there yet). \"▼ More\" = the levels below are not loaded yet.",
+"虚线框＝空位（尚无人）。「▼ 继续」＝其下层尚未加载。"
+],
+"まだバイナリに配置されていない人": [
+"Not yet placed in the binary",
+"尚未安排到双轨的人"
+],
+"人（エンロールにはいますが、バイナリの位置が公式データにまだありません）": [
+" people (they are in the enrollment tree, but the official data has no binary position for them yet)",
+"人（已在推荐体系中，但官方数据里还没有其双轨位置）"
+],
+"エンロールにはいますが": [
+"they are in the enrollment tree, but",
+"已在推荐体系中，但"
+],
+"バイナリの位置が公式データにまだありません": [
+"the official data has no binary position for them yet",
+"官方数据里还没有其双轨位置"
+],
+"自分": [
+"Me",
+"自己"
+],
+ "1回 $150・最大3回。半分は達成したとき、残りは翌月の更新のときに支払い": ["$150 each time, up to 3 times. Half is paid on qualification, the rest on rebilling the following month", "每次 $150，最多3次。达成时支付一半，其余在次月续费时支付"],
+ "1日ごとにその日のランクで計算。月曜に計上、金曜に支払い": ["Calculated daily from that day's rank. Posted on Monday, paid on Friday", "每天按当天的等级计算。周一入账，周五支付"],
+ "1系列で数えられるのは必要なポイントの50%まで（Silver は66%）。バイナリは片側で半分まで": ["One leg can count for up to 50% of the required points (66% for Silver). In the binary, one side counts for up to half", "单条线最多计入所需积分的50%（Silver 为66%）。双轨单侧最多计入一半"],
+ "1系列で数えられる上限に端数があり、端数の扱いが公式資料に書かれていないため、判定を保留しています。": ["The per-leg limit is not a whole number, and the official document does not say how to round it, so no judgment is made.", "单条线的上限出现小数，而官方资料未说明如何取整，因此暂不判定。"],
+ "30日換算は参考（1日の額の30倍）": ["The 30-day figure is for reference (30 × the daily amount)", "30天换算仅供参考（每日金额的30倍）"],
+ "Elite 6点・VIP と VIP 180 は1点": ["Elite 6 pts; VIP and VIP 180 1 pt", "Elite 6分・VIP 和 VIP 180 为1分"],
+ "Elite・Turbo の登録1件ごと。4日後に支払い": ["Per Elite / Turbo enrollment. Paid 4 days later", "每一笔 Elite・Turbo 注册。4天后支付"],
+ "Gold $600・Platinum $1,200": ["Gold $600 / Platinum $1,200", "Gold $600・Platinum $1,200"],
+ "Platinum より上のランクが対象になるか、Platinum の人が6人だけ達成した週の扱い、人数と「必要なポイントの50%」の関係が書かれていません。対象になる登録かどうかの判定には、配下の全員の最高ランクが必要です。": ["The document does not say whether ranks above Platinum are eligible, how a week with only 6 enrollments is treated for a Platinum, or how the head count relates to \"50% of the required points\". Deciding whether an enrollment counts also needs the lifetime rank of everyone in your team.", "资料未说明 Platinum 以上的等级是否适用、Platinum 的人某周只达成6人时如何处理，以及人数与「所需积分的50%」的关系。判断某笔注册是否计入，还需要团队所有人的最高等级。"],
+ "Silver の「1系列66%まで」は3分の2（18点のうち12点まで）として数えています。": ["For Silver, \"up to 66% per leg\" is counted as two thirds (up to 12 of the 18 points).", "Silver 的「单条线最多66%」按三分之二计算（18分中最多12分）。"],
+ "Silver 以上のランクの間": ["While at Silver or above", "处于 Silver 及以上等级期间"],
+ "Turbo 会員の6点は、公式資料の表の見出し（Elite/Turbo Members）からの読み取りです。": ["The 6 points for a Turbo member are read from the table heading in the official document (Elite/Turbo Members).", "Turbo 会员的6分是根据官方资料表格标题（Elite/Turbo Members）解读的。"],
+ "VIP $20・Elite $40・Turbo $80": ["VIP $20 / Elite $40 / Turbo $80", "VIP $20・Elite $40・Turbo $80"],
+ "VIP は最初の更新のあとから": ["VIP: from after the first rebilling", "VIP 自首次续费之后起算"],
+ "VIP 会員の1点は最初の更新のあとから数える決まりですが、更新の日付がデータに無いため、Qualified の人を1点として数えています。": ["A VIP member counts for 1 point only after the first rebilling, but the data has no rebilling date, so Qualified members are counted as 1 point.", "按规定 VIP 会员的1分自首次续费后才计入，但数据中没有续费日期，因此把 Qualified 的人计为1分。"],
+ "「デュアルチームの2番目の系列のポイントの20%」とだけあり、ポイントを金額に直す方法、2番目の系列の決め方、上限が書かれていません。": ["It only says \"20% of the Second Leg point volume of your Dual Team\"; how points convert to money, how the second leg is determined and any cap are not stated.", "资料只写了「双轨团队第二条线积分的20%」，未说明积分如何换算成金额、第二条线如何确定以及上限。"],
+ "あなたが Qualified（有効で、本人のポイントが3点以上）であるものとして計算しています。": ["Calculated on the assumption that you are Qualified (Active with at least 3 personal points).", "按您处于 Qualified（有效且本人积分3分以上）的前提计算。"],
+ "たまった額が $100 以上になると支払い": ["Paid once the accrued total reaches $100", "累计金额达到 $100 以上时支付"],
+ "バイナリに増やす人のポイントは、その側のポイントにそのまま足しています。": ["Points of people added to the binary are simply added to that side.", "加入双轨的人的积分，直接加到该侧的积分上。"],
+ "バイナリの左右のポイントが未取得のため、バイナリの条件の判定を保留しています。": ["The left / right binary points are not available, so the binary condition is not judged.", "双轨左右积分未获取，因此暂不判定双轨条件。"],
+ "ビルダーボーナス": ["Builder Bonus", "建设者奖金"],
+ "ビルダーボーナスの額は、プロモーションの期間は変わることがあります。": ["Builder Bonus amounts may vary during promotional periods.", "建设者奖金的金额在促销期间可能变动。"],
+ "ファストスタートに Turbo 会員の登録が数えられるかは、公式資料に書かれていません。": ["The official document does not say whether Turbo enrollments count toward the Fast Start Bonus.", "官方资料未说明 Turbo 会员的注册是否计入快速启动奖金。"],
+ "ファストスタートは、入力された回数をそのまま使っています（1回＝期間内に Elite 会員2人の登録）。": ["For Fast Start, the number of times you entered is used as is (1 time = enrolling 2 Elite members within the period).", "快速启动直接使用您输入的次数（1次＝在期限内注册2名 Elite 会员）。"],
+ "ファストスタートボーナス": ["Fast Start Bonus", "快速启动奖金"],
+ "プレジデンシャルボーナス": ["Presidential Bonus", "总裁奖金"],
+ "ポイントの数え方": ["How points are counted", "积分的计算方法"],
+ "ポイントは、公式で Qualified の Elite・Turbo 会員1人＝6点、VIP 会員1人＝1点として数えています。停止・退会の人は数えていません。": ["Points are counted as 6 per officially Qualified Elite / Turbo member and 1 per VIP member. Suspended and cancelled members are not counted.", "积分按官方 Qualified 的 Elite・Turbo 会员每人6分、VIP 会员每人1分计算。停用・退会的人不计入。"],
+ "ランクごとに1回": ["Once per rank", "每个等级一次"],
+ "ランクごとの金額または賞品": ["An amount or prize for each rank", "各等级对应的金额或奖品"],
+ "ランク達成ボーナス": ["Rank Achievement Bonus", "等级达成奖金"],
+ "仮定のランクを、現在のランク（継続報酬）と最高ランク（ビルダーボーナス）の両方として使っています。": ["The assumed rank is used as both your current rank (residuals) and your lifetime rank (Builder Bonus).", "假定的等级同时作为当前等级（持续报酬）和最高等级（建设者奖金）使用。"],
+ "会員以外のお客様からのポイントは、このサイトのデータに無いため入っていません。": ["Points from external customers are not included, because this site has no data for them.", "来自非会员顾客的积分，因本站没有相关数据而未计入。"],
+ "公式資料で確認できないため計算していません": ["Not calculated, because it cannot be confirmed in the official document", "因无法在官方资料中确认，未进行计算"],
+ "割合は書かれていますが、もとになる更新料の金額と、人数に数える会員の条件が書かれていません。": ["The percentages are stated, but the renewal fee amounts they apply to and which members count toward the head count are not.", "资料写了比例，但未写作为基数的续费金额，以及计入人数的会员条件。"],
+ "増やす人は、全員が Qualified の Elite 会員（1人＝6点）として数えています。": ["Everyone you add is counted as a Qualified Elite member (6 points each).", "新增的人全部按 Qualified 的 Elite 会员（每人6分）计算。"],
+ "始めてから14日以内。7日以内に達成すると、次の7日でもう1回": ["Within your first 14 days. If achieved within 7 days, one more chance in the next 7 days", "开始后14天内。若在7天内达成，接下来的7天可再达成一次"],
+ "実際に対象になるかの判定には、登録日・支払い・更新の記録が必要で、このサイトにはありません。": ["Deciding whether you actually qualify needs enrollment dates and payment / rebilling records, which this site does not have.", "判断是否实际符合条件需要注册日期、付款和续费记录，而本站没有这些数据。"],
+ "当日に登録した人は、公式の集計にまだ入っていないことがあります。": ["People who enrolled today may not be in the official totals yet.", "当天注册的人可能尚未计入官方统计。"],
+ "書かれていません": ["Not stated", "未写明"],
+ "月 $500 まで（現金で受け取る場合は半額）。1系列で数えられるのは100点まで": ["Up to $500 per month (half if taken in cash). One leg can count for up to 100 points", "每月最多 $500（以现金领取时为一半）。单条线最多计入100分"],
+ "月ごと": ["Monthly", "每月"],
+ "月ごと。前の月のポイントを月の1日に数え、15日に支払い": ["Monthly. The previous month's points are counted on the 1st and paid on the 15th", "每月。在每月1日统计上月积分，15日支付"],
+ "本人のポイント12点、または有料会員3人以上からの9点": ["12 personal points, or 9 personal points from at least 3 paying members", "本人积分12分，或来自3名以上付费会员的9分"],
+ "本人のポイントの数え方が書かれていません。": ["How personal points are counted is not stated.", "未写明本人积分的计算方法。"],
+ "本人のポイントを保つ条件": ["Personal points requirement", "保持本人积分的条件"],
+ "本人のポイントを保つ条件（12点、または有料会員3人以上からの9点）は、数え方が公式資料に書かれていないため確かめていません。": ["The personal points requirement (12 points, or 9 points from at least 3 paying members) is not checked, because the official document does not say how they are counted.", "保持本人积分的条件（12分，或来自3名以上付费会员的9分）因官方资料未写明计算方法，未作确认。"],
+ "毎日の終わりの時点で判定": ["Judged at the end of each day", "在每天结束时判定"],
+ "現在のランクが未取得のため、次のランクの判定をしていません。": ["Your current rank is not available, so the next rank is not judged.", "当前等级未获取，因此不判定下一等级。"],
+ "登録1件につき1回。4日後に支払い": ["Once per enrollment. Paid 4 days later", "每笔注册一次。4天后支付"],
+ "登録から30日を過ぎると、公式の決まりで、人数の少ない側のいちばん外側に自動で配置されます。": ["After 30 days from enrollment, the official rules place the person automatically in the deepest outside position on your lesser side.", "注册超过30天后，按官方规定会自动安排到人数较少一侧的最外侧。"],
+ "登録した人は、全員が支払いを済ませた会員として数えています。": ["Everyone enrolled is counted as a paying member.", "注册的人全部按已付款的会员计算。"],
+ "目標は、現在のランクと最高ランクの高いほうの、次のランクです。": ["The target is the rank after the higher of your current and lifetime ranks.", "目标是当前等级与最高等级中较高者的下一等级。"],
+ "端数は出ません（整数）": ["No fractions (whole numbers)", "不会出现小数（整数）"],
+ "系列の上限の端数は切り上げ。端数で結果が変わるときは判定を保留": ["Fractions in the per-leg limit are rounded up. If rounding would change the result, no judgment is made", "单条线上限的小数向上取整。若取整会改变结果，则暂不判定"],
+ "置いた人の本人の分のポイントを、その側のバイナリのポイントに足しています。": ["Each placed person's own points are added to the binary points of that side.", "把所安排的人本人的积分加到该侧的双轨积分上。"],
+ "自分で登録した会員の人数に応じて10〜25%": ["10–25%, depending on how many members you personally enrolled", "根据自己注册的会员人数为10〜25%"],
+ "自分の最高ランクの額と、間にいる人の額との差額。プロモーションの期間は額が変わることがあります": ["The difference between the amount for your lifetime rank and that of the person in between. Amounts may vary during promotional periods", "自己最高等级的金额与中间的人的金额之差。促销期间金额可能变动"],
+ "週ごと（月曜〜日曜）": ["Weekly (Monday–Sunday)", "每周（周一〜周日）"],
+ "配置済みの人の下に入る人は、その人がいる側に入るものとして数えています。": ["People under someone already placed are counted on the side where that person is.", "位于已安排的人之下的人，按进入该人所在一侧计算。"],
+ "金額や賞品は書かれていますが、「資格の期間（日数）」の意味と、現金でない賞品（旅行・車など）の扱いが書かれていません。": ["Amounts and prizes are stated, but the meaning of the \"qualification period (days)\" and how non-cash prizes (trips, cars, etc.) are treated are not.", "资料写了金额和奖品，但未说明「资格期间（天数）」的含义，以及非现金奖品（旅行・汽车等）的处理方式。"],
+ "この試算は保存されません。": ["This estimate is not saved. ", "此试算不会保存。"],
+ "参考の値で、受け取りを約束するものではありません。": ["It is a reference figure, not a promise of payment.", "仅为参考值，并不承诺一定能领取。"],
+ "デモ版では、はじめの入力の結果だけ見られます。入力を変えても結果は変わりません。": ["In the demo you can only see the result for the initial input. Changing the input does not change the result.", "演示版只能查看初始输入的结果。更改输入后结果不会变化。"],
+ "判定保留": ["Judgment on hold", "暂不判定"],
+ "公式資料": ["Official document", "官方资料"],
+ "計算していません": ["Not calculated", "未计算"],
+ "対象の期間": ["Period", "适用期间"],
+ "上限・条件": ["Cap / conditions", "上限・条件"],
+ "端数": ["Rounding", "小数处理"],
+ "確認できなかった点": ["What could not be confirmed", "未能确认之处"],
+ "足りない情報": ["Missing information", "缺少的信息"],
+ "公式の根拠": ["Official basis", "官方依据"],
+ "出典・版・確認日・通貨": ["Source / version / date checked / currency", "出处・版本・确认日期・货币"],
+ "ランクや報酬の判定は公式マイページが正です。": ["The official My Page is the authority for ranks and rewards.", "等级与报酬的判定以官方个人页面为准。"],
+ "報酬": ["Rewards", "报酬"],
+ "仮想配置": ["Trial placement", "模拟安排"],
+ "計算できませんでした。少し待ってから、もう一度お試しください。": ["Could not calculate. Please wait a moment and try again.", "无法计算。请稍候再试。"],
+ "（自分の登録）": [" (your own enrollments)", "（自己的注册）"],
+ "（配下の人の登録・差額）": [" (enrollments by your team: the difference)", "（团队成员的注册・差额）"],
+ "結果（参考）": ["Result (reference)", "结果（参考）"],
+ "1回かぎりの報酬（規定額 × 仮の件数）": ["One-time rewards (set amount × assumed count)", "一次性报酬（规定金额 × 假定件数）"],
+ "デュアルチームの継続報酬の規定額（参考）": ["Dual Team Residuals: set amount (reference)", "双轨团队持续报酬的规定金额（参考）"],
+ "1日の規定額": ["Set amount per day", "每日规定金额"],
+ "30日換算（参考）": ["30-day equivalent (reference)", "30天换算（参考）"],
+ "ランクなしのため、対象になりません": ["Not applicable without a rank", "因无等级，不适用"],
+ "計算していない報酬": ["Rewards not calculated", "未计算的报酬"],
+ "あなたが入れる仮の数字": ["Your assumed numbers", "您输入的假定数字"],
+ "配下の人が登録した Elite の人数": ["Elite members enrolled by people in your team", "团队成员注册的 Elite 人数"],
+ "配下の人が登録した Turbo の人数": ["Turbo members enrolled by people in your team", "团队成员注册的 Turbo 人数"],
+ "その登録をした人から自分までの間で、いちばん高いランク（仮定）": ["Highest rank between that enroller and you (assumed)", "从该注册人到自己之间的最高等级（假定）"],
+ "バイナリの人数": ["People in the binary", "双轨人数"],
+ "バイナリの左のポイント": ["Binary points, left", "双轨左侧积分"],
+ "バイナリの右のポイント": ["Binary points, right", "双轨右侧积分"],
+ "次のランクの判定はしていません。": ["The next rank is not judged.", "未判定下一等级。"],
+ "この計算で置いた仮定": ["Assumptions made in this calculation", "本次计算所作的假定"],
+ "確かめられていないこと": ["Things not verified", "尚未确认的事项"],
+ "使った規則": ["Rules used", "使用的规则"],
+ "継続報酬は毎日のランクで決まり": ["Residuals depend on each day's rank", "持续报酬由每天的等级决定"],
+ "たまった額が": ["and are paid once the accrued total reaches", "累计金额达到"],
+ "以上になると支払われます": ["or more", "以上时支付"],
+ "日換算は参考で": ["-day figure is for reference", " 天换算仅供参考"],
+ "支払いを約束するものではありません": ["and is not a promise of payment", "并不承诺支付"],
+ "カーボーナスは": ["The Car Bonus is", "汽车奖金"],
+ "条件を満たした月に上限": ["capped, in a month when the conditions are met, at", "在满足条件的月份上限为"],
+ "までです": [".", "。"],
+ "受け取れる額ではないため": ["It is not an amount you will receive", "因并非可领取的金额"],
+ "この試算の金額には入れていません": ["so it is not included in this estimate", "未计入本试算的金额"],
+ "の条件は": ["requires", "的条件"],
+ "エンロールポイントだけです": ["enrollment points only", "只有推荐积分"],
+ "バイナリの条件はありません": ["there is no binary condition", "没有双轨条件"],
+ "入る側が決まっている未配置の人": ["Unplaced people whose side is already decided", "已确定所入一侧的未安排人员"],
+ "日換算": ["-day equivalent", " 天换算"],
+ "ここに出るランクは条件に当てはめた目安で": ["The rank shown here is a guide from applying the conditions", "这里显示的等级是套用条件得出的参考"],
+ "あなたの現在のランクとは別のものです": ["and is separate from your current rank", "与您的当前等级不同"],
+ "カーボーナスは条件を満たした月に上限": ["The Car Bonus is capped, in a month when the conditions are met, at", "汽车奖金在满足条件的月份上限为"],
+ "までで": [",", "，"],
+ "受け取れる額ではありません": ["not an amount you will receive", "并非可领取的金额"],
+ "現在のランクの継続報酬": ["Residuals for your current rank", "当前等级的持续报酬"],
+ "デュアルチーム": ["Dual Team", "双轨团队"],
+ "の規定額": ["set amount", "的规定金额"],
+ "条件を満たした場合の規定額で": ["This is the set amount when the conditions are met", "这是满足条件时的规定金额"],
+ "条件を満たした月の上限は": ["The cap in a month when the conditions are met is", "满足条件月份的上限为"],
+ "さんの系列（本人を除く）": ["'s branch (excluding that person)", "的支线（不含本人）"],
+ "さんの系列": ["'s branch", "的支线"],
+ "自分の配下（本人を除く）": ["My downline (excluding yourself)", "我的下线（不含本人）"],
+ "スナップショットの日": ["Snapshot date", "快照日期"],
+ "予定の日": ["Planned date", "预定日期"],
+ "記録の開始": ["Records start", "记录开始日"],
+ "「要対応」の一覧で、まだ対応していない件数": ["Items in the To-do list that are still open", "“待处理”列表中尚未处理的条数"],
+ "の一覧で": ["list:", "列表中"],
+ "まだ対応していない件数": ["items still open", "尚未处理的条数"],
+ "あとで": ["Later", "稍后"],
+ "あとで見る日": ["Date to look again", "稍后查看的日期"],
+ "あとで見る日の日付が不正です": ["The 'later' date is invalid", "稍后查看的日期不正确"],
+ "あとで見る日は、明日から1年以内の日にしてください": ["Choose a date from tomorrow up to one year ahead", "请选择从明天起一年以内的日期"],
+ "あとで見る日は": ["The 'later' date:", "稍后查看的日期："],
+ "明日から": ["from tomorrow", "从明天起"],
+ "年以内の日にしてください": ["year(s) ahead at most", "年以内的日期"],
+ "あなたの配下（選択中のポジションの範囲）だけが対象です。対応の記録は自分だけが見られます。": ["Only your downline (within the selected position) is covered. Only you can see your handling records.", "仅以您的下线（所选位置的范围）为对象。处理记录只有您自己能看到。"],
+ "あなたの配下": ["Your downline", "您的下线"],
+ "選択中のポジションの範囲": ["within the selected position", "所选位置的范围"],
+ "だけが対象です": ["only is covered", "为对象"],
+ "対応の記録は自分だけが見られます": ["Only you can see your handling records", "处理记录只有您自己能看到"],
+ "いま対応が必要なものはありません。": ["Nothing needs your attention right now.", "目前没有需要处理的事项。"],
+ "いま対応が必要なものはありません": ["Nothing needs your attention right now", "目前没有需要处理的事项"],
+ "この期間には、同期が正常に終わった日の記録がありません。": ["There is no record of a successful sync in this period.", "此期间内没有同步正常完成的记录。"],
+ "この期間には": ["In this period,", "此期间内"],
+ "同期が正常に終わった日の記録がありません": ["there is no record of a successful sync", "没有同步正常完成的记录"],
+ "この期間のうち、出来事の記録がある日（それより前は記録なし）:": ["Within this period, events are recorded from (no record before that):", "此期间内有事件记录的起始日（此前无记录）："],
+ "この期間のうち": ["Within this period", "此期间内"],
+ "それより前は記録なし": ["no record before that", "此前无记录"],
+ "この表をCSVで保存": ["Save this table as CSV", "将此表保存为CSV"],
+ "この表を": ["Save this table as", "将此表保存为"],
+ "で保存": ["save", "保存"],
+ "これまでの推移を見る": ["Show the history so far", "查看至今的变化"],
+ "これまでの記録": ["History", "操作记录"],
+ "もとに戻す": ["Reopen", "恢复"],
+ "アクティブ率（有効率）＝有効な会員÷配下の全会員（退会・停止を含む）。期間の中で最後に同期が正常に終わった日の人数で計算します。": ["Active rate = active members ÷ all downline members (including cancelled and suspended), calculated from the last day in the period with a successful sync.", "有效率＝有效会员÷下线全部会员（含已退会、已停用）。按期间内最后一次同步正常完成当天的人数计算。"],
+ "期間の中で最後に同期が正常に終わった日の人数で計算します": ["calculated from the last day in the period with a successful sync", "按期间内最后一次同步正常完成当天的人数计算"],
+ "予定の日を過ぎています": ["Past the planned date", "已过预定日期"],
+ "今の期間": ["This period", "本期"],
+ "前の期間": ["Previous period", "上期"],
+ "差": ["Change", "差"],
+ "今週、初めて同期で確認された人": ["People first confirmed by sync this week", "本周首次通过同步确认的人"],
+ "初めて同期で確認された人": ["people first confirmed by sync", "首次通过同步确认的人"],
+ "今週、退会になった人": ["People who cancelled this week", "本周退会的人"],
+ "退会になった人": ["people who cancelled", "退会的人"],
+ "今週のまとめ": ["This week's summary", "本周小结"],
+ "今週は、まだ同期が正常に終わった日の記録がありません。": ["No successful sync has been recorded yet this week.", "本周尚无同步正常完成的记录。"],
+ "今週は": ["This week,", "本周"],
+ "まだ同期が正常に終わった日の記録がありません": ["no successful sync has been recorded yet", "尚无同步正常完成的记录"],
+ "停止・退会になった人": ["Suspended or cancelled", "已停用或退会的人"],
+ "公式データのバイナリ右のポイント": ["Binary right points in the official data", "官方数据中的二元右侧积分"],
+ "公式データのバイナリ左のポイント": ["Binary left points in the official data", "官方数据中的二元左侧积分"],
+ "右のポイント": ["Right points", "右侧积分"],
+ "左のポイント": ["Left points", "左侧积分"],
+ "前の期間との比較": ["Compared with the previous period", "与上期比较"],
+ "前の期間は記録がないため、比べるデータがありません。": ["There is no record for the previous period, so there is no data to compare.", "上期没有记录，因此没有可比较的数据。"],
+ "前の期間は記録がないため": ["There is no record for the previous period, so", "上期没有记录，因此"],
+ "前の期間＝選んだ期間のすぐ前の、同じ長さの期間（月は前の月）。前の期間の記録が無いとき・0件のときは、％を出しません。": ["Previous period = the period of the same length right before the selected one (for a month, the previous month). No percentage is shown when the previous period has no record or is zero.", "上期＝所选期间之前、长度相同的期间（月则为上个月）。上期没有记录或为0条时，不显示百分比。"],
+ "選んだ期間のすぐ前の": ["right before the selected period", "所选期间之前的"],
+ "同じ長さの期間": ["period of the same length", "长度相同的期间"],
+ "月は前の月": ["for a month, the previous month", "月则为上个月"],
+ "前の期間の記録が無いとき・": ["when the previous period has no record or", "上期没有记录或"],
+ "件のときは": ["items,", "条时，"],
+ "を出しません": ["is not shown", "不显示"],
+ "同じ人・同じ種類は1件にまとめています。条件がなくなった項目（学習が終わった・承認した など）は自動で消えます。「あとで」は、選んだ日になると未対応に戻ります。": ["The same person and the same type are combined into one item. Items disappear automatically once the condition is gone (learning finished, approved, etc.). 'Later' items return to Open on the chosen date.", "同一人、同一种类合并为1条。条件消失的事项（学习完成、已批准等）会自动消失。“稍后”的事项到所选日期会恢复为待处理。"],
+ "同じ人・同じ種類は": ["The same person and type are", "同一人、同一种类"],
+ "件にまとめています": ["combined into one item", "条合并显示"],
+ "条件がなくなった項目": ["Items whose condition is gone", "条件消失的事项"],
+ "学習が終わった・承認した": ["learning finished, approved", "学习完成、已批准"],
+ "は自動で消えます": ["disappear automatically", "会自动消失"],
+ "選んだ日になると未対応に戻ります": ["return to Open on the chosen date", "到所选日期会恢复为待处理"],
+ "問い合わせの返事待ち": ["Inquiry awaiting reply", "等待回复的咨询"],
+ "声かけ・フォローがまだの人": ["Follow-up not yet done", "尚未跟进的人"],
+ "対応した": ["Done", "已处理"],
+ "対応したもの": ["Done", "已处理"],
+ "対応するもの": ["To handle", "待处理"],
+ "対応した項目はまだありません。": ["No items have been marked done yet.", "还没有已处理的事项。"],
+ "対応した項目はまだありません": ["No items have been marked done yet", "还没有已处理的事项"],
+ "左右のバランスは、自分のポジションの分だけ表示します。「自分の配下」に戻ると見られます。": ["The left/right balance is shown only for your own position. Go back to 'My downline' to see it.", "左右平衡只显示您自己位置的部分。返回“我的下线”即可查看。"],
+ "左右のバランスは": ["The left/right balance:", "左右平衡"],
+ "自分のポジションの分だけ表示します": ["shown only for your own position", "只显示您自己位置的部分"],
+ "に戻ると見られます": ["go back there to see it", "返回即可查看"],
+ "操作が不正です": ["Invalid operation", "操作不正确"],
+ "新しく入った人": ["New member", "新加入的人"],
+ "新しく入った人や、次回の日が来た人への声かけ": ["Reaching out to new members and people whose next date has come", "联系新加入的人和已到下次日期的人"],
+ "新しく入った人や": ["New members and", "新加入的人和"],
+ "次回の日が来た人への声かけ": ["reaching out to people whose next date has come", "联系已到下次日期的人"],
+ "新人の学習がまだ": ["Newcomer learning not finished", "新人学习未完成"],
+ "新規−退会": ["New − cancelled", "新增−退会"],
+ "最近、状態が停止・退会に変わった配下の人": ["Downline members whose status recently changed to suspended or cancelled", "最近状态变为停用或退会的下线成员"],
+ "最近": ["Recently", "最近"],
+ "状態が停止・退会に変わった配下の人": ["downline members whose status changed to suspended or cancelled", "状态变为停用或退会的下线成员"],
+ "有効率": ["Active rate", "有效率"],
+ "期間は366日までにしてください": ["The period can be up to 366 days", "期间请不要超过366天"],
+ "日までにしてください": ["days at most", "天以内"],
+ "期間を選ぶ": ["Choose dates", "选择期间"],
+ "次のランクに近い人（参考の計算です）": ["People close to the next rank (reference calculation)", "接近下一级别的人（仅供参考的计算）"],
+ "次のランクに近い人": ["People close to the next rank", "接近下一级别的人"],
+ "参考の計算です": ["reference calculation", "仅供参考的计算"],
+ "比べるデータがありません": ["No data to compare", "没有可比较的数据"],
+ "直下の系列ごとの数字": ["Numbers by direct branch", "各直属支线的数字"],
+ "系列の動き": ["Branch activity", "支线动态"],
+ "系列の名前を押すと、その系列の中を同じ表示で見られます。新規・退会・停止・純増は、上で選んだ期間の数です。": ["Tap a branch name to look inside that branch in the same view. New, cancelled, suspended and net growth are for the period selected above.", "点击支线名称，可用相同的显示查看该支线内部。新增、退会、停用、净增为上方所选期间的数字。"],
+ "系列の名前を押すと": ["Tap a branch name", "点击支线名称"],
+ "その系列の中を同じ表示で見られます": ["to look inside it in the same view", "可用相同的显示查看其内部"],
+ "新規・退会・停止・純増は": ["New, cancelled, suspended and net growth:", "新增、退会、停用、净增："],
+ "上で選んだ期間の数です": ["for the period selected above", "为上方所选期间的数字"],
+ "終了の日付が不正です": ["The end date is invalid", "结束日期不正确"],
+ "開始の日付が不正です": ["The start date is invalid", "开始日期不正确"],
+ "表示する": ["Show", "显示"],
+ "要対応の一覧を開く": ["Open the To-do list", "打开待处理列表"],
+ "要対応の残り": ["To-do remaining", "待处理剩余"],
+ "記録があるのは、最初に同期が正常に終わった日の次の日からです。それより前の数字は作りません。": ["Records exist from the day after the first successful sync. Numbers before that are not made up.", "记录从首次同步正常完成的次日开始。此前的数字不会被编造。"],
+ "記録があるのは": ["Records exist", "记录"],
+ "最初に同期が正常に終わった日の次の日からです": ["from the day after the first successful sync", "从首次同步正常完成的次日开始"],
+ "それより前の数字は作りません": ["Numbers before that are not made up", "此前的数字不会被编造"],
+ "記録なし": ["No record", "无记录"],
+ "運営からの返事を待っている、あなたの問い合わせ": ["Your inquiries awaiting a reply from the operator", "等待运营方回复的您的咨询"],
+ "運営からの返事を待っている": ["Awaiting a reply from the operator:", "等待运营方回复："],
+ "あなたの問い合わせ": ["your inquiries", "您的咨询"],
+ "開く ›": ["Open ›", "打开 ›"],
+ "開始日と終了日を選んで「表示する」を押してください（366日まで）。": ["Choose a start and end date, then press 'Show' (up to 366 days).", "请选择开始日期和结束日期，然后点击“显示”（最多366天）。"],
+ "開始日と終了日を選んで": ["Choose a start and end date", "请选择开始日期和结束日期"],
+ "を押してください": ["and press it", "并点击"],
+ "開始日と終了日を選んでください": ["Please choose a start and end date", "请选择开始日期和结束日期"],
+ "（％は出しません: 前の期間が0件）": ["(no percentage: previous period was 0)", "（不显示百分比：上期为0条）"],
+ "は出しません": ["not shown", "不显示"],
+ "前の期間が": ["previous period was", "上期为"],
+ "人数はこのサイトの組織図で数えた値、ポイントは公式データの値です。": ["People counts are counted from this site's org chart; points are values from the official data.", "人数是按本网站组织图统计的值，积分是官方数据的值。"],
+ "人数はこのサイトの組織図で数えた値": ["People counts are counted from this site's org chart", "人数是按本网站组织图统计的值"],
+ "ポイントは公式データの値です": ["points are values from the official data", "积分是官方数据的值"],
+ "出来事の記録がある日": ["events are recorded from", "有事件记录的起始日"],
+ "種類でしぼる": ["Filter by type", "按种类筛选"],
+ "すべての種類": ["All types", "全部种类"],
+ "続きから": ["Continue where you left off", "从上次继续"],
+ "学習を再開 →": ["Resume learning →", "继续学习 →"],
+ "学習を再開": ["Resume learning", "继续学习"],
+ "「準備中」は、権利の確認が済んだ素材の登録を待っている資料です。": ["\"Coming soon\" means we are waiting for rights-cleared material to be registered.", "“筹备中”表示正在等待登记已确认权利的素材。"],
+ "探す": ["Search", "查找"],
+ "目的から探す": ["Browse by purpose", "按目的查找"],
+ "読み終わったら、自分でチェックを入れてください。開いただけでは完了になりません。": ["Tick the box yourself when you have finished reading. Opening a step does not mark it as done.", "读完后请自己打勾。仅打开页面不会标记为完成。"],
+ "すべての言語": ["All languages", "所有语言"],
+ "登録した順": ["Order added", "按登记顺序"],
+ "更新日の新しい順": ["Recently updated first", "按更新日期从新到旧"],
+ "並び順": ["Sort", "排序"],
+ "中文": ["Chinese", "中文"],
+ "この条件の資料はありません": ["No materials match these conditions", "没有符合条件的资料"],
+ "資料は準備中です（権利の確認が済んだ素材の登録待ち）": ["Materials are coming soon (waiting for rights-cleared material to be registered)", "资料筹备中（等待登记已确认权利的素材）"],
+ "資料・動画を探す": ["Find materials and videos", "查找资料和视频"],
+ "満席": ["Full", "已满"],
+ "対象: 系列を限定": ["For: a specific branch only", "对象：仅限特定支线"],
+ "対象: 全会員": ["For: all members", "对象：全体会员"],
+ "系列を限定": ["a specific branch only", "仅限特定支线"],
+ "関連資料": ["Related material", "相关资料"],
+ "予約を取り消す": ["Cancel booking", "取消预约"],
+ "この予約を取り消します。よろしいですか？": ["Cancel this booking?", "确定要取消此预约吗？"],
+ "予約のみ（参加の記録なし）": ["Booked only (no attendance recorded)", "仅预约（无参加记录）"],
+ "終わった予定（予約したもの）": ["Past events (ones you booked)", "已结束的日程（您预约过的）"],
+ "終わった予定": ["Past events", "已结束的日程"],
+ "‹ 前の週": ["‹ Previous week", "‹ 上一周"],
+ "次の週 ›": ["Next week ›", "下一周 ›"],
+ "前の週": ["Previous week", "上一周"],
+ "次の週": ["Next week", "下一周"],
+ "今週に戻る": ["Back to this week", "回到本周"],
+ "時刻はすべて日本時間です。": ["All times are Japan time (JST).", "所有时间均为日本时间。"],
+ "「カレンダーに追加」のファイルには、予約済みのときだけZoomのアドレスが入ります。": ["The \"Add to calendar\" file includes the Zoom address only when you have booked.", "“添加到日历”的文件仅在已预约时包含 Zoom 地址。"],
+ "「参加済み」は、運営が参加を記録したものです。予約しただけでは参加済みになりません。": ["\"Attended\" is recorded by the organizers. Booking alone does not count as attended.", "“已参加”由运营方记录。仅预约不会显示为已参加。"],
+ "確認日": ["Checked on", "确认日期"],
+ "このまま送ると、担当者への問い合わせになります。困っていることを書き足してください。": ["If you send this as is, it goes to staff as an inquiry. Please add what you are having trouble with.", "直接发送将作为咨询转给负责人。请补充您遇到的问题。"],
+ "解決しないので問い合わせる": ["Not solved – send an inquiry", "未解决，提交咨询"],
+ "解決しなかった → 問い合わせる": ["Not solved → Send an inquiry", "未解决 → 提交咨询"],
+ "回答には、もとにした資料（出典）と版を表示しています。": ["Each answer shows the source material and its version.", "每个回答都显示所依据的资料（出处）和版本。"],
+ "問い合わせの内容": ["Inquiry text", "咨询内容"],
+ "権利の確認が済んだ素材の登録待ち": ["waiting for rights-cleared material to be registered", "等待登记已确认权利的素材"],
+ "下書きで保存": ["Save as draft", "保存为草稿"],
+ "「下書きで保存」は会員には見えません。下の一覧の「プレビュー」で見え方を確かめてから公開できます。公開したあとも、一覧から編集・非公開にできます。": ["A draft is not visible to members. Check how it looks with \"Preview\" in the list below, then publish. After publishing you can still edit or unpublish from the list.", "草稿对会员不可见。可在下方列表的“预览”中确认显示效果后再发布。发布后仍可在列表中编辑或取消发布。"],
+ "「この版に戻す」を押すと、題と本文がその版の内容に戻ります。いまの内容も旧版として残ります。": ["\"Restore this version\" puts the title and body back to that version. The current content is also kept as an old version.", "点击“恢复此版本”后，标题和正文将恢复为该版本的内容。当前内容也会作为旧版本保留。"],
+ "この版に戻す": ["Restore this version", "恢复此版本"],
+ "版の内容に戻します": ["version will be restored", "版的内容将被恢复"],
+ "リンク切れの検査": ["Broken link check", "失效链接检查"],
+ "資料の本文にある、このサイトの中へのリンク（#item/… #library/… /static/…）だけを調べます。外部リンクは確認していません。": ["Only links inside this site (#item/… #library/… /static/…) found in material text are checked. External links are not checked.", "仅检查资料正文中指向本站内部的链接（#item/… #library/… /static/…）。不检查外部链接。"],
+ "調べる": ["Check", "检查"],
+ "調べたリンク": ["Links checked", "已检查的链接"],
+ "切れているリンク": ["Broken links", "失效链接"],
+ "外部リンクは確認していません": ["External links are not checked", "未检查外部链接"],
+ "リンク先の資料が公開されていません": ["The linked material is not published", "链接的资料未发布"],
+ "リンク先の資料がありません": ["The linked material does not exist", "链接的资料不存在"],
+ "その分類はありません": ["That category does not exist", "该分类不存在"],
+ "そのファイルはありません": ["That file does not exist", "该文件不存在"],
+ "関連資料（任意・公開中の資料から選ぶ）": ["Related material (optional; choose from published materials)", "相关资料（可选，从已发布的资料中选择）"],
+ "確認日（任意・内容を確かめた日）": ["Checked on (optional; the date the content was verified)", "确认日期（可选，核实内容的日期）"],
+ "準備中（素材の登録待ち）": ["Coming soon (waiting for material)", "筹备中（等待素材登记）"],
+ "素材の登録待ち": ["waiting for material", "等待素材登记"],
+ "関連資料が見つかりません": ["Related material not found", "找不到相关资料"],
+ "確認日の日付が正しくありません": ["The checked-on date is invalid", "确认日期不正确"],
+ "質問を入力してください": ["Please enter a question", "请输入问题"],
+ "その版はありません": ["That version does not exist", "该版本不存在"],
+ "権利の確認が済んだ素材の登録を待っています。登録されしだい、ここに載せます。": ["We are waiting for rights-cleared material to be registered. It will appear here once registered.", "正在等待登记已确认权利的素材。登记后将在此处发布。"],
+ "準備中の機能": ["Features coming soon", "筹备中的功能"],
+ "権利の確認が済んだ素材の登録を待っています。登録されるまで、この機能は使えません。": ["We are waiting for rights-cleared material to be registered. This feature is unavailable until then.", "正在等待登记已确认权利的素材。在登记之前无法使用此功能。"],
+ "件・準備中": ["items / Coming soon", "条・筹备中"],
+ "受信箱": ["Inbox", "收件箱"],
+ "要対応の受信箱": ["Action inbox", "待处理收件箱"],
+ "会員・系列": ["Members & lines", "会员・系列"],
+ "配信": ["Sending", "发送"],
+ "権限": ["Permissions", "权限"],
+ "同期": ["Sync", "同步"],
+ "監査": ["Audit", "审计"],
+ "いま対応が必要なものを、1つの一覧にまとめています。行を押すと、その画面へ進みます。": ["Everything that needs action now is gathered in one list. Tap a row to open its screen.", "当前需要处理的事项汇总在一个列表中。点击一行即可进入对应页面。"],
+ "いま対応が必要なものを、1つの一覧にまとめています。行を押すと、その画面へ進みます。担当範囲の分だけ表示します。": ["Everything that needs action now is gathered in one list. Tap a row to open its screen. Only your assigned range is shown.", "当前需要处理的事项汇总在一个列表中。点击一行即可进入对应页面。仅显示您负责范围内的内容。"],
+ "問い合わせ（未回答）": ["Inquiries (unanswered)", "咨询（未回复）"],
+ "委任の申請（審査中）": ["Delegation requests (under review)", "委托申请（审核中）"],
+ "要対応ボード（対応中）": ["Action board (in progress)", "待处理看板（处理中）"],
+ "同期の失敗": ["Sync failures", "同步失败"],
+ "この操作は監査ログに記録されます。": ["This action is recorded in the audit log.", "此操作会记录在审计日志中。"],
+ "やめる": ["Cancel", "取消"],
+ "実行する": ["Run", "执行"],
+ "該当": ["Matches:", "符合"],
+ "人を表示": ["shown", "人已显示"],
+ "条件をもとに戻す": ["Reset filters", "重置条件"],
+ "絞り込みは、この端末に覚えておきます。行を押すと詳細が出ます。": ["Filters are remembered on this device. Tap a row to see details.", "筛选条件会保存在此设备上。点击一行可查看详情。"],
+ "公式で確かめたランクの控えです。ここに書いても、会員のランクや使える機能は変わりません。": ["A note of ranks confirmed with the official site. Writing here does not change the member's rank or available features.", "这是在官方确认过的等级记录。在此填写不会改变会员的等级或可用功能。"],
+ "連携を解除します": ["Unlink this member", "解除关联"],
+ "対象 1人。この人はすぐにログインできなくなります。もう一度使うには、登録の申請と承認が必要です。": ["1 person affected. This person can no longer log in right away. To use the site again, a new registration request and approval are needed.", "影响1人。此人将立即无法登录。如需再次使用，需要重新申请注册并获得批准。"],
+ "お知らせを送ります": ["Send this notice", "发送通知"],
+ "対象: すべての有効な会員": ["Target: all active members", "对象：所有有效会员"],
+ "の配下の有効な会員": ["'s active downline members", "下属的有效会员"],
+ "届く人": ["Will receive:", "将收到"],
+ "上限のため届かない人": ["blocked by the daily limit:", "因上限无法收到"],
+ "送ったあとは取り消せません。": ["This cannot be undone after sending.", "发送后无法撤回。"],
+ "LINE一斉配信を送ります": ["Send this LINE broadcast", "发送LINE群发"],
+ "管理者を追加します": ["Add an administrator", "添加管理员"],
+ "スタッフを追加します": ["Add a staff member", "添加工作人员"],
+ "担当範囲": ["Assigned range", "负责范围"],
+ "管理者は、すべての会員の情報と、すべての設定を扱えます。本当に必要な人だけにしてください。": ["An administrator can handle every member's information and every setting. Add only people who truly need it.", "管理员可以处理所有会员的信息和所有设置。请只添加真正需要的人。"],
+ "の配下の会員だけを扱えます。": ["'s downline members only.", "下属的会员（仅此范围）。"],
+ "この人を有効にします": ["Enable this person", "启用此人"],
+ "この人を無効にします": ["Disable this person", "停用此人"],
+ "有効にすると、この人はまたログインできます。": ["Once enabled, this person can log in again.", "启用后，此人可以再次登录。"],
+ "無効にすると、この人はすぐにログインできなくなります。": ["Once disabled, this person can no longer log in right away.", "停用后，此人将立即无法登录。"],
+ "同期と運用": ["Sync and operations", "同步与运营"],
+ "定期の取込: 停止中": ["Scheduled import: paused", "定期导入：已暂停"],
+ "定期の取込: 動いています": ["Scheduled import: running", "定期导入：运行中"],
+ "最新の同期": ["Latest sync", "最新同步"],
+ "成功": ["success", "成功"],
+ "最後の成功より新しい失敗はありません": ["No failures since the last success", "上次成功之后没有新的失败"],
+ "定期の取込の時刻": ["Scheduled import times", "定期导入时间"],
+ "毎日": ["Every day", "每天"],
+ "時": ["h", "点"],
+ "分": ["min", "分"],
+ "Googleシートの写しを取り込みます": ["Imports the copy of the Google Sheet", "导入Google表格的副本"],
+ "設定されていません（手動で取り込みます）": ["Not scheduled (import manually)", "未设置（手动导入）"],
+ "次回の予定": ["Next run", "下次预定"],
+ "停止中（再開するまで取り込みません）": ["Paused (no import until resumed)", "已暂停（恢复前不会导入）"],
+ "最新のバックアップ": ["Latest backup", "最新备份"],
+ "定期の取込を止める": ["Pause scheduled import", "暂停定期导入"],
+ "定期の取込を再開する": ["Resume scheduled import", "恢复定期导入"],
+ "定期の取込を止めます": ["Pause the scheduled import", "暂停定期导入"],
+ "定期の取込を再開します": ["Resume the scheduled import", "恢复定期导入"],
+ "次回の予定の時刻から、Googleシートの取込がまた動きます。": ["The Google Sheet import will run again from the next scheduled time.", "从下次预定时间起，Google表格的导入将恢复运行。"],
+ "再開するまで、Googleシートの定期の取込を行いません。会員のデータは、最後に取り込んだ時点のままになります。": ["Until resumed, the scheduled Google Sheet import will not run. Member data stays as of the last import.", "恢复之前不会进行Google表格的定期导入。会员数据将保持最后一次导入时的状态。"],
+ "この画面からの手動の取込は、止めている間も使えます。": ["Manual import from this screen still works while paused.", "暂停期间仍可在此页面手动导入。"],
+ "再開する": ["Resume", "恢复"],
+ "止める": ["Pause", "暂停"],
+ "ランク×機能の表": ["Rank × feature table", "等级×功能表"],
+ "行が機能、列がランクです。●はそのランクから使えることを表します。ここは機能の条件の表です。会員のランクを変える画面ではありません（ランクは公式データの値だけを使います）。": ["Rows are features and columns are ranks. ● means the feature is available from that rank. This table shows feature conditions; it is not a screen for changing members' ranks (ranks come only from the official data).", "行是功能，列是等级。●表示从该等级起可以使用。这是功能条件表，不是更改会员等级的页面（等级仅使用官方数据的值）。"],
+ "基準の「現在」はいまのランク、「最高」はこれまでの最高ランクで判定します。委任が「必要」の機能は、運営が承認した人（個別の例外）だけが使えます。": ["\"Current\" uses the present rank and \"Highest\" uses the highest rank ever reached. Features where delegation is \"Required\" can be used only by people approved by the operator (individual exceptions).", "基准的「当前」按现在的等级判定，「最高」按历史最高等级判定。委托为「需要」的功能，只有运营批准的人（个别例外）才能使用。"],
+ "使える人数": ["People who can use it", "可使用人数"],
+ "例外": ["Exceptions", "例外"],
+ "必要": ["Required", "需要"],
+ "不要": ["Not needed", "不需要"],
+ "非公開": ["Hidden", "不公开"],
+ "機能の条件を変更します": ["Change this feature's condition", "更改功能条件"],
+ "変更前": ["Before", "更改前"],
+ "いま": ["Now", "当前"],
+ "戻したあと": ["After restoring", "恢复后"],
+ "この変更で使える人が": ["People who can use it with this change:", "此更改后可使用的人数："],
+ "個別の例外は数えていません": ["individual exceptions are not counted", "不含个别例外"],
+ "保存すると、すぐ会員に反映されます。": ["Saving applies to members right away.", "保存后会立即对会员生效。"],
+ "前の設定に戻します": ["Restore the previous setting", "恢复为之前的设置"],
+ "戻す": ["Restore", "恢复"],
+ "1つ前の設定に戻す": ["Restore previous setting", "恢复上一个设置"],
+ "戻す理由を入力してください": ["Enter a reason for restoring", "请输入恢复的理由"],
+ "この例外（委任）を取り消します": ["Revoke this exception (delegation)", "撤销此例外（委托）"],
+ "対象 1人。取り消すと、この人はすぐにこの機能を使えなくなります（ランクの条件だけで使える場合を除きます）。": ["1 person affected. Once revoked, this person can no longer use this feature right away (unless their rank alone allows it).", "影响1人。撤销后，此人将立即无法使用该功能（仅凭等级条件即可使用的情况除外）。"],
+"収入は人によって大きく異なります。このサイトでは収入の目安の数字は載せていません。": [
+"Income varies greatly from person to person. This site does not show any income guideline figures.",
+"收入因人而异，差别很大。本网站不刊登收入参考数字。"
+],
+"収入について": [
+"About income",
+"关于收入"
+],
+"一部の情報を読み込めませんでした。時間をおいて、もう一度開いてください。": [
+"Some information could not be loaded. Please wait a moment and open this page again.",
+"部分信息未能加载。请稍后再打开一次。"
+],
+"あなたの情報・仮想配置・注意事項": [
+"Your details, trial placement and notes",
+"您的信息・虚拟安置・注意事项"
+],
+"あなたの情報・次のランクの目安・注意事項": [
+"Your details, next-rank guide and notes",
+"您的信息・下一等级参考・注意事项"
+],
+"もう一度読み込む": [
+"Reload",
+"重新加载"
+],
+"グループ": [
+"Group",
+"团队"
+],
+"ポジションを選んで系列を表示": [
+"Pick a position and view its line",
+"选择位置并查看其系列"
+],
+"メインメニュー": [
+"Main menu",
+"主菜单"
+],
+"今週の変化": [
+"Changes this week",
+"本周变化"
+],
+"同期が古い": [
+"Sync is out of date",
+"同步已过期"
+],
+"同期と組織の状況": [
+"Sync and organization status",
+"同步与组织状况"
+],
+"同期は正常": [
+"Sync is healthy",
+"同步正常"
+],
+"左右は配置済みの人数": [
+"left/right count placed members only",
+"左右为已安置人数"
+],
+"成長分析を開く": [
+"Open growth analytics",
+"打开成长分析"
+],
+"未解禁": [
+"Locked",
+"未解锁"
+],
+"検索・状態・連携": [
+"Search, status, linking",
+"搜索・状态・关联"
+],
+"権限と担当範囲": [
+"Permissions and assigned scope",
+"权限与负责范围"
+],
+"機能の解禁と個別の例外": [
+"Feature unlocks and individual exceptions",
+"功能解锁与个别例外"
+],
+"組織図を開く": [
+"Open the org chart",
+"打开组织图"
+],
+ "組織マップ": ["Organization map", "组织地图"],
+ "前の表示に戻す": ["Back to the previous view", "返回旧版显示"],
+ "新しい組織マップを使う": ["Use the new organization map", "使用新版组织地图"],
+ "新しい組織マップを表示できなかったため、前の表示に切り替えました。": ["The new organization map could not be shown, so the previous view is displayed.", "无法显示新版组织地图，已切换为旧版显示。"],
+ "全体を収める": ["Fit everything", "显示全部"],
+ "起点へ戻る": ["Back to the starting point", "回到起点"],
+ "自分の起点に戻る": ["Back to my position", "回到自己的起点"],
+ "縦向きにする": ["Switch to vertical", "切换为纵向"],
+ "横向きにする": ["Switch to horizontal", "切换为横向"],
+ "縦向き": ["Vertical", "纵向"],
+ "横向き": ["Horizontal", "横向"],
+ "続きを表示": ["Show more", "显示更多"],
+ "配下を開く": ["Expand downline", "展开下线"],
+ "配下を閉じる": ["Collapse downline", "收起下线"],
+ "ランク未取得": ["Rank not available", "等级未获取"],
+ "状態不明": ["Status unknown", "状态不明"],
+ "左の枠": ["Left slot", "左侧位置"],
+ "右の枠": ["Right slot", "右侧位置"],
+ "人がいます": ["Occupied", "已有人"],
+ "不明（確認できません）": ["Unknown (cannot be confirmed)", "未知（无法确认）"],
+ "確認できません": ["cannot be confirmed", "无法确认"],
+ "まだ誰もいません": ["no one here yet", "还没有人"],
+ "先頭": ["Head", "排头"],
+ "うち有効": ["Active", "其中有效"],
+ "直紹介の系列": ["Direct-referral branches", "直接推荐的支线"],
+ "人数の多い順": ["largest first", "按人数从多到少"],
+ "人数は系列の先頭の人を含みます": ["Counts include the person at the head of each branch", "人数包含支线排头的人"],
+ "左右の系列": ["Left and right legs", "左右支线"],
+ "左系列": ["Left leg", "左支线"],
+ "右系列": ["Right leg", "右支线"],
+ "タップして組織図で開く": ["Tap to open in the chart", "点击在组织图中打开"],
+ "未読込": ["Not loaded", "未加载"],
+ "未読込・タップして展開": ["Not loaded - tap to expand", "未加载・点击展开"],
+ "未読込・タップして読み込む": ["Not loaded - tap to load", "未加载・点击加载"],
+ "タップして展開": ["Tap to expand", "点击展开"],
+ "表示範囲外": ["Outside your view range", "显示范围外"],
+ "この先は表示できません": ["Nothing beyond here can be shown", "此处以下无法显示"],
+ "取得失敗": ["Load failed", "获取失败"],
+ "読み込めませんでした。タップで再試行": ["Could not load. Tap to retry", "加载失败。点击重试"],
+ "タップで再試行": ["Tap to retry", "点击重试"],
+ "読み込めませんでした。時間をおいて、もう一度お試しください。": ["Could not load. Please wait a moment and try again.", "加载失败。请稍后再试。"],
+ "一度に開ける数の上限です。ほかの枝を閉じるか、「この人を起点に表示」を使ってください。": ["You have reached the limit of branches open at once. Close other branches or use \"Show from this person\".", "已达到同时展开的上限。请收起其他分支，或使用“以此人为起点显示”。"],
+ "組織図。ドラッグで移動、ホイールや2本指で拡大・縮小できます。読み上げには「一覧」を使ってください。": ["Organization chart. Drag to move; use the wheel or two fingers to zoom. For screen readers, use the List view.", "组织图。拖动可移动，滚轮或双指可缩放。使用读屏软件时请用“列表”。"],
+ "縮小中: 人数だけ表示（拡大すると名前）": ["Zoomed out: head counts only (zoom in for names)", "已缩小：仅显示人数（放大后显示姓名）"],
+ "縮小中: 形だけ表示（拡大すると人数・名前）": ["Zoomed out: shape only (zoom in for counts and names)", "已缩小：仅显示形状（放大后显示人数和姓名）"],
+ "画面に表示": ["On screen", "屏幕显示"],
+ "読み込み済み": ["Loaded", "已加载"],
+ "名前なし": ["no name", "无姓名"],
+ "名前またはIDで検索": ["Search by name or ID", "按姓名或ID搜索"],
+ "絞り込み": ["Filter", "筛选"],
+ "検索を解除": ["Clear search", "清除搜索"],
+ "自分へ戻る": ["Back to me", "回到自己"],
+ "表示範囲": ["Loaded area", "已加载范围"],
+ "一致": ["Matches", "匹配"],
+ "世代": ["Level", "代数"],
+ "メニュー": ["Menu", "菜单"],
+ "全画面": ["Full screen", "全屏"],
+ "全画面を終了": ["Exit full screen", "退出全屏"],
+ "詳細を閉じる": ["Close details", "关闭详情"],
+ "現在位置": ["Current position", "当前位置"],
+ "現在位置（選択中の人。いなければ起点）へ": ["Go to the current position (the selected person, or the starting point)", "前往当前位置（已选的人；没有则回到起点）"],
+ "世代目": ["gen.", "代"],
+ "1世代目（直下）": ["Level 1 (direct)", "第1代（直属）"],
+ "2世代目": ["Level 2", "第2代"],
+ "3世代目": ["Level 3", "第3代"],
+ "4世代目": ["Level 4", "第4代"],
+ "5世代目より下": ["Level 5 and below", "第5代及以下"],
+ "たたむ": ["Collapse", "收起"],
+ "詳細": ["Details", "详情"],
+ "検索・系列": ["Search / Branches", "搜索・支线"],
+ "戻る": ["Back", "返回"],
+ "絞り込みに一致": ["Matches the filter", "符合筛选"],
+ "絞り込み中": ["filter is on", "筛选中"],
+ "この人までの経路を開けませんでした。": ["Could not open the path to this person.", "无法展开到此人的路径。"],
+ "もう一度": ["Try again", "重试"],
+ "表示できる範囲の全体を、サーバーで数えています。まだ開いていない人も含みます。地図では一致した人に ★ と太い枠を付け、そこまでの経路を薄く残します。": ["Counted on the server across everything you are allowed to see, including people not opened yet. On the map, matches get a ★ and a thick border; the path to them stays faintly visible.", "由服务器在您可查看的全部范围内统计，包含尚未展开的人。地图上匹配的人带 ★ 和粗边框，通往他们的路径以浅色保留。"],
+ "カードを選ぶと、ここに詳細が出ます。": ["Select a card to see details here.", "选择卡片后，详情显示在这里。"],
+ "メニュー（表示・絞り込み）": ["Menu (view and filter)", "菜单（显示・筛选）"],
+ "メニュー（表示・絞り込み）。絞り込み中": ["Menu (view and filter). A filter is on", "菜单（显示・筛选）。筛选中"],
+ "集計中": ["counting", "统计中"],
+ "通信に失敗しました": ["connection failed", "通信失败"],
+ "読込": ["Loaded", "已加载"],
+ "一致した人の一覧を見る": ["See the list of matches", "查看匹配的人"],
+ "一覧の ★ は、開いている行のうち条件に合う人です。まだ開いていない人も含めた全体の件数と一覧は、検索結果に出ます。": ["★ in the list marks matches among the rows that are open. The full count and list, including people not opened yet, are in the search results.", "列表中的 ★ 表示已展开的行里符合条件的人。包含尚未展开的人在内的总数和名单显示在搜索结果中。"],
+ "世代（起点から数えて）": ["Level (counted from the starting point)", "代数（从起点算起）"],
+ "表示できる範囲の全体を探しました。": ["Searched everything you are allowed to see.", "已在您可查看的全部范围内查找。"],
+ "件数の内訳": ["Count details", "人数明细"],
+ "位置": ["Position", "位置"],
+ "最上位": ["Top", "最上层"],
+ "条件をすべて外す": ["Clear all conditions", "清除全部条件"],
+ "全画面の地図を閉じて、概要へ戻る": ["Close the full-screen map and go back to the overview", "关闭全屏地图，返回概览"],
+ "名前またはIDで探すと、ここに結果が出ます。": ["Search by name or ID to see results here.", "按姓名或ID搜索，结果显示在这里。"],
+ "条件を選ぶと、表示できる範囲の全体から探します（まだ開いていない人も含みます）。": ["Choose conditions to search everything you are allowed to see (including people not opened yet).", "选择条件后，将在您可查看的全部范围内查找（包含尚未展开的人）。"],
+ "検索中": ["Searching", "搜索中"],
+ "検索結果": ["Results", "搜索结果"],
+ "検索結果と直下の系列": ["Search results and direct branches", "搜索结果与直属支线"],
+ "直下の系列": ["Direct branches", "直属支线"],
+ "。続きは「概要」で見られます。": [". See the rest in Overview.", "。其余可在“概览”中查看。"],
+ "系列（起点の直下）": ["Branch (directly under the starting point)", "支线（起点的直属）"],
+ "組織図。ドラッグや矢印キーで移動、ホイール・2本指・＋－キーで拡大縮小、Homeキーで起点へ戻ります。読み上げには「一覧」を使ってください。": ["Organization chart. Drag or use the arrow keys to move; wheel, two fingers or the + and - keys to zoom; Home returns to the starting point. For screen readers, use List.", "组织图。拖动或用方向键移动；滚轮、双指或 + - 键缩放；Home 键回到起点。使用读屏软件时请用“列表”。"],
+ "組織図で見る": ["Show on the chart", "在组织图中查看"],
+ "絞り込みの条件に合う人の中から探しています。": ["Searching among people who match the filter.", "正在符合筛选条件的人中查找。"],
+ "縮小中: 人数だけ表示（人の印は配下なし。拡大すると名前）": ["Zoomed out: counts only (person icon = no downline; zoom in for names)", "已缩小：仅显示人数（人形图标＝无下线；放大后显示姓名）"],
+ "縮小図（表示範囲）を開閉": ["Show or hide the minimap (loaded area)", "打开或关闭缩略图（已加载范围）"],
+ "縮小図": ["Minimap", "缩略图"],
+ "親": ["Parent", "上级"],
+ "親:": ["Parent:", "上级:"],
+ "詳細の高さを変える": ["Change the height of the details", "调整详情的高度"],
+ "読み上げソフトをお使いの方へ: 同じ内容を「一覧」で表示します": ["For screen reader users: show the same content as a list", "读屏软件用户：以“列表”显示相同内容"],
+ "読み込んだ範囲を収める": ["Fit the loaded area", "适应已加载范围"],
+ "起点": ["Starting point", "起点"],
+ "起点から選択中の人までの経路": ["Path from the starting point to the selected person", "从起点到所选之人的路径"],
+ "通信に失敗しました。もう一度お試しください。": ["Connection failed. Please try again.", "通信失败，请重试。"],
+ "選択中の会員の詳細": ["Details of the selected member", "所选会员的详情"],
+ "詳細を開く": ["Open details", "打开详情"],
+ "このポジションのランクは未取得": ["Rank not available for this position", "此位置的等级未获取"],
+ "ランク 未取得": ["Rank: not available", "等级：未获取"],
+ "ランク 不明（一覧にない表記）": ["Rank: unknown (not in the rank list)", "等级：未知（不在列表中的写法）"],
+ "会員とポジション": ["Members and positions", "会员与位置"],
+ "表示中のポジション": ["Position being shown", "正在显示的位置"],
+ "複数ポジションの会員": ["Members with multiple positions", "拥有多个位置的会员"],
+"資料はこれから": [
+"Coming soon",
+"资料即将上线"
+],
+"準備中の資料": [
+"Materials in preparation",
+"准备中的资料"
+],
+"この言葉の資料は見つかりませんでした。": [
+"No materials found for this word.",
+"没有找到包含该词的资料。"
+],
+"FAQ・問い合わせで聞く": [
+"Ask in FAQ / Contact",
+"在常见问题・咨询中提问"
+],
+"件を資料一覧で見る": [
+" more in the materials list",
+"条，在资料列表中查看"
+],
+"この内容で問い合わせる": [
+"Contact us about this",
+"就此内容咨询"
+],
+"該当するFAQはありません。担当者に質問できます。": [
+"No matching FAQ. You can ask the staff.",
+"没有相关的常见问题。可以向负责人提问。"
+],
+"これからの予定はありません。": [
+"No upcoming events.",
+"暂无即将举行的日程。"
+],
+"予定（セミナー）": [
+"Schedule (seminars)",
+"日程（研讨会）"
+],
+"紹介リンクを探す": [
+"Find a referral link",
+"查找推荐链接"
+],
+"この条件の要対応はありません": [
+"Nothing to handle for this filter",
+"此条件下没有待处理事项"
+],
+"承認しました": [
+"Approved",
+"已批准"
+],
+"却下しました": [
+"Rejected",
+"已驳回"
+],
+"すべて片づきました": [
+"All done",
+"已全部处理完毕"
+],
+"要対応の詳細": [
+"To-do detail",
+"待处理详情"
+],
+"表示する列": [
+"Columns to show",
+"显示的列"
+],
+"の列を表示": [
+" column shown",
+"列的显示"
+],
+"前の": [
+"Previous ",
+"上"
+],
+"絞り込みと列の選び方は、この端末に覚えておきます。行を押すと詳細が出ます。": [
+"Filters and column choices are remembered on this device. Select a row to see details.",
+"筛选条件和所选列保存在此设备上。点击某一行可查看详情。"
+],
+"これから載せる資料の枠（準備中）": [
+"Slots for upcoming materials (in preparation)",
+"即将上线的资料栏位（准备中）"
+],
+"この変更で影響する人数": [
+"People affected by this change",
+"此更改影响的人数"
+],
+"必要ランクなどを選ぶと、変更前後の人数がその場に出ます。確認してから保存します。個別の例外は人数に含みません。": [
+"When you choose the required rank etc., the numbers before and after appear right there. Check them, then save. Individual exceptions are not counted.",
+"选择所需等级等后，更改前后的人数会立即显示。确认后再保存。个别例外不计入人数。"
+],
+ "近道の並べ替え": ["Reorder shortcuts", "调整快捷入口顺序"],
+ "上へ": ["Up", "上移"],
+ "下へ": ["Down", "下移"],
+ "隠す": ["Hide", "隐藏"],
+ "表示する": ["Show", "显示"],
+ "（隠しています）": ["(hidden)", "（已隐藏）"],
+ "初期の並びに戻す": ["Restore default order", "恢复默认顺序"],
+ "初期の並びに戻しました": ["Default order restored", "已恢复默认顺序"],
+ "並びを保存しました": ["Order saved", "已保存顺序"],
+ "表示の色": ["Display colors", "显示颜色"],
+ "自動（端末の設定に従う）": ["Auto (follow device setting)", "自动（跟随设备设置）"],
+ "明るい": ["Light", "浅色"],
+ "暗い": ["Dark", "深色"],
+"上限": [
+"Limit",
+"上限"
+],
+"人中": [
+"people",
+"人中"
+],
+"間に": [
+"Between:",
+"中间"
+],
+"元に戻す": [
+"Undo",
+"还原"
+],
+"直接の親子": [
+"Direct parent and child",
+"直接上下级"
+],
+"タイトル保持者": [
+"Title holders",
+"头衔持有者"
+],
+"上の保持者との間": [
+"Gap to the holder above",
+"与上方持有者之间"
+],
+"以上のランクの人": [
+"rank or higher",
+"及以上级别的人"
+],
+"全体を読み込み中": [
+"Loading everything",
+"正在加载全部"
+],
+"押すと全員に戻す": [
+"tap to show everyone",
+"点按恢复显示全部"
+],
+"タイトル保持者のみ": [
+"Title holders only",
+"仅显示头衔持有者"
+],
+"全体表示を元に戻す": [
+"Undo \"Show all\"",
+"撤销“显示全部”"
+],
+"タイトル保持者は居ません": [
+"There are no title holders",
+"没有头衔持有者"
+],
+"残りは枝を押して開けます": [
+"tap a branch to open the rest",
+"其余部分可点按分支展开"
+],
+"直接の親子ではありません": [
+"not a direct parent and child",
+"并非直接上下级"
+],
+"以上のランクの人だけを表示": [
+"rank and above only",
+"及以上级别的人"
+],
+"ランク未取得の人は含みません": [
+"people with no rank data are not included",
+"不包括未获取级别的人"
+],
+"全体表示（配下をすべて開いて収める）": [
+"Show all (open everyone below and fit to screen)",
+"显示全部（展开所有下线并适应屏幕）"
+],
+"Silver 以上のランクの人だけを表示": [
+"Show only people at Silver rank or higher",
+"仅显示 Silver 及以上级别的人"
+],
+"全体の形を表示しています。拡大すると名前が出ます。": [
+"Showing the overall shape. Zoom in to see names.",
+"正在显示整体形状。放大后显示姓名。"
+],
+"タイトル保持者を読み込めませんでした。もう一度お試しください。": [
+"Could not load title holders. Please try again.",
+"无法加载头衔持有者。请重试。"
+],
+"全体を読み込めませんでした。時間をおいて、もう一度お試しください。": [
+"Could not load everything. Please wait a moment and try again.",
+"无法加载全部。请稍后再试。"
+],
+"「タイトル保持者のみ」を切りました（検索・絞り込みは全員から探します）": [
+"\"Title holders only\" was turned off (search and filters look through everyone)",
+"已关闭“仅显示头衔持有者”（搜索和筛选针对全部成员）"
+],
+"タイトル保持者 = Silver 以上のランクの人（ランク未取得の人は含みません）": [
+"Title holders = people at Silver rank or higher (people with no rank data are not included)",
+"头衔持有者 = Silver 及以上级别的人（不包括未获取级别的人）"
+],
+"凡例": [
+"Legend",
+"图例"
+],
+"ランクの色": [
+"rank colors",
+"级别颜色"
+],
+"凡例（ランクの色）": [
+"Legend (rank colors)",
+"图例（级别颜色）"
+],
+"薄い色": [
+"faded",
+"浅色"
+],
+"停止・退会（薄い色）": [
+"Suspended / cancelled (faded)",
+"已停用・已退会（浅色）"
+],
+"ランク前": [
+"Pre-rank",
+"级别前"
+],
+"ランク前・ランク未取得": [
+"Pre-rank / rank not available",
+"级别前・等级未获取"
+],
+ "基本": ["Basics", "基本"],
+ "動画・ファイル": ["Video and file", "视频・文件"],
+ "動画のURL": ["Video URL", "视频链接"],
+ "動画のときだけ": ["Only for videos", "仅视频"],
+ "PDF・画像・Office・mp4 / 50MBまで。会員だけが期限付きURLで開けます": ["PDF, images, Office, mp4 up to 50 MB. Only members can open it through an expiring link", "PDF・图片・Office・mp4，最大50MB。仅会员可通过限时链接打开"],
+ "公開の設定": ["Publishing settings", "发布设置"],
+ "任意・例: 日本語": ["Optional, e.g. Japanese", "可选・例：日语"],
+ "公開範囲（会員ID）": ["Audience (member ID)", "发布范围（会员ID）"],
+ "空=全会員。そのポジション配下のみ": ["Empty = all members. Otherwise only that position and below", "留空=全体会员。否则仅该位置及其下线"],
+ "空=すぐ": ["Empty = right away", "留空=立即"],
+ "タイトルを入れてください": ["Please enter a title", "请输入标题"],
+ "日時": ["Date and time", "日期时间"],
+ "終了（日本時間）": ["End (Japan time)", "结束（日本时间）"],
+ "参加の設定": ["Attendance settings", "参加设置"],
+ "任意・公開中の資料から選ぶ": ["Optional, choose from published materials", "可选・从已发布资料中选择"],
+ "対象（担当系列の会員ID）": ["Audience (member ID in your line)", "对象（所负责系列的会员ID）"],
+ "対象（会員ID）": ["Audience (member ID)", "对象（会员ID）"],
+ "空=全会員": ["Empty = all members", "留空=全体会员"],
+ "担当系列の会員IDを入れてください": ["Please enter a member ID in your line", "请输入所负责系列的会员ID"],
+ "未回答の問い合わせはありません": ["No unanswered inquiries", "没有未回复的咨询"],
+ "審査中の委任の申請はありません": ["No delegation requests under review", "没有审核中的委托申请"],
+ "くわしく": ["Details", "详情"],
+ "返信を入れてください": ["Please enter a reply", "请输入回复"],
+ "承認すると、その会員にその機能を期限つきで許可します（「個別の例外」に記録されます）。": ["Approving allows that member to use the feature for a limited time (recorded under individual exceptions).", "批准后，将在限定期限内允许该会员使用此功能（记录在「个别例外」中）。"],
+ "返信しました": ["Replied", "已回复"],
+ "見送りました": ["Declined", "已搁置"]
+}
